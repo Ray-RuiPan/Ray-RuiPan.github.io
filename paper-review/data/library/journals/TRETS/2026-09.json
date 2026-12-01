@@ -2,7 +2,7 @@
   "meta": {
     "journal": "TRETS",
     "month": "2026-09",
-    "count": 21
+    "count": 17
   },
   "records": [
     {
@@ -422,66 +422,6 @@
       "publisherUrl": "https://dl.acm.org/doi/10.1145/3811540"
     },
     {
-      "id": "doi:10.1145/3848637",
-      "source": "library",
-      "kind": "journal",
-      "title": "A Novel SRAM-based Cross-Coupled BRAM PUF Featuring Entropy-Driven Addressing for AMD FPGAs",
-      "authors": [
-        "Ahmad Al Khas",
-        "Salih Bayar",
-        "Ihsan Cicek"
-      ],
-      "summary": "SRAM-based Physically Unclonable Functions (PUFs) are critical for securing FPGA-based embedded systems. However, traditional implementations face significant limitations: they typically require power cycling to extract entropy or rely on external complex circuitry to drive address sequences, potentially creating a larger attack surface for adversaries. This paper proposes a novel, fully standalone PUF architecture on AMD FPGAs that uses the timing violations of read and write operations. Unlike prior collision-based designs that depend on externally supplied random addresses, our proposed architecture introduces a mutual feedback loop where the metastable response of one Block RAM dynamically determines the address of its cross-coupled counterpart. This mechanism creates a self-sustaining entropy source that functions without depending on an external driver or power cycling. The design was implemented and validated on eight AMD Artix-7 FPGAs using a custom MicroBlaze-based data acquisition system. Experimental results demonstrate that the CC-RIWC PUF achieves an average uniqueness of 41.45% and reliability up to 98.37% across a wide temperature range ( \\(-18^{\\circ}C\\) to \\(50^{\\circ}C\\) ). While the self-driving cross-coupled architecture introduces a trade-off in resource usage (44 slices) and throughput (900 Mbps) compared to externally-driven primitives, it provides a superior architectural advantage by delivering a complete, standalone entropy primitive suitable for resource-constrained, always-on embedded systems like Internet-of-Things.",
-      "venue": "TRETS",
-      "venueName": "TRETS",
-      "journalName": "ACM Transactions on Reconfigurable Technology and Systems",
-      "area": "Reconfigurable Computing",
-      "year": 2026,
-      "month": "2026-09",
-      "track": "未标注 Track",
-      "published": "2026-09-28",
-      "volume": "",
-      "issue": "",
-      "pages": "",
-      "doi": "10.1145/3848637",
-      "dblpKey": "",
-      "dblpUrl": "",
-      "url": "https://doi.org/10.1145/3848637",
-      "publisher": "ACM",
-      "publisherUrl": "https://dl.acm.org/doi/10.1145/3848637"
-    },
-    {
-      "id": "doi:10.1145/3847661",
-      "source": "library",
-      "kind": "journal",
-      "title": "Rethinking LLM-aided RTL Code Optimization Via Timing Logic Metamorphosis",
-      "authors": [
-        "Zhihao Xu",
-        "Bixin Li",
-        "Ran Yan",
-        "Lulu Wang",
-        "Yongqiang Tian"
-      ],
-      "summary": "",
-      "venue": "TRETS",
-      "venueName": "TRETS",
-      "journalName": "ACM Transactions on Reconfigurable Technology and Systems",
-      "area": "Reconfigurable Computing",
-      "year": 2026,
-      "month": "2026-09",
-      "track": "未标注 Track",
-      "published": "2026-09-15",
-      "volume": "",
-      "issue": "",
-      "pages": "",
-      "doi": "10.1145/3847661",
-      "dblpKey": "",
-      "dblpUrl": "",
-      "url": "https://doi.org/10.1145/3847661",
-      "publisher": "ACM",
-      "publisherUrl": "https://dl.acm.org/doi/10.1145/3847661"
-    },
-    {
       "id": "doi:10.1145/3847675",
       "source": "library",
       "kind": "journal",
@@ -570,70 +510,6 @@
       "url": "https://doi.org/10.1145/3846383",
       "publisher": "ACM",
       "publisherUrl": "https://dl.acm.org/doi/10.1145/3846383"
-    },
-    {
-      "id": "doi:10.1145/3834569",
-      "source": "library",
-      "kind": "journal",
-      "title": "FPGA Architectures to Enable Concurrent LUT and Adder Chain Usage",
-      "authors": [
-        "Xilai Dai",
-        "Junius Pun",
-        "Anthony Y. Fei",
-        "Julian Bushlow",
-        "Grace Zgheib",
-        "Mahesh A. Iyer",
-        "Mohamed Eldafrawy",
-        "Andrew Boutros",
-        "Vaughn Betz",
-        "Mohamed S. Abdelfattah"
-      ],
-      "summary": "",
-      "venue": "TRETS",
-      "venueName": "TRETS",
-      "journalName": "ACM Transactions on Reconfigurable Technology and Systems",
-      "area": "Reconfigurable Computing",
-      "year": 2026,
-      "month": "2026-09",
-      "track": "未标注 Track",
-      "published": "2026-09-02",
-      "volume": "",
-      "issue": "",
-      "pages": "",
-      "doi": "10.1145/3834569",
-      "dblpKey": "",
-      "dblpUrl": "",
-      "url": "https://doi.org/10.1145/3834569",
-      "publisher": "ACM",
-      "publisherUrl": "https://dl.acm.org/doi/10.1145/3834569"
-    },
-    {
-      "id": "doi:10.1145/3844603",
-      "source": "library",
-      "kind": "journal",
-      "title": "Introduction to the FPL 2025 Journal Track",
-      "authors": [
-        "Mirjana Stojilović",
-        "Dirk Stroobandt"
-      ],
-      "summary": "",
-      "venue": "TRETS",
-      "venueName": "TRETS",
-      "journalName": "ACM Transactions on Reconfigurable Technology and Systems",
-      "area": "Reconfigurable Computing",
-      "year": 2026,
-      "month": "2026-09",
-      "track": "未标注 Track",
-      "published": "2026-09-01",
-      "volume": "",
-      "issue": "",
-      "pages": "",
-      "doi": "10.1145/3844603",
-      "dblpKey": "",
-      "dblpUrl": "",
-      "url": "https://doi.org/10.1145/3844603",
-      "publisher": "ACM",
-      "publisherUrl": "https://dl.acm.org/doi/10.1145/3844603"
     }
   ]
 }

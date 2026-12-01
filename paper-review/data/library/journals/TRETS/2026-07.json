@@ -2,43 +2,9 @@
   "meta": {
     "journal": "TRETS",
     "month": "2026-07",
-    "count": 5
+    "count": 3
   },
   "records": [
-    {
-      "id": "doi:10.1145/3831706",
-      "source": "library",
-      "kind": "journal",
-      "title": "An Efficient Design Space Exploration Framework for FPGA Overlay Accelerators through Frequency Prediction and Bayesian Optimization",
-      "authors": [
-        "Qilong Zhu",
-        "Yunfei Dai",
-        "Shiyan Bi",
-        "Huizhen Kuang",
-        "Wenbo Yin",
-        "Tim Vanderhoek",
-        "Jahanzeb Ahmad",
-        "Lingli Wang"
-      ],
-      "summary": "",
-      "venue": "TRETS",
-      "venueName": "TRETS",
-      "journalName": "ACM Transactions on Reconfigurable Technology and Systems",
-      "area": "Reconfigurable Computing",
-      "year": 2026,
-      "month": "2026-07",
-      "track": "未标注 Track",
-      "published": "2026-07-28",
-      "volume": "",
-      "issue": "",
-      "pages": "",
-      "doi": "10.1145/3831706",
-      "dblpKey": "",
-      "dblpUrl": "",
-      "url": "https://doi.org/10.1145/3831706",
-      "publisher": "ACM",
-      "publisherUrl": "https://dl.acm.org/doi/10.1145/3831706"
-    },
     {
       "id": "doi:10.1145/3831250",
       "source": "library",
@@ -129,37 +95,6 @@
       "url": "https://doi.org/10.1145/3831248",
       "publisher": "ACM",
       "publisherUrl": "https://dl.acm.org/doi/10.1145/3831248"
-    },
-    {
-      "id": "doi:10.1145/3829373",
-      "source": "library",
-      "kind": "journal",
-      "title": "VTR-LLM: Multi-Agent LLM Framework for Automated Debugging of FPGA CAD Flows",
-      "authors": [
-        "Mohamed A. Elgammal",
-        "Jamie Wu",
-        "Lynne Liu",
-        "Taehoon Kim",
-        "Vaughn Betz"
-      ],
-      "summary": "",
-      "venue": "TRETS",
-      "venueName": "TRETS",
-      "journalName": "ACM Transactions on Reconfigurable Technology and Systems",
-      "area": "Reconfigurable Computing",
-      "year": 2026,
-      "month": "2026-07",
-      "track": "未标注 Track",
-      "published": "2026-07-13",
-      "volume": "",
-      "issue": "",
-      "pages": "",
-      "doi": "10.1145/3829373",
-      "dblpKey": "",
-      "dblpUrl": "",
-      "url": "https://doi.org/10.1145/3829373",
-      "publisher": "ACM",
-      "publisherUrl": "https://dl.acm.org/doi/10.1145/3829373"
     }
   ]
 }

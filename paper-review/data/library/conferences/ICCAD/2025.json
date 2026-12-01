@@ -2,7 +2,7 @@
   "meta": {
     "venue": "ICCAD",
     "year": 2025,
-    "count": 120
+    "count": 133
   },
   "records": [
     {
@@ -841,6 +841,32 @@
       "publisherUrl": "https://doi.org/10.1109/iciscae66104.2025.11307694"
     },
     {
+      "id": "doi:10.1109/iciscae66104.2025.11307201",
+      "source": "library",
+      "kind": "conference",
+      "title": "The Underwater Image Degradation Analysis Algorithm Based on GAN Network",
+      "authors": [
+        "Jianzhang Li",
+        "Yueran Zhang",
+        "Zixuan Zhao"
+      ],
+      "summary": "",
+      "venue": "ICCAD",
+      "venueName": "ICCAD",
+      "area": "EDA",
+      "year": 2025,
+      "month": "",
+      "track": "未标注 Track",
+      "published": "2025-09-27",
+      "pages": "546-550",
+      "doi": "10.1109/iciscae66104.2025.11307201",
+      "dblpKey": "",
+      "dblpUrl": "",
+      "url": "https://ieeexplore.ieee.org/document/11307201/",
+      "publisher": "IEEE",
+      "publisherUrl": "https://doi.org/10.1109/iciscae66104.2025.11307201"
+    },
+    {
       "id": "doi:10.1109/iciscae66104.2025.11307440",
       "source": "library",
       "kind": "conference",
@@ -921,6 +947,65 @@
       "publisherUrl": "https://doi.org/10.1109/iciscae66104.2025.11307301"
     },
     {
+      "id": "doi:10.1109/iciscae66104.2025.11307777",
+      "source": "library",
+      "kind": "conference",
+      "title": "Research on the Intelligent Operation and Maintenance System of Fishery-photovoltaic Stations Robot Enabled by Reinforcement Learning",
+      "authors": [
+        "Lei Tang",
+        "Wende Wang",
+        "Yangcan Fu",
+        "Hongming Li",
+        "Lin Wang",
+        "Bingfeng Zhao"
+      ],
+      "summary": "",
+      "venue": "ICCAD",
+      "venueName": "ICCAD",
+      "area": "EDA",
+      "year": 2025,
+      "month": "",
+      "track": "未标注 Track",
+      "published": "2025-09-27",
+      "pages": "1193-1198",
+      "doi": "10.1109/iciscae66104.2025.11307777",
+      "dblpKey": "",
+      "dblpUrl": "",
+      "url": "https://ieeexplore.ieee.org/document/11307777/",
+      "publisher": "IEEE",
+      "publisherUrl": "https://doi.org/10.1109/iciscae66104.2025.11307777"
+    },
+    {
+      "id": "doi:10.1109/iciscae66104.2025.11307760",
+      "source": "library",
+      "kind": "conference",
+      "title": "Research on the Influence of Installing Sensors at the End of High-Voltage Bushings on Electric Field Distribution",
+      "authors": [
+        "Jia Dongming",
+        "Han Xiaokun",
+        "Ma Feng",
+        "Yang Zhe",
+        "Chen Dongwei",
+        "Zhao Xin",
+        "Yang Ning"
+      ],
+      "summary": "",
+      "venue": "ICCAD",
+      "venueName": "ICCAD",
+      "area": "EDA",
+      "year": 2025,
+      "month": "",
+      "track": "未标注 Track",
+      "published": "2025-09-27",
+      "pages": "615-618",
+      "doi": "10.1109/iciscae66104.2025.11307760",
+      "dblpKey": "",
+      "dblpUrl": "",
+      "url": "https://ieeexplore.ieee.org/document/11307760/",
+      "publisher": "IEEE",
+      "publisherUrl": "https://doi.org/10.1109/iciscae66104.2025.11307760"
+    },
+    {
       "id": "doi:10.1109/iciscae66104.2025.11307355",
       "source": "library",
       "kind": "conference",
@@ -943,6 +1028,56 @@
       "url": "https://ieeexplore.ieee.org/document/11307355/",
       "publisher": "IEEE",
       "publisherUrl": "https://doi.org/10.1109/iciscae66104.2025.11307355"
+    },
+    {
+      "id": "doi:10.1109/iciscae66104.2025.11307483",
+      "source": "library",
+      "kind": "conference",
+      "title": "Research on the Application of FUSA-YOLOv8 Model in Helmet Detection for Two-Wheeled Vehicle Riders",
+      "authors": [
+        "Yize Li"
+      ],
+      "summary": "",
+      "venue": "ICCAD",
+      "venueName": "ICCAD",
+      "area": "EDA",
+      "year": 2025,
+      "month": "",
+      "track": "未标注 Track",
+      "published": "2025-09-27",
+      "pages": "841-848",
+      "doi": "10.1109/iciscae66104.2025.11307483",
+      "dblpKey": "",
+      "dblpUrl": "",
+      "url": "https://ieeexplore.ieee.org/document/11307483/",
+      "publisher": "IEEE",
+      "publisherUrl": "https://doi.org/10.1109/iciscae66104.2025.11307483"
+    },
+    {
+      "id": "doi:10.1109/iciscae66104.2025.11307282",
+      "source": "library",
+      "kind": "conference",
+      "title": "Research on the Application of Deep Learning in HVAC Load Forecasting",
+      "authors": [
+        "Wu Chen",
+        "Min Li",
+        "Qingling Qiu"
+      ],
+      "summary": "",
+      "venue": "ICCAD",
+      "venueName": "ICCAD",
+      "area": "EDA",
+      "year": 2025,
+      "month": "",
+      "track": "未标注 Track",
+      "published": "2025-09-27",
+      "pages": "1437-1442",
+      "doi": "10.1109/iciscae66104.2025.11307282",
+      "dblpKey": "",
+      "dblpUrl": "",
+      "url": "https://ieeexplore.ieee.org/document/11307282/",
+      "publisher": "IEEE",
+      "publisherUrl": "https://doi.org/10.1109/iciscae66104.2025.11307282"
     },
     {
       "id": "doi:10.1109/iciscae66104.2025.11307365",
@@ -1127,6 +1262,32 @@
       "url": "https://ieeexplore.ieee.org/document/11307430/",
       "publisher": "IEEE",
       "publisherUrl": "https://doi.org/10.1109/iciscae66104.2025.11307430"
+    },
+    {
+      "id": "doi:10.1109/iciscae66104.2025.11307761",
+      "source": "library",
+      "kind": "conference",
+      "title": "Research on Optimization of Crushed Stone Detection Based on Convolutional Neural Network",
+      "authors": [
+        "Yiran Zhang",
+        "Huihong Zhang",
+        "Huipeng Cai"
+      ],
+      "summary": "",
+      "venue": "ICCAD",
+      "venueName": "ICCAD",
+      "area": "EDA",
+      "year": 2025,
+      "month": "",
+      "track": "未标注 Track",
+      "published": "2025-09-27",
+      "pages": "1094-1098",
+      "doi": "10.1109/iciscae66104.2025.11307761",
+      "dblpKey": "",
+      "dblpUrl": "",
+      "url": "https://ieeexplore.ieee.org/document/11307761/",
+      "publisher": "IEEE",
+      "publisherUrl": "https://doi.org/10.1109/iciscae66104.2025.11307761"
     },
     {
       "id": "doi:10.1109/iciscae66104.2025.11307723",
@@ -1420,6 +1581,33 @@
       "publisherUrl": "https://doi.org/10.1109/iciscae66104.2025.11307691"
     },
     {
+      "id": "doi:10.1109/iciscae66104.2025.11307750",
+      "source": "library",
+      "kind": "conference",
+      "title": "Predicting miRNA-mRNA Interactions with XGBoost and Expression-based Features",
+      "authors": [
+        "Zhiping Sun",
+        "Ling Guo",
+        "Minghua Liu",
+        "Jia Mu"
+      ],
+      "summary": "",
+      "venue": "ICCAD",
+      "venueName": "ICCAD",
+      "area": "EDA",
+      "year": 2025,
+      "month": "",
+      "track": "未标注 Track",
+      "published": "2025-09-27",
+      "pages": "269-272",
+      "doi": "10.1109/iciscae66104.2025.11307750",
+      "dblpKey": "",
+      "dblpUrl": "",
+      "url": "https://ieeexplore.ieee.org/document/11307750/",
+      "publisher": "IEEE",
+      "publisherUrl": "https://doi.org/10.1109/iciscae66104.2025.11307750"
+    },
+    {
       "id": "doi:10.1109/iciscae66104.2025.11307232",
       "source": "library",
       "kind": "conference",
@@ -1443,6 +1631,31 @@
       "url": "https://ieeexplore.ieee.org/document/11307232/",
       "publisher": "IEEE",
       "publisherUrl": "https://doi.org/10.1109/iciscae66104.2025.11307232"
+    },
+    {
+      "id": "doi:10.1109/iciscae66104.2025.11307422",
+      "source": "library",
+      "kind": "conference",
+      "title": "Optimizing Network Performance Through AI Driven Algorithm Selection in Dynamic Environments",
+      "authors": [
+        "Dongyan Xu",
+        "Zheng Zhang"
+      ],
+      "summary": "",
+      "venue": "ICCAD",
+      "venueName": "ICCAD",
+      "area": "EDA",
+      "year": 2025,
+      "month": "",
+      "track": "未标注 Track",
+      "published": "2025-09-27",
+      "pages": "1018-1022",
+      "doi": "10.1109/iciscae66104.2025.11307422",
+      "dblpKey": "",
+      "dblpUrl": "",
+      "url": "https://ieeexplore.ieee.org/document/11307422/",
+      "publisher": "IEEE",
+      "publisherUrl": "https://doi.org/10.1109/iciscae66104.2025.11307422"
     },
     {
       "id": "doi:10.1109/iciscae66104.2025.11307476",
@@ -1500,6 +1713,33 @@
       "url": "https://ieeexplore.ieee.org/document/11307758/",
       "publisher": "IEEE",
       "publisherUrl": "https://doi.org/10.1109/iciscae66104.2025.11307758"
+    },
+    {
+      "id": "doi:10.1109/iciscae66104.2025.11307732",
+      "source": "library",
+      "kind": "conference",
+      "title": "Optimal Modeling and Application of Active Power Security Correction of Provincial Power Grid",
+      "authors": [
+        "Wenzhong Li",
+        "Duanhong Zhang",
+        "Yan Lv",
+        "Xichen Tian"
+      ],
+      "summary": "",
+      "venue": "ICCAD",
+      "venueName": "ICCAD",
+      "area": "EDA",
+      "year": 2025,
+      "month": "",
+      "track": "未标注 Track",
+      "published": "2025-09-27",
+      "pages": "175-179",
+      "doi": "10.1109/iciscae66104.2025.11307732",
+      "dblpKey": "",
+      "dblpUrl": "",
+      "url": "https://ieeexplore.ieee.org/document/11307732/",
+      "publisher": "IEEE",
+      "publisherUrl": "https://doi.org/10.1109/iciscae66104.2025.11307732"
     },
     {
       "id": "doi:10.1109/iciscae66104.2025.11307794",
@@ -1764,6 +2004,33 @@
       "url": "https://ieeexplore.ieee.org/document/11307432/",
       "publisher": "IEEE",
       "publisherUrl": "https://doi.org/10.1109/iciscae66104.2025.11307432"
+    },
+    {
+      "id": "doi:10.1109/iciscae66104.2025.11307714",
+      "source": "library",
+      "kind": "conference",
+      "title": "Graph Coloring-Based PCI Assignment Problem and its Solution with Improved Simulated Annealing Algorithm",
+      "authors": [
+        "Jiaxian Liang",
+        "Haomin Liu",
+        "Zeyu Hu",
+        "Wenpei Jia"
+      ],
+      "summary": "",
+      "venue": "ICCAD",
+      "venueName": "ICCAD",
+      "area": "EDA",
+      "year": 2025,
+      "month": "",
+      "track": "未标注 Track",
+      "published": "2025-09-27",
+      "pages": "819-826",
+      "doi": "10.1109/iciscae66104.2025.11307714",
+      "dblpKey": "",
+      "dblpUrl": "",
+      "url": "https://ieeexplore.ieee.org/document/11307714/",
+      "publisher": "IEEE",
+      "publisherUrl": "https://doi.org/10.1109/iciscae66104.2025.11307714"
     },
     {
       "id": "doi:10.1109/iciscae66104.2025.11307684",
@@ -2117,6 +2384,33 @@
       "publisherUrl": "https://doi.org/10.1109/iciscae66104.2025.11307726"
     },
     {
+      "id": "doi:10.1109/iciscae66104.2025.11307348",
+      "source": "library",
+      "kind": "conference",
+      "title": "Construction of Fault Diagnosis Model for Ship Electronic and Electrical Equipment Based on Deep Learning",
+      "authors": [
+        "Qingyun Sun",
+        "Bin Wang",
+        "Wentao Cui",
+        "Xuegang Zhao"
+      ],
+      "summary": "",
+      "venue": "ICCAD",
+      "venueName": "ICCAD",
+      "area": "EDA",
+      "year": 2025,
+      "month": "",
+      "track": "未标注 Track",
+      "published": "2025-09-27",
+      "pages": "1171-1175",
+      "doi": "10.1109/iciscae66104.2025.11307348",
+      "dblpKey": "",
+      "dblpUrl": "",
+      "url": "https://ieeexplore.ieee.org/document/11307348/",
+      "publisher": "IEEE",
+      "publisherUrl": "https://doi.org/10.1109/iciscae66104.2025.11307348"
+    },
+    {
       "id": "doi:10.1109/iciscae66104.2025.11307716",
       "source": "library",
       "kind": "conference",
@@ -2143,6 +2437,30 @@
       "url": "https://ieeexplore.ieee.org/document/11307716/",
       "publisher": "IEEE",
       "publisherUrl": "https://doi.org/10.1109/iciscae66104.2025.11307716"
+    },
+    {
+      "id": "doi:10.1109/iciscae66104.2025.11307747",
+      "source": "library",
+      "kind": "conference",
+      "title": "Application of Multi Objective Optimization Algorithm in AGV Path Planning and Scheduling of Automated Port",
+      "authors": [
+        "Yi Zhang"
+      ],
+      "summary": "",
+      "venue": "ICCAD",
+      "venueName": "ICCAD",
+      "area": "EDA",
+      "year": 2025,
+      "month": "",
+      "track": "未标注 Track",
+      "published": "2025-09-27",
+      "pages": "569-574",
+      "doi": "10.1109/iciscae66104.2025.11307747",
+      "dblpKey": "",
+      "dblpUrl": "",
+      "url": "https://ieeexplore.ieee.org/document/11307747/",
+      "publisher": "IEEE",
+      "publisherUrl": "https://doi.org/10.1109/iciscae66104.2025.11307747"
     },
     {
       "id": "doi:10.1109/iciscae66104.2025.11307332",
@@ -2218,6 +2536,32 @@
       "url": "https://ieeexplore.ieee.org/document/11307344/",
       "publisher": "IEEE",
       "publisherUrl": "https://doi.org/10.1109/iciscae66104.2025.11307344"
+    },
+    {
+      "id": "doi:10.1109/iciscae66104.2025.11307328",
+      "source": "library",
+      "kind": "conference",
+      "title": "Aircraft Wire Harness Plug Installation Sequence Detection Method Based on Learnable Attention Region",
+      "authors": [
+        "Yihuan Xu",
+        "Jingjing Guo",
+        "Rui Yang"
+      ],
+      "summary": "",
+      "venue": "ICCAD",
+      "venueName": "ICCAD",
+      "area": "EDA",
+      "year": 2025,
+      "month": "",
+      "track": "未标注 Track",
+      "published": "2025-09-27",
+      "pages": "253-257",
+      "doi": "10.1109/iciscae66104.2025.11307328",
+      "dblpKey": "",
+      "dblpUrl": "",
+      "url": "https://ieeexplore.ieee.org/document/11307328/",
+      "publisher": "IEEE",
+      "publisherUrl": "https://doi.org/10.1109/iciscae66104.2025.11307328"
     },
     {
       "id": "doi:10.1109/iciscae66104.2025.11307383",

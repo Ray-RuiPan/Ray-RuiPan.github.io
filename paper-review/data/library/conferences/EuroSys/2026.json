@@ -2,7 +2,7 @@
   "meta": {
     "venue": "EuroSys",
     "year": 2026,
-    "count": 533
+    "count": 561
   },
   "records": [
     {
@@ -1417,6 +1417,34 @@
       "publisherUrl": "https://doi.org/10.1109/cits70307.2026.11637366"
     },
     {
+      "id": "doi:10.1109/cits70307.2026.11637268",
+      "source": "library",
+      "kind": "conference",
+      "title": "Emergence of Post Quantum Cryptography with the Support of Blockchain Technology",
+      "authors": [
+        "Akriti Kushwaha",
+        "Mohammad S. Obaidat",
+        "Anshika Pandey",
+        "Sanjeev Kumar Dwivedi",
+        "Ruhul Amin"
+      ],
+      "summary": "",
+      "venue": "EuroSys",
+      "venueName": "EuroSys",
+      "area": "Systems",
+      "year": 2026,
+      "month": "",
+      "track": "未标注 Track",
+      "published": "2026-07-01",
+      "pages": "1-6",
+      "doi": "10.1109/cits70307.2026.11637268",
+      "dblpKey": "",
+      "dblpUrl": "",
+      "url": "https://ieeexplore.ieee.org/document/11637268/",
+      "publisher": "IEEE",
+      "publisherUrl": "https://doi.org/10.1109/cits70307.2026.11637268"
+    },
+    {
       "id": "doi:10.1109/cits70307.2026.11637352",
       "source": "library",
       "kind": "conference",
@@ -1498,6 +1526,60 @@
       "url": "https://ieeexplore.ieee.org/document/11637169/",
       "publisher": "IEEE",
       "publisherUrl": "https://doi.org/10.1109/cits70307.2026.11637169"
+    },
+    {
+      "id": "doi:10.1109/cits70307.2026.11637332",
+      "source": "library",
+      "kind": "conference",
+      "title": "Autonomous Patrol with Real-Time Transformer-Based Detection and Operator Override for UAV Surveillance",
+      "authors": [
+        "Nikolaos Almalis",
+        "Konstantinos Papantoniou Chatzigiosis",
+        "Nikolaos Armenakis",
+        "George Tsihrintzis"
+      ],
+      "summary": "",
+      "venue": "EuroSys",
+      "venueName": "EuroSys",
+      "area": "Systems",
+      "year": 2026,
+      "month": "",
+      "track": "未标注 Track",
+      "published": "2026-07-01",
+      "pages": "1-8",
+      "doi": "10.1109/cits70307.2026.11637332",
+      "dblpKey": "",
+      "dblpUrl": "",
+      "url": "https://ieeexplore.ieee.org/document/11637332/",
+      "publisher": "IEEE",
+      "publisherUrl": "https://doi.org/10.1109/cits70307.2026.11637332"
+    },
+    {
+      "id": "doi:10.1109/cits70307.2026.11637186",
+      "source": "library",
+      "kind": "conference",
+      "title": "Anomaly Detection in Imbalanced Cellular Networks Via Transfer Learning",
+      "authors": [
+        "Nooruddin Noonari",
+        "Mário Antunes",
+        "Daniel Corujo",
+        "Francisco J. Ferrão"
+      ],
+      "summary": "",
+      "venue": "EuroSys",
+      "venueName": "EuroSys",
+      "area": "Systems",
+      "year": 2026,
+      "month": "",
+      "track": "未标注 Track",
+      "published": "2026-07-01",
+      "pages": "1-8",
+      "doi": "10.1109/cits70307.2026.11637186",
+      "dblpKey": "",
+      "dblpUrl": "",
+      "url": "https://ieeexplore.ieee.org/document/11637186/",
+      "publisher": "IEEE",
+      "publisherUrl": "https://doi.org/10.1109/cits70307.2026.11637186"
     },
     {
       "id": "doi:10.1109/cits70307.2026.11637146",
@@ -1712,6 +1794,32 @@
       "publisherUrl": "https://doi.org/10.1109/cits70307.2026.11637308"
     },
     {
+      "id": "doi:10.1109/cits70307.2026.11637329",
+      "source": "library",
+      "kind": "conference",
+      "title": "A Memory-Augmented Self-Improvement Framework Using Reinforcement Learning and LLM-Generated Educational Contexts",
+      "authors": [
+        "Michail Tselepatiotis",
+        "Efthimios Alepis",
+        "Maria Virvou"
+      ],
+      "summary": "",
+      "venue": "EuroSys",
+      "venueName": "EuroSys",
+      "area": "Systems",
+      "year": 2026,
+      "month": "",
+      "track": "未标注 Track",
+      "published": "2026-07-01",
+      "pages": "1-8",
+      "doi": "10.1109/cits70307.2026.11637329",
+      "dblpKey": "",
+      "dblpUrl": "",
+      "url": "https://ieeexplore.ieee.org/document/11637329/",
+      "publisher": "IEEE",
+      "publisherUrl": "https://doi.org/10.1109/cits70307.2026.11637329"
+    },
+    {
       "id": "doi:10.1109/cits70307.2026.11637157",
       "source": "library",
       "kind": "conference",
@@ -1736,6 +1844,33 @@
       "url": "https://ieeexplore.ieee.org/document/11637157/",
       "publisher": "IEEE",
       "publisherUrl": "https://doi.org/10.1109/cits70307.2026.11637157"
+    },
+    {
+      "id": "doi:10.1109/cits70307.2026.11637238",
+      "source": "library",
+      "kind": "conference",
+      "title": "A Generative AI-Based Virtual Consultant for Residential Building Energy Modelling and Retrofit Decision Support",
+      "authors": [
+        "Mohammad Saffari",
+        "Timothy Ivare",
+        "Adamantios Bampoulas",
+        "Eleni Mangina"
+      ],
+      "summary": "",
+      "venue": "EuroSys",
+      "venueName": "EuroSys",
+      "area": "Systems",
+      "year": 2026,
+      "month": "",
+      "track": "未标注 Track",
+      "published": "2026-07-01",
+      "pages": "1-8",
+      "doi": "10.1109/cits70307.2026.11637238",
+      "dblpKey": "",
+      "dblpUrl": "",
+      "url": "https://ieeexplore.ieee.org/document/11637238/",
+      "publisher": "IEEE",
+      "publisherUrl": "https://doi.org/10.1109/cits70307.2026.11637238"
     },
     {
       "id": "doi:10.1109/cits70307.2026.11637223",
@@ -10287,6 +10422,59 @@
       "publisherUrl": "https://doi.org/10.1109/icccs69761.2026.11613330"
     },
     {
+      "id": "doi:10.1109/icccs69761.2026.11613526",
+      "source": "library",
+      "kind": "conference",
+      "title": "Semantic-Guided Mamba-UNet Diffusion for Low-Light Image Enhancement",
+      "authors": [
+        "Shiyun Lin",
+        "Suqi Zhang",
+        "Xiaoguang Ma"
+      ],
+      "summary": "",
+      "venue": "EuroSys",
+      "venueName": "EuroSys",
+      "area": "Systems",
+      "year": 2026,
+      "month": "",
+      "track": "未标注 Track",
+      "published": "2026-04-01",
+      "pages": "647-652",
+      "doi": "10.1109/icccs69761.2026.11613526",
+      "dblpKey": "",
+      "dblpUrl": "",
+      "url": "https://ieeexplore.ieee.org/document/11613526/",
+      "publisher": "IEEE",
+      "publisherUrl": "https://doi.org/10.1109/icccs69761.2026.11613526"
+    },
+    {
+      "id": "doi:10.1109/icccs69761.2026.11613520",
+      "source": "library",
+      "kind": "conference",
+      "title": "SecureFed: A Multi-Stage Framework for Privacy-Preserving Federated Learning Via Dynamic Noise and Sparse Encoding",
+      "authors": [
+        "Liyuan Zhang",
+        "Nafei Zhu",
+        "Jingsha He",
+        "Anca Delia Jurcut"
+      ],
+      "summary": "",
+      "venue": "EuroSys",
+      "venueName": "EuroSys",
+      "area": "Systems",
+      "year": 2026,
+      "month": "",
+      "track": "未标注 Track",
+      "published": "2026-04-01",
+      "pages": "863-870",
+      "doi": "10.1109/icccs69761.2026.11613520",
+      "dblpKey": "",
+      "dblpUrl": "",
+      "url": "https://ieeexplore.ieee.org/document/11613520/",
+      "publisher": "IEEE",
+      "publisherUrl": "https://doi.org/10.1109/icccs69761.2026.11613520"
+    },
+    {
       "id": "doi:10.1109/icccs69761.2026.11613211",
       "source": "library",
       "kind": "conference",
@@ -10444,6 +10632,34 @@
       "url": "https://ieeexplore.ieee.org/document/11613412/",
       "publisher": "IEEE",
       "publisherUrl": "https://doi.org/10.1109/icccs69761.2026.11613412"
+    },
+    {
+      "id": "doi:10.1109/icccs69761.2026.11613503",
+      "source": "library",
+      "kind": "conference",
+      "title": "Research on the Risk Assessment System for International Submarine Cable Engineering Projects",
+      "authors": [
+        "Bing Zhang",
+        "Bin Zeng",
+        "Wentao Jiang",
+        "Yurong Guo",
+        "Wanchun Hou"
+      ],
+      "summary": "",
+      "venue": "EuroSys",
+      "venueName": "EuroSys",
+      "area": "Systems",
+      "year": 2026,
+      "month": "",
+      "track": "未标注 Track",
+      "published": "2026-04-01",
+      "pages": "1285-1292",
+      "doi": "10.1109/icccs69761.2026.11613503",
+      "dblpKey": "",
+      "dblpUrl": "",
+      "url": "https://ieeexplore.ieee.org/document/11613503/",
+      "publisher": "IEEE",
+      "publisherUrl": "https://doi.org/10.1109/icccs69761.2026.11613503"
     },
     {
       "id": "doi:10.1109/icccs69761.2026.11613456",
@@ -10770,6 +10986,31 @@
       "publisherUrl": "https://doi.org/10.1109/icccs69761.2026.11613531"
     },
     {
+      "id": "doi:10.1109/icccs69761.2026.11613300",
+      "source": "library",
+      "kind": "conference",
+      "title": "Path-Compressed Trie for Efficient KV Cache Reuse",
+      "authors": [
+        "Biao Wang",
+        "Yun Xu"
+      ],
+      "summary": "",
+      "venue": "EuroSys",
+      "venueName": "EuroSys",
+      "area": "Systems",
+      "year": 2026,
+      "month": "",
+      "track": "未标注 Track",
+      "published": "2026-04-01",
+      "pages": "1089-1093",
+      "doi": "10.1109/icccs69761.2026.11613300",
+      "dblpKey": "",
+      "dblpUrl": "",
+      "url": "https://ieeexplore.ieee.org/document/11613300/",
+      "publisher": "IEEE",
+      "publisherUrl": "https://doi.org/10.1109/icccs69761.2026.11613300"
+    },
+    {
       "id": "doi:10.1109/icccs69761.2026.11613448",
       "source": "library",
       "kind": "conference",
@@ -10850,6 +11091,32 @@
       "url": "https://ieeexplore.ieee.org/document/11613367/",
       "publisher": "IEEE",
       "publisherUrl": "https://doi.org/10.1109/icccs69761.2026.11613367"
+    },
+    {
+      "id": "doi:10.1109/icccs69761.2026.11613451",
+      "source": "library",
+      "kind": "conference",
+      "title": "OEF-Mamba: Omnidirectional Edge Feature Mamba for High-Resolution Road Extraction in Remote Sensing Imagery",
+      "authors": [
+        "Sheng Sun",
+        "Zerong Feng",
+        "Taotao Xu"
+      ],
+      "summary": "",
+      "venue": "EuroSys",
+      "venueName": "EuroSys",
+      "area": "Systems",
+      "year": 2026,
+      "month": "",
+      "track": "未标注 Track",
+      "published": "2026-04-01",
+      "pages": "726-731",
+      "doi": "10.1109/icccs69761.2026.11613451",
+      "dblpKey": "",
+      "dblpUrl": "",
+      "url": "https://ieeexplore.ieee.org/document/11613451/",
+      "publisher": "IEEE",
+      "publisherUrl": "https://doi.org/10.1109/icccs69761.2026.11613451"
     },
     {
       "id": "doi:10.1109/icccs69761.2026.11613207",
@@ -11197,6 +11464,33 @@
       "publisherUrl": "https://doi.org/10.1109/icccs69761.2026.11613349"
     },
     {
+      "id": "doi:10.1109/icccs69761.2026.11613459",
+      "source": "library",
+      "kind": "conference",
+      "title": "MDAformer: Efficient Multivariate Time Series Forecasting Via Multi-Scale Feature Distillation and Dual Attention",
+      "authors": [
+        "Zeyu Hu",
+        "Wu Le",
+        "Zhenhong Jia",
+        "Huihui Fan"
+      ],
+      "summary": "",
+      "venue": "EuroSys",
+      "venueName": "EuroSys",
+      "area": "Systems",
+      "year": 2026,
+      "month": "",
+      "track": "未标注 Track",
+      "published": "2026-04-01",
+      "pages": "1304-1307",
+      "doi": "10.1109/icccs69761.2026.11613459",
+      "dblpKey": "",
+      "dblpUrl": "",
+      "url": "https://ieeexplore.ieee.org/document/11613459/",
+      "publisher": "IEEE",
+      "publisherUrl": "https://doi.org/10.1109/icccs69761.2026.11613459"
+    },
+    {
       "id": "doi:10.1109/icccs69761.2026.11613379",
       "source": "library",
       "kind": "conference",
@@ -11495,6 +11789,33 @@
       "publisherUrl": "https://doi.org/10.1109/icccs69761.2026.11613501"
     },
     {
+      "id": "doi:10.1109/icccs69761.2026.11613331",
+      "source": "library",
+      "kind": "conference",
+      "title": "Instance Segmentation and Contour Extraction Method for Open Curves in Engineering Drawings",
+      "authors": [
+        "Chenjia Niu",
+        "Lu Wu",
+        "Ning Li",
+        "Ning Xu"
+      ],
+      "summary": "",
+      "venue": "EuroSys",
+      "venueName": "EuroSys",
+      "area": "Systems",
+      "year": 2026,
+      "month": "",
+      "track": "未标注 Track",
+      "published": "2026-04-01",
+      "pages": "665-670",
+      "doi": "10.1109/icccs69761.2026.11613331",
+      "dblpKey": "",
+      "dblpUrl": "",
+      "url": "https://ieeexplore.ieee.org/document/11613331/",
+      "publisher": "IEEE",
+      "publisherUrl": "https://doi.org/10.1109/icccs69761.2026.11613331"
+    },
+    {
       "id": "doi:10.1109/icccs69761.2026.11613372",
       "source": "library",
       "kind": "conference",
@@ -11604,6 +11925,31 @@
       "url": "https://ieeexplore.ieee.org/document/11613266/",
       "publisher": "IEEE",
       "publisherUrl": "https://doi.org/10.1109/icccs69761.2026.11613266"
+    },
+    {
+      "id": "doi:10.1109/icccs69761.2026.11613386",
+      "source": "library",
+      "kind": "conference",
+      "title": "Hierarchical Spatiotemporal Feature Fusion for Robust Anomaly Detection in Distributed Acoustic Sensing with a VMD-WPD Heterogeneous Stacking Ensemble",
+      "authors": [
+        "Zhuorui Zhang",
+        "Mohd Aftar Abu Bakar"
+      ],
+      "summary": "",
+      "venue": "EuroSys",
+      "venueName": "EuroSys",
+      "area": "Systems",
+      "year": 2026,
+      "month": "",
+      "track": "未标注 Track",
+      "published": "2026-04-01",
+      "pages": "1037-1042",
+      "doi": "10.1109/icccs69761.2026.11613386",
+      "dblpKey": "",
+      "dblpUrl": "",
+      "url": "https://ieeexplore.ieee.org/document/11613386/",
+      "publisher": "IEEE",
+      "publisherUrl": "https://doi.org/10.1109/icccs69761.2026.11613386"
     },
     {
       "id": "doi:10.1109/icccs69761.2026.11613276",
@@ -11964,6 +12310,32 @@
       "publisherUrl": "https://doi.org/10.1109/icccs69761.2026.11613323"
     },
     {
+      "id": "doi:10.1109/icccs69761.2026.11613270",
+      "source": "library",
+      "kind": "conference",
+      "title": "Efficient Traffic Flow Prediction via Scene-Aware Fusion Teacher Distillation",
+      "authors": [
+        "Mingqiu Lei",
+        "Weijun Ren",
+        "Jirui Wang"
+      ],
+      "summary": "",
+      "venue": "EuroSys",
+      "venueName": "EuroSys",
+      "area": "Systems",
+      "year": 2026,
+      "month": "",
+      "track": "未标注 Track",
+      "published": "2026-04-01",
+      "pages": "1314-1318",
+      "doi": "10.1109/icccs69761.2026.11613270",
+      "dblpKey": "",
+      "dblpUrl": "",
+      "url": "https://ieeexplore.ieee.org/document/11613270/",
+      "publisher": "IEEE",
+      "publisherUrl": "https://doi.org/10.1109/icccs69761.2026.11613270"
+    },
+    {
       "id": "doi:10.1109/icccs69761.2026.11613359",
       "source": "library",
       "kind": "conference",
@@ -12158,6 +12530,32 @@
       "url": "https://ieeexplore.ieee.org/document/11613388/",
       "publisher": "IEEE",
       "publisherUrl": "https://doi.org/10.1109/icccs69761.2026.11613388"
+    },
+    {
+      "id": "doi:10.1109/icccs69761.2026.11613249",
+      "source": "library",
+      "kind": "conference",
+      "title": "Design and Implementation of High-Performance and Low-Power Spread-Spectrum Clock Phase-Locked Loop Based on Ring Oscillator",
+      "authors": [
+        "Rui Zhong",
+        "Zhenmin Li",
+        "Yukun Song"
+      ],
+      "summary": "",
+      "venue": "EuroSys",
+      "venueName": "EuroSys",
+      "area": "Systems",
+      "year": 2026,
+      "month": "",
+      "track": "未标注 Track",
+      "published": "2026-04-01",
+      "pages": "334-339",
+      "doi": "10.1109/icccs69761.2026.11613249",
+      "dblpKey": "",
+      "dblpUrl": "",
+      "url": "https://ieeexplore.ieee.org/document/11613249/",
+      "publisher": "IEEE",
+      "publisherUrl": "https://doi.org/10.1109/icccs69761.2026.11613249"
     },
     {
       "id": "doi:10.1109/icccs69761.2026.11613396",
@@ -12479,6 +12877,32 @@
       "publisherUrl": "https://doi.org/10.1109/icccs69761.2026.11613374"
     },
     {
+      "id": "doi:10.1109/icccs69761.2026.11613278",
+      "source": "library",
+      "kind": "conference",
+      "title": "Construction and Evaluation of Chain-Level Trustworthiness Function for SFC",
+      "authors": [
+        "Zhen Wang",
+        "Yue Tang",
+        "Yao Ma"
+      ],
+      "summary": "",
+      "venue": "EuroSys",
+      "venueName": "EuroSys",
+      "area": "Systems",
+      "year": 2026,
+      "month": "",
+      "track": "未标注 Track",
+      "published": "2026-04-01",
+      "pages": "915-920",
+      "doi": "10.1109/icccs69761.2026.11613278",
+      "dblpKey": "",
+      "dblpUrl": "",
+      "url": "https://ieeexplore.ieee.org/document/11613278/",
+      "publisher": "IEEE",
+      "publisherUrl": "https://doi.org/10.1109/icccs69761.2026.11613278"
+    },
+    {
       "id": "doi:10.1109/icccs69761.2026.11613346",
       "source": "library",
       "kind": "conference",
@@ -12561,6 +12985,59 @@
       "url": "https://ieeexplore.ieee.org/document/11613285/",
       "publisher": "IEEE",
       "publisherUrl": "https://doi.org/10.1109/icccs69761.2026.11613285"
+    },
+    {
+      "id": "doi:10.1109/icccs69761.2026.11613230",
+      "source": "library",
+      "kind": "conference",
+      "title": "CT-3DUNet-GAN: A Spatiotemporal-Integrated 3D U-Net with Adversarial Learning for Infrared Cloud Image Prediction",
+      "authors": [
+        "Zicong Zhang",
+        "Wenfeng Li",
+        "Jun Liu",
+        "Kanglian Zhao",
+        "Fengrui Fu"
+      ],
+      "summary": "",
+      "venue": "EuroSys",
+      "venueName": "EuroSys",
+      "area": "Systems",
+      "year": 2026,
+      "month": "",
+      "track": "未标注 Track",
+      "published": "2026-04-01",
+      "pages": "738-743",
+      "doi": "10.1109/icccs69761.2026.11613230",
+      "dblpKey": "",
+      "dblpUrl": "",
+      "url": "https://ieeexplore.ieee.org/document/11613230/",
+      "publisher": "IEEE",
+      "publisherUrl": "https://doi.org/10.1109/icccs69761.2026.11613230"
+    },
+    {
+      "id": "doi:10.1109/icccs69761.2026.11613409",
+      "source": "library",
+      "kind": "conference",
+      "title": "CFO-AV: Cross-Modal Adaptive Conflict-Aware Framework for Audio-Visual Deepfake Detection",
+      "authors": [
+        "Shuheng Tang",
+        "Peng Zhang"
+      ],
+      "summary": "",
+      "venue": "EuroSys",
+      "venueName": "EuroSys",
+      "area": "Systems",
+      "year": 2026,
+      "month": "",
+      "track": "未标注 Track",
+      "published": "2026-04-01",
+      "pages": "1069-1076",
+      "doi": "10.1109/icccs69761.2026.11613409",
+      "dblpKey": "",
+      "dblpUrl": "",
+      "url": "https://ieeexplore.ieee.org/document/11613409/",
+      "publisher": "IEEE",
+      "publisherUrl": "https://doi.org/10.1109/icccs69761.2026.11613409"
     },
     {
       "id": "doi:10.1109/icccs69761.2026.11613377",
@@ -12778,6 +13255,32 @@
       "publisherUrl": "https://doi.org/10.1109/icccs69761.2026.11613267"
     },
     {
+      "id": "doi:10.1109/icccs69761.2026.11613436",
+      "source": "library",
+      "kind": "conference",
+      "title": "An Efficient Method of Drawing 3D Sea Map",
+      "authors": [
+        "Zhenkui Miao",
+        "Baigen He",
+        "Gongjian Zhou"
+      ],
+      "summary": "",
+      "venue": "EuroSys",
+      "venueName": "EuroSys",
+      "area": "Systems",
+      "year": 2026,
+      "month": "",
+      "track": "未标注 Track",
+      "published": "2026-04-01",
+      "pages": "744-747",
+      "doi": "10.1109/icccs69761.2026.11613436",
+      "dblpKey": "",
+      "dblpUrl": "",
+      "url": "https://ieeexplore.ieee.org/document/11613436/",
+      "publisher": "IEEE",
+      "publisherUrl": "https://doi.org/10.1109/icccs69761.2026.11613436"
+    },
+    {
       "id": "doi:10.1109/icccs69761.2026.11613522",
       "source": "library",
       "kind": "conference",
@@ -12935,6 +13438,35 @@
       "url": "https://ieeexplore.ieee.org/document/11613253/",
       "publisher": "IEEE",
       "publisherUrl": "https://doi.org/10.1109/icccs69761.2026.11613253"
+    },
+    {
+      "id": "doi:10.1109/icccs69761.2026.11613328",
+      "source": "library",
+      "kind": "conference",
+      "title": "AGL-Net: An Attention-Guided Lightweight Network with Pruning and Distillation for Cotton Disease Detection",
+      "authors": [
+        "Peng Ouyang",
+        "Le Wu",
+        "Zhenhong Jia",
+        "Jiajia Wang",
+        "Gang Zhou",
+        "Ting Chen"
+      ],
+      "summary": "",
+      "venue": "EuroSys",
+      "venueName": "EuroSys",
+      "area": "Systems",
+      "year": 2026,
+      "month": "",
+      "track": "未标注 Track",
+      "published": "2026-04-01",
+      "pages": "754-759",
+      "doi": "10.1109/icccs69761.2026.11613328",
+      "dblpKey": "",
+      "dblpUrl": "",
+      "url": "https://ieeexplore.ieee.org/document/11613328/",
+      "publisher": "IEEE",
+      "publisherUrl": "https://doi.org/10.1109/icccs69761.2026.11613328"
     },
     {
       "id": "doi:10.1109/icccs69761.2026.11613519",
@@ -13285,6 +13817,31 @@
       "publisherUrl": "https://doi.org/10.1109/icccs69761.2026.11613220"
     },
     {
+      "id": "doi:10.1109/icccs69761.2026.11613376",
+      "source": "library",
+      "kind": "conference",
+      "title": "A Multimodal Fake News Detection Framework Based on Dual-Process Cognition and Mixture of Experts",
+      "authors": [
+        "Liangkun Feng",
+        "Yanhua Liu"
+      ],
+      "summary": "",
+      "venue": "EuroSys",
+      "venueName": "EuroSys",
+      "area": "Systems",
+      "year": 2026,
+      "month": "",
+      "track": "未标注 Track",
+      "published": "2026-04-01",
+      "pages": "1203-1208",
+      "doi": "10.1109/icccs69761.2026.11613376",
+      "dblpKey": "",
+      "dblpUrl": "",
+      "url": "https://ieeexplore.ieee.org/document/11613376/",
+      "publisher": "IEEE",
+      "publisherUrl": "https://doi.org/10.1109/icccs69761.2026.11613376"
+    },
+    {
       "id": "doi:10.1109/icccs69761.2026.11613248",
       "source": "library",
       "kind": "conference",
@@ -13439,6 +13996,34 @@
       "url": "https://ieeexplore.ieee.org/document/11613277/",
       "publisher": "IEEE",
       "publisherUrl": "https://doi.org/10.1109/icccs69761.2026.11613277"
+    },
+    {
+      "id": "doi:10.1109/icccs69761.2026.11613304",
+      "source": "library",
+      "kind": "conference",
+      "title": "A Fast SAR Back-Projection Algorithm Based on Dual-Stream Buffering and 2D Range Interpolation in GPU",
+      "authors": [
+        "Xuwan Zhang",
+        "Zhihua He",
+        "Luhui You",
+        "Chunhui Kong",
+        "Lina Han"
+      ],
+      "summary": "",
+      "venue": "EuroSys",
+      "venueName": "EuroSys",
+      "area": "Systems",
+      "year": 2026,
+      "month": "",
+      "track": "未标注 Track",
+      "published": "2026-04-01",
+      "pages": "732-737",
+      "doi": "10.1109/icccs69761.2026.11613304",
+      "dblpKey": "",
+      "dblpUrl": "",
+      "url": "https://ieeexplore.ieee.org/document/11613304/",
+      "publisher": "IEEE",
+      "publisherUrl": "https://doi.org/10.1109/icccs69761.2026.11613304"
     },
     {
       "id": "doi:10.1109/icccs69761.2026.11613343",
@@ -13680,6 +14265,31 @@
       "url": "https://ieeexplore.ieee.org/document/11447781/",
       "publisher": "IEEE",
       "publisherUrl": "https://doi.org/10.1109/icosci66700.2026.11447781"
+    },
+    {
+      "id": "doi:10.1109/icosci66700.2026.11447595",
+      "source": "library",
+      "kind": "conference",
+      "title": "Strategic Cognition and Artificial Diplomacy: Designing Human-AI Collaboration Architectures for International Negotiation Environments",
+      "authors": [
+        "Plamen Teodosiev",
+        "Stefan Markov"
+      ],
+      "summary": "",
+      "venue": "EuroSys",
+      "venueName": "EuroSys",
+      "area": "Systems",
+      "year": 2026,
+      "month": "",
+      "track": "未标注 Track",
+      "published": "2026-01-15",
+      "pages": "1-6",
+      "doi": "10.1109/icosci66700.2026.11447595",
+      "dblpKey": "",
+      "dblpUrl": "",
+      "url": "https://ieeexplore.ieee.org/document/11447595/",
+      "publisher": "IEEE",
+      "publisherUrl": "https://doi.org/10.1109/icosci66700.2026.11447595"
     },
     {
       "id": "doi:10.1109/icosci66700.2026.11447969",
@@ -13951,6 +14561,32 @@
       "url": "https://ieeexplore.ieee.org/document/11447764/",
       "publisher": "IEEE",
       "publisherUrl": "https://doi.org/10.1109/icosci66700.2026.11447764"
+    },
+    {
+      "id": "doi:10.1109/icosci66700.2026.11447998",
+      "source": "library",
+      "kind": "conference",
+      "title": "Laptop Recommendation System Using K-Means Clustering Algorithm",
+      "authors": [
+        "Sheikh Anas Danial Sheikh Roslan",
+        "Nik Marsyahariani Nik Daud",
+        "Norlina Mohd Sabri"
+      ],
+      "summary": "",
+      "venue": "EuroSys",
+      "venueName": "EuroSys",
+      "area": "Systems",
+      "year": 2026,
+      "month": "",
+      "track": "未标注 Track",
+      "published": "2026-01-15",
+      "pages": "1-6",
+      "doi": "10.1109/icosci66700.2026.11447998",
+      "dblpKey": "",
+      "dblpUrl": "",
+      "url": "https://ieeexplore.ieee.org/document/11447998/",
+      "publisher": "IEEE",
+      "publisherUrl": "https://doi.org/10.1109/icosci66700.2026.11447998"
     },
     {
       "id": "doi:10.1109/icosci66700.2026.11447752",
@@ -14462,6 +15098,32 @@
       "publisherUrl": "https://doi.org/10.1109/icosci66700.2026.11447538"
     },
     {
+      "id": "doi:10.1109/icosci66700.2026.11448067",
+      "source": "library",
+      "kind": "conference",
+      "title": "Designing NFT Based Interfaces for Cultural Heritage Cognitive and Usability Strategies in Qiang Embroidery",
+      "authors": [
+        "Fangqin Zheng",
+        "Muhamad Fairus Kamaruzaman",
+        "Rusmawati Ghazali"
+      ],
+      "summary": "",
+      "venue": "EuroSys",
+      "venueName": "EuroSys",
+      "area": "Systems",
+      "year": 2026,
+      "month": "",
+      "track": "未标注 Track",
+      "published": "2026-01-15",
+      "pages": "1-6",
+      "doi": "10.1109/icosci66700.2026.11448067",
+      "dblpKey": "",
+      "dblpUrl": "",
+      "url": "https://ieeexplore.ieee.org/document/11448067/",
+      "publisher": "IEEE",
+      "publisherUrl": "https://doi.org/10.1109/icosci66700.2026.11448067"
+    },
+    {
       "id": "doi:10.1109/icosci66700.2026.11447950",
       "source": "library",
       "kind": "conference",
@@ -14516,6 +15178,34 @@
       "url": "https://ieeexplore.ieee.org/document/11447966/",
       "publisher": "IEEE",
       "publisherUrl": "https://doi.org/10.1109/icosci66700.2026.11447966"
+    },
+    {
+      "id": "doi:10.1109/icosci66700.2026.11447837",
+      "source": "library",
+      "kind": "conference",
+      "title": "Corn Leaf Disease Recognition Using Convolutional Neural Network DenseNet",
+      "authors": [
+        "Mohamad Shahrulnizam Rosmadi",
+        "Ahmad Nazmi Fadzal",
+        "Wan Muhammad Ikhwan Wan Mohammad",
+        "Nazuha Fadzal",
+        "Ahmad Nazri Fadzal"
+      ],
+      "summary": "",
+      "venue": "EuroSys",
+      "venueName": "EuroSys",
+      "area": "Systems",
+      "year": 2026,
+      "month": "",
+      "track": "未标注 Track",
+      "published": "2026-01-15",
+      "pages": "1-6",
+      "doi": "10.1109/icosci66700.2026.11447837",
+      "dblpKey": "",
+      "dblpUrl": "",
+      "url": "https://ieeexplore.ieee.org/document/11447837/",
+      "publisher": "IEEE",
+      "publisherUrl": "https://doi.org/10.1109/icosci66700.2026.11447837"
     },
     {
       "id": "doi:10.1109/icosci66700.2026.11447551",
@@ -14627,6 +15317,60 @@
       "url": "https://ieeexplore.ieee.org/document/11448002/",
       "publisher": "IEEE",
       "publisherUrl": "https://doi.org/10.1109/icosci66700.2026.11448002"
+    },
+    {
+      "id": "doi:10.1109/icosci66700.2026.11448009",
+      "source": "library",
+      "kind": "conference",
+      "title": "Attendance Verification System Using Google Advertising Identifier (GAID)",
+      "authors": [
+        "Noor Ashitah Abu Othman",
+        "Adam Iqmal Norhisham",
+        "Nurul Huda Nik Zulkipli",
+        "Khyrina Airin Fariza Abu Samah"
+      ],
+      "summary": "",
+      "venue": "EuroSys",
+      "venueName": "EuroSys",
+      "area": "Systems",
+      "year": 2026,
+      "month": "",
+      "track": "未标注 Track",
+      "published": "2026-01-15",
+      "pages": "1-5",
+      "doi": "10.1109/icosci66700.2026.11448009",
+      "dblpKey": "",
+      "dblpUrl": "",
+      "url": "https://ieeexplore.ieee.org/document/11448009/",
+      "publisher": "IEEE",
+      "publisherUrl": "https://doi.org/10.1109/icosci66700.2026.11448009"
+    },
+    {
+      "id": "doi:10.1109/icosci66700.2026.11447632",
+      "source": "library",
+      "kind": "conference",
+      "title": "An Intra-Business E-Commerce System for Agent-Publisher Collaboration in Book Publishing",
+      "authors": [
+        "Nurliyana Nabilah Md Saman",
+        "Nor Azila Awang Abu Bakar",
+        "Nik Marsyahariani Nik Daud",
+        "Norlina Mohd Sabri"
+      ],
+      "summary": "",
+      "venue": "EuroSys",
+      "venueName": "EuroSys",
+      "area": "Systems",
+      "year": 2026,
+      "month": "",
+      "track": "未标注 Track",
+      "published": "2026-01-15",
+      "pages": "1-6",
+      "doi": "10.1109/icosci66700.2026.11447632",
+      "dblpKey": "",
+      "dblpUrl": "",
+      "url": "https://ieeexplore.ieee.org/document/11447632/",
+      "publisher": "IEEE",
+      "publisherUrl": "https://doi.org/10.1109/icosci66700.2026.11447632"
     },
     {
       "id": "doi:10.1109/icosci66700.2026.11447603",

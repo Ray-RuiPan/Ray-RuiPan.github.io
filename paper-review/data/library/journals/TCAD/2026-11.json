@@ -2,7 +2,7 @@
   "meta": {
     "journal": "TCAD",
     "month": "2026-11",
-    "count": 119
+    "count": 120
   },
   "records": [
     {
@@ -592,6 +592,40 @@
       "url": "https://doi.org/10.1109/tcad.2026.3667094",
       "publisher": "IEEE",
       "publisherUrl": "https://doi.org/10.1109/tcad.2026.3667094"
+    },
+    {
+      "id": "doi:10.1109/tcad.2026.3692071",
+      "source": "library",
+      "kind": "journal",
+      "title": "SenseHD: A 40-μW 8-bit Accelerator Wake-Up Circuit for Always-On Smart IoT Sensor Monitoring",
+      "authors": [
+        "Andrew Ding",
+        "Sungheon Jeong",
+        "Xuyang Liu",
+        "Hamza E. Barkam",
+        "Tamoghno Das",
+        "Shaahin Angizi",
+        "Nader Bagherzadeh",
+        "Mohsen Imani"
+      ],
+      "summary": "",
+      "venue": "TCAD",
+      "venueName": "TCAD",
+      "journalName": "IEEE Transactions on Computer-Aided Design of Integrated Circuits and Systems",
+      "area": "EDA",
+      "year": 2026,
+      "month": "2026-11",
+      "track": "未标注 Track",
+      "published": "2026-11-01",
+      "volume": "45",
+      "issue": "11",
+      "pages": "6425-6436",
+      "doi": "10.1109/tcad.2026.3692071",
+      "dblpKey": "",
+      "dblpUrl": "",
+      "url": "https://doi.org/10.1109/tcad.2026.3692071",
+      "publisher": "IEEE",
+      "publisherUrl": "https://doi.org/10.1109/tcad.2026.3692071"
     },
     {
       "id": "doi:10.1109/tcad.2026.3663889",
