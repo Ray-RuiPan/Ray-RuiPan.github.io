@@ -12,6 +12,8 @@ on:
     # arXiv RSS can lag behind the 10:00 Beijing check. Poll through the
     # afternoon; the fetch script skips unchanged feeds.
     - cron: "0,30 7-10 * * *"
+    # Some arXiv batches arrive late in Beijing; check again before midnight.
+    - cron: "45,55 15 * * *"
   workflow_dispatch:
 
 permissions:

@@ -501,7 +501,8 @@ function wireEvents() {
   els.reloadButton.addEventListener("click", async () => {
     try {
       await loadArchiveIndex();
-      await loadPapers(state.selectedPath);
+      await loadPapers("data/papers.json");
+      els.dateSelect.value = "data/papers.json";
     } catch (error) {
       els.statusText.textContent = "加载失败";
       console.error(error);

@@ -3369,6 +3369,32 @@
       "publisherUrl": "https://doi.org/10.1109/fccm62733.2025.00022"
     },
     {
+      "id": "doi:10.1109/fccm62733.2025.00019",
+      "source": "library",
+      "kind": "conference",
+      "title": "Ph.D. Project: Floorplan Quality Prediction for HLS Design Exploration on Multi-Die FPGA",
+      "authors": [
+        "Haoran Xue",
+        "Teng Wang",
+        "Chao Wang"
+      ],
+      "summary": "",
+      "venue": "FPT",
+      "venueName": "FPT",
+      "area": "Reconfigurable Computing",
+      "year": 2025,
+      "month": "",
+      "track": "未标注 Track",
+      "published": "2025-05-04",
+      "pages": "302-303",
+      "doi": "10.1109/fccm62733.2025.00019",
+      "dblpKey": "",
+      "dblpUrl": "",
+      "url": "https://ieeexplore.ieee.org/document/11008935/",
+      "publisher": "IEEE",
+      "publisherUrl": "https://doi.org/10.1109/fccm62733.2025.00019"
+    },
+    {
       "id": "doi:10.1109/fccm62733.2025.00018",
       "source": "library",
       "kind": "conference",
@@ -4733,32 +4759,6 @@
       "url": "https://ieeexplore.ieee.org/document/11008963/",
       "publisher": "IEEE",
       "publisherUrl": "https://doi.org/10.1109/fccm62733.2025.00015"
-    },
-    {
-      "id": "doi:10.1109/fccm62733.2025.00019",
-      "source": "library",
-      "kind": "conference",
-      "title": "Ph.D. Project: Floorplan Quality Prediction for HLS Design Exploration on Multi-Die FPGA",
-      "authors": [
-        "Haoran Xue",
-        "Teng Wang",
-        "Chao Wang"
-      ],
-      "summary": "",
-      "venue": "FPT",
-      "venueName": "FPT",
-      "area": "Reconfigurable Computing",
-      "year": 2025,
-      "month": "",
-      "track": "未标注 Track",
-      "published": "2025-05-01",
-      "pages": "302-303",
-      "doi": "10.1109/fccm62733.2025.00019",
-      "dblpKey": "",
-      "dblpUrl": "",
-      "url": "https://ieeexplore.ieee.org/document/11008935/",
-      "publisher": "IEEE",
-      "publisherUrl": "https://doi.org/10.1109/fccm62733.2025.00019"
     },
     {
       "id": "doi:10.1145/3706628.3708827",

@@ -2851,6 +2851,32 @@
       "publisherUrl": "https://doi.org/10.1109/dac63849.2025.11132566"
     },
     {
+      "id": "doi:10.1109/dac63849.2025.11133406",
+      "source": "library",
+      "kind": "conference",
+      "title": "PyraNet: A Multi-Layered Hierarchical Dataset for Verilog",
+      "authors": [
+        "Bardia Nadimi",
+        "Ghali Omar Boutaib",
+        "Hao Zheng"
+      ],
+      "summary": "",
+      "venue": "DAC",
+      "venueName": "DAC",
+      "area": "EDA",
+      "year": 2025,
+      "month": "",
+      "track": "未标注 Track",
+      "published": "2025-06-22",
+      "pages": "1-7",
+      "doi": "10.1109/dac63849.2025.11133406",
+      "dblpKey": "",
+      "dblpUrl": "",
+      "url": "https://ieeexplore.ieee.org/document/11133406/",
+      "publisher": "IEEE",
+      "publisherUrl": "https://doi.org/10.1109/dac63849.2025.11133406"
+    },
+    {
       "id": "doi:10.1109/dac63849.2025.11133195",
       "source": "library",
       "kind": "conference",
@@ -7515,6 +7541,36 @@
       "url": "https://ieeexplore.ieee.org/document/11132467/",
       "publisher": "IEEE",
       "publisherUrl": "https://doi.org/10.1109/dac63849.2025.11132467"
+    },
+    {
+      "id": "doi:10.1109/dac63849.2025.11132627",
+      "source": "library",
+      "kind": "conference",
+      "title": "GoPTX: Fine-grained GPU Kernel Fusion by PTX-level Instruction Flow Weaving",
+      "authors": [
+        "Kan Wu",
+        "Zejia Lin",
+        "Mengyue Xi",
+        "Zhongchun Zheng",
+        "Wenxuan Pan",
+        "Xianwei Zhang",
+        "Yutong Lu"
+      ],
+      "summary": "",
+      "venue": "DAC",
+      "venueName": "DAC",
+      "area": "EDA",
+      "year": 2025,
+      "month": "",
+      "track": "未标注 Track",
+      "published": "2025-06-22",
+      "pages": "1-7",
+      "doi": "10.1109/dac63849.2025.11132627",
+      "dblpKey": "",
+      "dblpUrl": "",
+      "url": "https://ieeexplore.ieee.org/document/11132627/",
+      "publisher": "IEEE",
+      "publisherUrl": "https://doi.org/10.1109/dac63849.2025.11132627"
     },
     {
       "id": "doi:10.1109/dac63849.2025.11133303",
@@ -12750,32 +12806,6 @@
       "publisherUrl": "https://doi.org/10.1109/dac63849.2025.11132950"
     },
     {
-      "id": "doi:10.1109/dac63849.2025.11133406",
-      "source": "library",
-      "kind": "conference",
-      "title": "PyraNet: A Multi-Layered Hierarchical Dataset for Verilog",
-      "authors": [
-        "Bardia Nadimi",
-        "Omar Boutaib",
-        "Hao Zheng"
-      ],
-      "summary": "",
-      "venue": "DAC",
-      "venueName": "DAC",
-      "area": "EDA",
-      "year": 2025,
-      "month": "",
-      "track": "未标注 Track",
-      "published": "2025-06-01",
-      "pages": "1-7",
-      "doi": "10.1109/dac63849.2025.11133406",
-      "dblpKey": "",
-      "dblpUrl": "",
-      "url": "https://ieeexplore.ieee.org/document/11133406/",
-      "publisher": "IEEE",
-      "publisherUrl": "https://doi.org/10.1109/dac63849.2025.11133406"
-    },
-    {
       "id": "doi:10.1109/dac63849.2025.11132417",
       "source": "library",
       "kind": "conference",
@@ -12809,36 +12839,6 @@
       "url": "https://ieeexplore.ieee.org/document/11132417/",
       "publisher": "IEEE",
       "publisherUrl": "https://doi.org/10.1109/dac63849.2025.11132417"
-    },
-    {
-      "id": "doi:10.1109/dac63849.2025.11132627",
-      "source": "library",
-      "kind": "conference",
-      "title": "GoPTX: Fine-grained GPU Kernel Fusion by PTX-level Instruction Flow Weaving",
-      "authors": [
-        "Kan Wu",
-        "Zejia Lin",
-        "Mengyue Xi",
-        "Zhongchun Zheng",
-        "Wenxuan Pan",
-        "Xianwei Zhang",
-        "Yutong Lu"
-      ],
-      "summary": "",
-      "venue": "DAC",
-      "venueName": "DAC",
-      "area": "EDA",
-      "year": 2025,
-      "month": "",
-      "track": "未标注 Track",
-      "published": "2025-06-01",
-      "pages": "1-7",
-      "doi": "10.1109/dac63849.2025.11132627",
-      "dblpKey": "",
-      "dblpUrl": "",
-      "url": "https://ieeexplore.ieee.org/document/11132627/",
-      "publisher": "IEEE",
-      "publisherUrl": "https://doi.org/10.1109/dac63849.2025.11132627"
     },
     {
       "id": "doi:10.1109/dac63849.2025.11132631",

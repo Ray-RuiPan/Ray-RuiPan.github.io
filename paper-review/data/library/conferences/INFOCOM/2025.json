@@ -2,7 +2,7 @@
   "meta": {
     "venue": "INFOCOM",
     "year": 2025,
-    "count": 1069
+    "count": 1027
   },
   "records": [
     {
@@ -303,32 +303,6 @@
       "publisherUrl": "https://doi.org/10.1109/iccc68654.2025.11438026"
     },
     {
-      "id": "doi:10.1109/iccc68654.2025.11438239",
-      "source": "library",
-      "kind": "conference",
-      "title": "UA-UATD: An Uncertainty-Aware Underwater Acoustic Target Detection Strategy via Deep Evidential Learning",
-      "authors": [
-        "Chaofan Ma",
-        "Zhongzhe Xiao",
-        "Min Huang"
-      ],
-      "summary": "",
-      "venue": "INFOCOM",
-      "venueName": "INFOCOM",
-      "area": "Networking",
-      "year": 2025,
-      "month": "",
-      "track": "未标注 Track",
-      "published": "2025-12-12",
-      "pages": "2133-2137",
-      "doi": "10.1109/iccc68654.2025.11438239",
-      "dblpKey": "",
-      "dblpUrl": "",
-      "url": "https://ieeexplore.ieee.org/document/11438239/",
-      "publisher": "IEEE",
-      "publisherUrl": "https://doi.org/10.1109/iccc68654.2025.11438239"
-    },
-    {
       "id": "doi:10.1109/iccc68654.2025.11438133",
       "source": "library",
       "kind": "conference",
@@ -354,6 +328,37 @@
       "url": "https://ieeexplore.ieee.org/document/11438133/",
       "publisher": "IEEE",
       "publisherUrl": "https://doi.org/10.1109/iccc68654.2025.11438133"
+    },
+    {
+      "id": "doi:10.1109/iccc68654.2025.11437753",
+      "source": "library",
+      "kind": "conference",
+      "title": "Transparent Relay Backhaul Architecture and Adaptive Hovering Height Optimization for Tethered UAV Base Stations",
+      "authors": [
+        "Lingjun Xu",
+        "Jing Li",
+        "Tao Lv",
+        "Hongfa Li",
+        "Peng Gu",
+        "Xiaoyan Jiang",
+        "Qingyu Cai",
+        "Wenhui Ma"
+      ],
+      "summary": "",
+      "venue": "INFOCOM",
+      "venueName": "INFOCOM",
+      "area": "Networking",
+      "year": 2025,
+      "month": "",
+      "track": "未标注 Track",
+      "published": "2025-12-12",
+      "pages": "1804-1807",
+      "doi": "10.1109/iccc68654.2025.11437753",
+      "dblpKey": "",
+      "dblpUrl": "",
+      "url": "https://ieeexplore.ieee.org/document/11437753/",
+      "publisher": "IEEE",
+      "publisherUrl": "https://doi.org/10.1109/iccc68654.2025.11437753"
     },
     {
       "id": "doi:10.1109/iccc68654.2025.11437832",
@@ -412,33 +417,6 @@
       "url": "https://ieeexplore.ieee.org/document/11438002/",
       "publisher": "IEEE",
       "publisherUrl": "https://doi.org/10.1109/iccc68654.2025.11438002"
-    },
-    {
-      "id": "doi:10.1109/iccc68654.2025.11437690",
-      "source": "library",
-      "kind": "conference",
-      "title": "Towards Perceptual Fidelity: KDE-Peak-Based JND Modeling for Point Cloud Attribute Compression",
-      "authors": [
-        "Mengting Yu",
-        "Luqian Bai",
-        "Zhang Chen",
-        "Shuai Wan"
-      ],
-      "summary": "",
-      "venue": "INFOCOM",
-      "venueName": "INFOCOM",
-      "area": "Networking",
-      "year": 2025,
-      "month": "",
-      "track": "未标注 Track",
-      "published": "2025-12-12",
-      "pages": "1083-1088",
-      "doi": "10.1109/iccc68654.2025.11437690",
-      "dblpKey": "",
-      "dblpUrl": "",
-      "url": "https://ieeexplore.ieee.org/document/11437690/",
-      "publisher": "IEEE",
-      "publisherUrl": "https://doi.org/10.1109/iccc68654.2025.11437690"
     },
     {
       "id": "doi:10.1109/iccc68654.2025.11437849",
@@ -520,33 +498,6 @@
       "publisherUrl": "https://doi.org/10.1109/iccc68654.2025.11438093"
     },
     {
-      "id": "doi:10.1109/iccc68654.2025.11438134",
-      "source": "library",
-      "kind": "conference",
-      "title": "Three-Loop PID Parameters Auto-Tuning for Ball-Screw-Driven PMSM Servo Systems Based on LinuxCNC",
-      "authors": [
-        "Luan Haoxuan",
-        "Zhen Liaomo",
-        "Li Beibei",
-        "Qu Liang"
-      ],
-      "summary": "",
-      "venue": "INFOCOM",
-      "venueName": "INFOCOM",
-      "area": "Networking",
-      "year": 2025,
-      "month": "",
-      "track": "未标注 Track",
-      "published": "2025-12-12",
-      "pages": "2355-2359",
-      "doi": "10.1109/iccc68654.2025.11438134",
-      "dblpKey": "",
-      "dblpUrl": "",
-      "url": "https://ieeexplore.ieee.org/document/11438134/",
-      "publisher": "IEEE",
-      "publisherUrl": "https://doi.org/10.1109/iccc68654.2025.11438134"
-    },
-    {
       "id": "doi:10.1109/iccc68654.2025.11437921",
       "source": "library",
       "kind": "conference",
@@ -601,60 +552,6 @@
       "url": "https://ieeexplore.ieee.org/document/11437744/",
       "publisher": "IEEE",
       "publisherUrl": "https://doi.org/10.1109/iccc68654.2025.11437744"
-    },
-    {
-      "id": "doi:10.1109/iccc68654.2025.11437793",
-      "source": "library",
-      "kind": "conference",
-      "title": "Temporal-Enhanced Multi-Branch Graph Convolution Network for Human Action Recognition",
-      "authors": [
-        "Feiqing Zhang",
-        "Shihao Feng",
-        "Zhenyu Yin",
-        "Leile Ma",
-        "Junwei Liu"
-      ],
-      "summary": "",
-      "venue": "INFOCOM",
-      "venueName": "INFOCOM",
-      "area": "Networking",
-      "year": 2025,
-      "month": "",
-      "track": "未标注 Track",
-      "published": "2025-12-12",
-      "pages": "820-824",
-      "doi": "10.1109/iccc68654.2025.11437793",
-      "dblpKey": "",
-      "dblpUrl": "",
-      "url": "https://ieeexplore.ieee.org/document/11437793/",
-      "publisher": "IEEE",
-      "publisherUrl": "https://doi.org/10.1109/iccc68654.2025.11437793"
-    },
-    {
-      "id": "doi:10.1109/iccc68654.2025.11437760",
-      "source": "library",
-      "kind": "conference",
-      "title": "Task-Aware Remote Sensing Image Semantic Segmentation via Multi-Layer Semantic Fields and Adaptive Decoding",
-      "authors": [
-        "Tengfei Sun",
-        "Shixing Zhang",
-        "Peng Bei"
-      ],
-      "summary": "",
-      "venue": "INFOCOM",
-      "venueName": "INFOCOM",
-      "area": "Networking",
-      "year": 2025,
-      "month": "",
-      "track": "未标注 Track",
-      "published": "2025-12-12",
-      "pages": "1063-1068",
-      "doi": "10.1109/iccc68654.2025.11437760",
-      "dblpKey": "",
-      "dblpUrl": "",
-      "url": "https://ieeexplore.ieee.org/document/11437760/",
-      "publisher": "IEEE",
-      "publisherUrl": "https://doi.org/10.1109/iccc68654.2025.11437760"
     },
     {
       "id": "doi:10.1109/iccc68654.2025.11437682",
@@ -1546,36 +1443,6 @@
       "publisherUrl": "https://doi.org/10.1109/iccc68654.2025.11437573"
     },
     {
-      "id": "doi:10.1109/iccc68654.2025.11437857",
-      "source": "library",
-      "kind": "conference",
-      "title": "Research on Traffic Sign Recognition Under Partial Occlusion Based on Deep Learning",
-      "authors": [
-        "Zhanfei Cao",
-        "Ling Xu",
-        "Cheng Yao",
-        "Xiaoling Cheng",
-        "Weiping Zhu",
-        "Yu Wang",
-        "Dongfei Wang"
-      ],
-      "summary": "",
-      "venue": "INFOCOM",
-      "venueName": "INFOCOM",
-      "area": "Networking",
-      "year": 2025,
-      "month": "",
-      "track": "未标注 Track",
-      "published": "2025-12-12",
-      "pages": "622-626",
-      "doi": "10.1109/iccc68654.2025.11437857",
-      "dblpKey": "",
-      "dblpUrl": "",
-      "url": "https://ieeexplore.ieee.org/document/11437857/",
-      "publisher": "IEEE",
-      "publisherUrl": "https://doi.org/10.1109/iccc68654.2025.11437857"
-    },
-    {
       "id": "doi:10.1109/iccc68654.2025.11437734",
       "source": "library",
       "kind": "conference",
@@ -1604,32 +1471,6 @@
       "publisherUrl": "https://doi.org/10.1109/iccc68654.2025.11437734"
     },
     {
-      "id": "doi:10.1109/iccc68654.2025.11437686",
-      "source": "library",
-      "kind": "conference",
-      "title": "Research on Statistical Distribution Characteristics of VHF Over-the-Horizon Communication Channel Resources",
-      "authors": [
-        "Chen Wei",
-        "Zhao Yuchao",
-        "Shi Jincheng"
-      ],
-      "summary": "",
-      "venue": "INFOCOM",
-      "venueName": "INFOCOM",
-      "area": "Networking",
-      "year": 2025,
-      "month": "",
-      "track": "未标注 Track",
-      "published": "2025-12-12",
-      "pages": "1563-1569",
-      "doi": "10.1109/iccc68654.2025.11437686",
-      "dblpKey": "",
-      "dblpUrl": "",
-      "url": "https://ieeexplore.ieee.org/document/11437686/",
-      "publisher": "IEEE",
-      "publisherUrl": "https://doi.org/10.1109/iccc68654.2025.11437686"
-    },
-    {
       "id": "doi:10.1109/iccc68654.2025.11437735",
       "source": "library",
       "kind": "conference",
@@ -1655,33 +1496,6 @@
       "url": "https://ieeexplore.ieee.org/document/11437735/",
       "publisher": "IEEE",
       "publisherUrl": "https://doi.org/10.1109/iccc68654.2025.11437735"
-    },
-    {
-      "id": "doi:10.1109/iccc68654.2025.11437729",
-      "source": "library",
-      "kind": "conference",
-      "title": "Research on Regression Model of Fire Occurrence Probability Based on Bayesian Theorem for Meteorological Data",
-      "authors": [
-        "Xiaochuan Wu",
-        "Zhenpeng An",
-        "Yitian Qiu",
-        "Di Zhang"
-      ],
-      "summary": "",
-      "venue": "INFOCOM",
-      "venueName": "INFOCOM",
-      "area": "Networking",
-      "year": 2025,
-      "month": "",
-      "track": "未标注 Track",
-      "published": "2025-12-12",
-      "pages": "129-133",
-      "doi": "10.1109/iccc68654.2025.11437729",
-      "dblpKey": "",
-      "dblpUrl": "",
-      "url": "https://ieeexplore.ieee.org/document/11437729/",
-      "publisher": "IEEE",
-      "publisherUrl": "https://doi.org/10.1109/iccc68654.2025.11437729"
     },
     {
       "id": "doi:10.1109/iccc68654.2025.11437982",
@@ -1953,17 +1767,19 @@
       "publisherUrl": "https://doi.org/10.1109/iccc68654.2025.11438015"
     },
     {
-      "id": "doi:10.1109/iccc68654.2025.11437756",
+      "id": "doi:10.1109/iccc68654.2025.11438236",
       "source": "library",
       "kind": "conference",
-      "title": "Research on Contour Error Prediction of Five-Axis CNC Machine Tools Based on CLA-Net",
+      "title": "Research on 5G-Enabled Immersive Remote Control Drone Method",
       "authors": [
-        "Xiyang Zhang",
-        "Juntao Li",
-        "Yi Hu",
-        "Yanqing Zhao",
-        "Di Wu",
-        "Zeng Tao"
+        "Lingjun Xu",
+        "Jing Li",
+        "Tao Lv",
+        "Hongfa Li",
+        "Peng Gu",
+        "Xiaoyan Jiang",
+        "Qingyu Cai",
+        "Wenhui Ma"
       ],
       "summary": "",
       "venue": "INFOCOM",
@@ -1973,40 +1789,13 @@
       "month": "",
       "track": "未标注 Track",
       "published": "2025-12-12",
-      "pages": "700-706",
-      "doi": "10.1109/iccc68654.2025.11437756",
+      "pages": "1739-1743",
+      "doi": "10.1109/iccc68654.2025.11438236",
       "dblpKey": "",
       "dblpUrl": "",
-      "url": "https://ieeexplore.ieee.org/document/11437756/",
+      "url": "https://ieeexplore.ieee.org/document/11438236/",
       "publisher": "IEEE",
-      "publisherUrl": "https://doi.org/10.1109/iccc68654.2025.11437756"
-    },
-    {
-      "id": "doi:10.1109/iccc68654.2025.11437935",
-      "source": "library",
-      "kind": "conference",
-      "title": "Research and Application of Collaborative Office Technology for Intelligent Pollution Prevention and Control",
-      "authors": [
-        "Bolin Qi",
-        "Hongliang Wang",
-        "Jing Xiao",
-        "Xinggang Wang"
-      ],
-      "summary": "",
-      "venue": "INFOCOM",
-      "venueName": "INFOCOM",
-      "area": "Networking",
-      "year": 2025,
-      "month": "",
-      "track": "未标注 Track",
-      "published": "2025-12-12",
-      "pages": "733-737",
-      "doi": "10.1109/iccc68654.2025.11437935",
-      "dblpKey": "",
-      "dblpUrl": "",
-      "url": "https://ieeexplore.ieee.org/document/11437935/",
-      "publisher": "IEEE",
-      "publisherUrl": "https://doi.org/10.1109/iccc68654.2025.11437935"
+      "publisherUrl": "https://doi.org/10.1109/iccc68654.2025.11438236"
     },
     {
       "id": "doi:10.1109/iccc68654.2025.11437704",
@@ -2148,32 +1937,6 @@
       "publisherUrl": "https://doi.org/10.1109/iccc68654.2025.11437618"
     },
     {
-      "id": "doi:10.1109/iccc68654.2025.11438007",
-      "source": "library",
-      "kind": "conference",
-      "title": "RDA-CycleGAN: Residual Dense Attention-Guided CycleGAN for Clutter Suppression in GPR Pavement Interlayer Distress Images",
-      "authors": [
-        "Xinru Wang",
-        "Congde Lu",
-        "Peng Zhang"
-      ],
-      "summary": "",
-      "venue": "INFOCOM",
-      "venueName": "INFOCOM",
-      "area": "Networking",
-      "year": 2025,
-      "month": "",
-      "track": "未标注 Track",
-      "published": "2025-12-12",
-      "pages": "1233-1237",
-      "doi": "10.1109/iccc68654.2025.11438007",
-      "dblpKey": "",
-      "dblpUrl": "",
-      "url": "https://ieeexplore.ieee.org/document/11438007/",
-      "publisher": "IEEE",
-      "publisherUrl": "https://doi.org/10.1109/iccc68654.2025.11438007"
-    },
-    {
       "id": "doi:10.1109/iccc68654.2025.11437599",
       "source": "library",
       "kind": "conference",
@@ -2201,59 +1964,6 @@
       "url": "https://ieeexplore.ieee.org/document/11437599/",
       "publisher": "IEEE",
       "publisherUrl": "https://doi.org/10.1109/iccc68654.2025.11437599"
-    },
-    {
-      "id": "doi:10.1109/iccc68654.2025.11437659",
-      "source": "library",
-      "kind": "conference",
-      "title": "Quantifying Macro and Micro-Level Predictors on Consumption Expenditure Using Bayesian Linear Regression Approach",
-      "authors": [
-        "Lee En",
-        "Thian Song Ong",
-        "Yvonne Lee"
-      ],
-      "summary": "",
-      "venue": "INFOCOM",
-      "venueName": "INFOCOM",
-      "area": "Networking",
-      "year": 2025,
-      "month": "",
-      "track": "未标注 Track",
-      "published": "2025-12-12",
-      "pages": "2427-2432",
-      "doi": "10.1109/iccc68654.2025.11437659",
-      "dblpKey": "",
-      "dblpUrl": "",
-      "url": "https://ieeexplore.ieee.org/document/11437659/",
-      "publisher": "IEEE",
-      "publisherUrl": "https://doi.org/10.1109/iccc68654.2025.11437659"
-    },
-    {
-      "id": "doi:10.1109/iccc68654.2025.11437975",
-      "source": "library",
-      "kind": "conference",
-      "title": "QSE-QA: A Question Space Expansion Framework for Creative and Diverse Answer Generation",
-      "authors": [
-        "Zhikai Mi",
-        "Bo Yu",
-        "Jianing Tong",
-        "Lijun Fu"
-      ],
-      "summary": "",
-      "venue": "INFOCOM",
-      "venueName": "INFOCOM",
-      "area": "Networking",
-      "year": 2025,
-      "month": "",
-      "track": "未标注 Track",
-      "published": "2025-12-12",
-      "pages": "494-498",
-      "doi": "10.1109/iccc68654.2025.11437975",
-      "dblpKey": "",
-      "dblpUrl": "",
-      "url": "https://ieeexplore.ieee.org/document/11437975/",
-      "publisher": "IEEE",
-      "publisherUrl": "https://doi.org/10.1109/iccc68654.2025.11437975"
     },
     {
       "id": "doi:10.1109/iccc68654.2025.11437593",
@@ -2366,32 +2076,6 @@
       "url": "https://ieeexplore.ieee.org/document/11437828/",
       "publisher": "IEEE",
       "publisherUrl": "https://doi.org/10.1109/iccc68654.2025.11437828"
-    },
-    {
-      "id": "doi:10.1109/iccc68654.2025.11438115",
-      "source": "library",
-      "kind": "conference",
-      "title": "Profit-Driven Multi-Item Data Dissemination Based on Deep Reinforcement Learning in Internet of Vehicles",
-      "authors": [
-        "Guangxiong Jin",
-        "Guangchao Chen",
-        "Shujuan Wang"
-      ],
-      "summary": "",
-      "venue": "INFOCOM",
-      "venueName": "INFOCOM",
-      "area": "Networking",
-      "year": 2025,
-      "month": "",
-      "track": "未标注 Track",
-      "published": "2025-12-12",
-      "pages": "1870-1874",
-      "doi": "10.1109/iccc68654.2025.11438115",
-      "dblpKey": "",
-      "dblpUrl": "",
-      "url": "https://ieeexplore.ieee.org/document/11438115/",
-      "publisher": "IEEE",
-      "publisherUrl": "https://doi.org/10.1109/iccc68654.2025.11438115"
     },
     {
       "id": "doi:10.1109/iccc68654.2025.11437776",
@@ -2527,35 +2211,6 @@
       "publisherUrl": "https://doi.org/10.1109/iccc68654.2025.11437817"
     },
     {
-      "id": "doi:10.1109/iccc68654.2025.11438103",
-      "source": "library",
-      "kind": "conference",
-      "title": "Performance Analysis of GDOP-Based Satellite Selection Methods for LEO Constellations",
-      "authors": [
-        "Bohan Zhang",
-        "Aijun Liu",
-        "Kegang Pan",
-        "Xiaohu Liang",
-        "Xin Lin",
-        "Fan Zhang"
-      ],
-      "summary": "",
-      "venue": "INFOCOM",
-      "venueName": "INFOCOM",
-      "area": "Networking",
-      "year": 2025,
-      "month": "",
-      "track": "未标注 Track",
-      "published": "2025-12-12",
-      "pages": "1679-1684",
-      "doi": "10.1109/iccc68654.2025.11438103",
-      "dblpKey": "",
-      "dblpUrl": "",
-      "url": "https://ieeexplore.ieee.org/document/11438103/",
-      "publisher": "IEEE",
-      "publisherUrl": "https://doi.org/10.1109/iccc68654.2025.11438103"
-    },
-    {
       "id": "doi:10.1109/iccc68654.2025.11437900",
       "source": "library",
       "kind": "conference",
@@ -2612,59 +2267,6 @@
       "url": "https://ieeexplore.ieee.org/document/11437878/",
       "publisher": "IEEE",
       "publisherUrl": "https://doi.org/10.1109/iccc68654.2025.11437878"
-    },
-    {
-      "id": "doi:10.1109/iccc68654.2025.11437656",
-      "source": "library",
-      "kind": "conference",
-      "title": "Optimization of Resource Scheduling in Digital Avatar Education Systems Using Distributed Deep Reinforcement Learning",
-      "authors": [
-        "Zhengchen Yu",
-        "Cen Gao",
-        "Weixing Lu",
-        "Shuaichen Wan"
-      ],
-      "summary": "",
-      "venue": "INFOCOM",
-      "venueName": "INFOCOM",
-      "area": "Networking",
-      "year": 2025,
-      "month": "",
-      "track": "未标注 Track",
-      "published": "2025-12-12",
-      "pages": "140-144",
-      "doi": "10.1109/iccc68654.2025.11437656",
-      "dblpKey": "",
-      "dblpUrl": "",
-      "url": "https://ieeexplore.ieee.org/document/11437656/",
-      "publisher": "IEEE",
-      "publisherUrl": "https://doi.org/10.1109/iccc68654.2025.11437656"
-    },
-    {
-      "id": "doi:10.1109/iccc68654.2025.11438042",
-      "source": "library",
-      "kind": "conference",
-      "title": "On the Adversarial Attack Analysis and Security Defense Scheme for Open-Set Modulation Recognition",
-      "authors": [
-        "Jiaying Han",
-        "Xiaodong Xu",
-        "Xiaowei Qin"
-      ],
-      "summary": "",
-      "venue": "INFOCOM",
-      "venueName": "INFOCOM",
-      "area": "Networking",
-      "year": 2025,
-      "month": "",
-      "track": "未标注 Track",
-      "published": "2025-12-12",
-      "pages": "1953-1958",
-      "doi": "10.1109/iccc68654.2025.11438042",
-      "dblpKey": "",
-      "dblpUrl": "",
-      "url": "https://ieeexplore.ieee.org/document/11438042/",
-      "publisher": "IEEE",
-      "publisherUrl": "https://doi.org/10.1109/iccc68654.2025.11438042"
     },
     {
       "id": "doi:10.1109/iccc68654.2025.11437804",
@@ -3238,35 +2840,6 @@
       "publisherUrl": "https://doi.org/10.1109/iccc68654.2025.11437829"
     },
     {
-      "id": "doi:10.1109/iccc68654.2025.11437616",
-      "source": "library",
-      "kind": "conference",
-      "title": "MaskDiff-TAD: Masked Diffusion Trajectory Imputation for Anomaly Detection",
-      "authors": [
-        "Qi Ouyang",
-        "Shuxin Liu",
-        "Ran Li",
-        "Junjie Zhang",
-        "Hongchang Chen",
-        "YanCheng Mu"
-      ],
-      "summary": "",
-      "venue": "INFOCOM",
-      "venueName": "INFOCOM",
-      "area": "Networking",
-      "year": 2025,
-      "month": "",
-      "track": "未标注 Track",
-      "published": "2025-12-12",
-      "pages": "1355-1361",
-      "doi": "10.1109/iccc68654.2025.11437616",
-      "dblpKey": "",
-      "dblpUrl": "",
-      "url": "https://ieeexplore.ieee.org/document/11437616/",
-      "publisher": "IEEE",
-      "publisherUrl": "https://doi.org/10.1109/iccc68654.2025.11437616"
-    },
-    {
       "id": "doi:10.1109/iccc68654.2025.11437769",
       "source": "library",
       "kind": "conference",
@@ -3406,33 +2979,6 @@
       "url": "https://ieeexplore.ieee.org/document/11437782/",
       "publisher": "IEEE",
       "publisherUrl": "https://doi.org/10.1109/iccc68654.2025.11437782"
-    },
-    {
-      "id": "doi:10.1109/iccc68654.2025.11437826",
-      "source": "library",
-      "kind": "conference",
-      "title": "Location-Aware Diffusion Models for Efficient and Robust Channel Estimation",
-      "authors": [
-        "Junhao Li",
-        "Zheng Chang",
-        "Jiali Zeng",
-        "Yuehong Gao"
-      ],
-      "summary": "",
-      "venue": "INFOCOM",
-      "venueName": "INFOCOM",
-      "area": "Networking",
-      "year": 2025,
-      "month": "",
-      "track": "未标注 Track",
-      "published": "2025-12-12",
-      "pages": "1477-1482",
-      "doi": "10.1109/iccc68654.2025.11437826",
-      "dblpKey": "",
-      "dblpUrl": "",
-      "url": "https://ieeexplore.ieee.org/document/11437826/",
-      "publisher": "IEEE",
-      "publisherUrl": "https://doi.org/10.1109/iccc68654.2025.11437826"
     },
     {
       "id": "doi:10.1109/iccc68654.2025.11438113",
@@ -3733,33 +3279,6 @@
       "publisherUrl": "https://doi.org/10.1109/iccc68654.2025.11437870"
     },
     {
-      "id": "doi:10.1109/iccc68654.2025.11437854",
-      "source": "library",
-      "kind": "conference",
-      "title": "KAT-ReID: Assessing the Viability of Kolmogorov-Arnold Transformers in Object Re-Identification",
-      "authors": [
-        "Muhammad Umair",
-        "Zhou Jun",
-        "Muhammad Hammad Musaddiq",
-        "Ahmad Muhammad"
-      ],
-      "summary": "",
-      "venue": "INFOCOM",
-      "venueName": "INFOCOM",
-      "area": "Networking",
-      "year": 2025,
-      "month": "",
-      "track": "未标注 Track",
-      "published": "2025-12-12",
-      "pages": "815-819",
-      "doi": "10.1109/iccc68654.2025.11437854",
-      "dblpKey": "",
-      "dblpUrl": "",
-      "url": "https://ieeexplore.ieee.org/document/11437854/",
-      "publisher": "IEEE",
-      "publisherUrl": "https://doi.org/10.1109/iccc68654.2025.11437854"
-    },
-    {
       "id": "doi:10.1109/iccc68654.2025.11438226",
       "source": "library",
       "kind": "conference",
@@ -3867,35 +3386,6 @@
       "url": "https://ieeexplore.ieee.org/document/11437658/",
       "publisher": "IEEE",
       "publisherUrl": "https://doi.org/10.1109/iccc68654.2025.11437658"
-    },
-    {
-      "id": "doi:10.1109/iccc68654.2025.11438153",
-      "source": "library",
-      "kind": "conference",
-      "title": "Joint Optimization for Relay-Aided Double-Hop RISs-Empowered O2I Communications",
-      "authors": [
-        "Xie Xie",
-        "Xufei Li",
-        "Jing Liang",
-        "Junsen Wang",
-        "Longqiang Ni",
-        "Huixu Luan"
-      ],
-      "summary": "",
-      "venue": "INFOCOM",
-      "venueName": "INFOCOM",
-      "area": "Networking",
-      "year": 2025,
-      "month": "",
-      "track": "未标注 Track",
-      "published": "2025-12-12",
-      "pages": "933-937",
-      "doi": "10.1109/iccc68654.2025.11438153",
-      "dblpKey": "",
-      "dblpUrl": "",
-      "url": "https://ieeexplore.ieee.org/document/11438153/",
-      "publisher": "IEEE",
-      "publisherUrl": "https://doi.org/10.1109/iccc68654.2025.11438153"
     },
     {
       "id": "doi:10.1109/iccc68654.2025.11437780",
@@ -4041,31 +3531,6 @@
       "publisherUrl": "https://doi.org/10.1109/iccc68654.2025.11437631"
     },
     {
-      "id": "doi:10.1109/iccc68654.2025.11437721",
-      "source": "library",
-      "kind": "conference",
-      "title": "Improved YOLOv11 with RFAConv and ASFF Fusion for Photovoltaic Panel Defect Detection",
-      "authors": [
-        "Wenhai Liu",
-        "Haijie Chen"
-      ],
-      "summary": "",
-      "venue": "INFOCOM",
-      "venueName": "INFOCOM",
-      "area": "Networking",
-      "year": 2025,
-      "month": "",
-      "track": "未标注 Track",
-      "published": "2025-12-12",
-      "pages": "922-926",
-      "doi": "10.1109/iccc68654.2025.11437721",
-      "dblpKey": "",
-      "dblpUrl": "",
-      "url": "https://ieeexplore.ieee.org/document/11437721/",
-      "publisher": "IEEE",
-      "publisherUrl": "https://doi.org/10.1109/iccc68654.2025.11437721"
-    },
-    {
       "id": "doi:10.1109/iccc68654.2025.11437983",
       "source": "library",
       "kind": "conference",
@@ -4089,33 +3554,6 @@
       "url": "https://ieeexplore.ieee.org/document/11437983/",
       "publisher": "IEEE",
       "publisherUrl": "https://doi.org/10.1109/iccc68654.2025.11437983"
-    },
-    {
-      "id": "doi:10.1109/iccc68654.2025.11437946",
-      "source": "library",
-      "kind": "conference",
-      "title": "Impact of Poisson Surface Reconstruction on Quality Assessment of Compressed Point Clouds",
-      "authors": [
-        "Zhang Chen",
-        "Luqian Bai",
-        "Mengting Yu",
-        "Shuai Wan"
-      ],
-      "summary": "",
-      "venue": "INFOCOM",
-      "venueName": "INFOCOM",
-      "area": "Networking",
-      "year": 2025,
-      "month": "",
-      "track": "未标注 Track",
-      "published": "2025-12-12",
-      "pages": "1099-1104",
-      "doi": "10.1109/iccc68654.2025.11437946",
-      "dblpKey": "",
-      "dblpUrl": "",
-      "url": "https://ieeexplore.ieee.org/document/11437946/",
-      "publisher": "IEEE",
-      "publisherUrl": "https://doi.org/10.1109/iccc68654.2025.11437946"
     },
     {
       "id": "doi:10.1109/iccc68654.2025.11437602",
@@ -4177,36 +3615,6 @@
       "url": "https://ieeexplore.ieee.org/document/11438054/",
       "publisher": "IEEE",
       "publisherUrl": "https://doi.org/10.1109/iccc68654.2025.11438054"
-    },
-    {
-      "id": "doi:10.1109/iccc68654.2025.11437992",
-      "source": "library",
-      "kind": "conference",
-      "title": "IRS Deployment Under Practical Channel Model: Joint Position and Rotation Optimization",
-      "authors": [
-        "De Xu",
-        "Tao Wang",
-        "Nuocheng Yang",
-        "Xinxin He",
-        "Changchuan Yin",
-        "Changsheng You",
-        "Haonan Tong"
-      ],
-      "summary": "",
-      "venue": "INFOCOM",
-      "venueName": "INFOCOM",
-      "area": "Networking",
-      "year": 2025,
-      "month": "",
-      "track": "未标注 Track",
-      "published": "2025-12-12",
-      "pages": "981-986",
-      "doi": "10.1109/iccc68654.2025.11437992",
-      "dblpKey": "",
-      "dblpUrl": "",
-      "url": "https://ieeexplore.ieee.org/document/11437992/",
-      "publisher": "IEEE",
-      "publisherUrl": "https://doi.org/10.1109/iccc68654.2025.11437992"
     },
     {
       "id": "doi:10.1109/iccc68654.2025.11438121",
@@ -4807,31 +4215,6 @@
       "publisherUrl": "https://doi.org/10.1109/iccc68654.2025.11438119"
     },
     {
-      "id": "doi:10.1109/iccc68654.2025.11437964",
-      "source": "library",
-      "kind": "conference",
-      "title": "Feature-Enhanced Parametric Physics-Informed Neural Network for Three-Dimensional Linear Elasticity Problems",
-      "authors": [
-        "Xu Liao",
-        "Zhong Liu"
-      ],
-      "summary": "",
-      "venue": "INFOCOM",
-      "venueName": "INFOCOM",
-      "area": "Networking",
-      "year": 2025,
-      "month": "",
-      "track": "未标注 Track",
-      "published": "2025-12-12",
-      "pages": "200-207",
-      "doi": "10.1109/iccc68654.2025.11437964",
-      "dblpKey": "",
-      "dblpUrl": "",
-      "url": "https://ieeexplore.ieee.org/document/11437964/",
-      "publisher": "IEEE",
-      "publisherUrl": "https://doi.org/10.1109/iccc68654.2025.11437964"
-    },
-    {
       "id": "doi:10.1109/iccc68654.2025.11437862",
       "source": "library",
       "kind": "conference",
@@ -5236,32 +4619,6 @@
       "url": "https://ieeexplore.ieee.org/document/11437749/",
       "publisher": "IEEE",
       "publisherUrl": "https://doi.org/10.1109/iccc68654.2025.11437749"
-    },
-    {
-      "id": "doi:10.1109/iccc68654.2025.11437664",
-      "source": "library",
-      "kind": "conference",
-      "title": "ElbowHack: Video-Assisted PIN Inference Through Elbow-Forearm Dynamics Analysis",
-      "authors": [
-        "Bo Yin",
-        "Yuefeng Chen",
-        "Hongbo Liu"
-      ],
-      "summary": "",
-      "venue": "INFOCOM",
-      "venueName": "INFOCOM",
-      "area": "Networking",
-      "year": 2025,
-      "month": "",
-      "track": "未标注 Track",
-      "published": "2025-12-12",
-      "pages": "799-804",
-      "doi": "10.1109/iccc68654.2025.11437664",
-      "dblpKey": "",
-      "dblpUrl": "",
-      "url": "https://ieeexplore.ieee.org/document/11437664/",
-      "publisher": "IEEE",
-      "publisherUrl": "https://doi.org/10.1109/iccc68654.2025.11437664"
     },
     {
       "id": "doi:10.1109/iccc68654.2025.11437879",
@@ -5887,34 +5244,6 @@
       "publisherUrl": "https://doi.org/10.1109/iccc68654.2025.11437679"
     },
     {
-      "id": "doi:10.1109/iccc68654.2025.11437748",
-      "source": "library",
-      "kind": "conference",
-      "title": "Design and Implementation of an Asynchronous Cyclic Queuing Scheduling Mechanism for Time-Sensitive Networking",
-      "authors": [
-        "Jinghua Zhang",
-        "Yiming Xu",
-        "Weimiao Jing",
-        "Suzhi Cao",
-        "Peng Liu"
-      ],
-      "summary": "",
-      "venue": "INFOCOM",
-      "venueName": "INFOCOM",
-      "area": "Networking",
-      "year": 2025,
-      "month": "",
-      "track": "未标注 Track",
-      "published": "2025-12-12",
-      "pages": "738-745",
-      "doi": "10.1109/iccc68654.2025.11437748",
-      "dblpKey": "",
-      "dblpUrl": "",
-      "url": "https://ieeexplore.ieee.org/document/11437748/",
-      "publisher": "IEEE",
-      "publisherUrl": "https://doi.org/10.1109/iccc68654.2025.11437748"
-    },
-    {
       "id": "doi:10.1109/iccc68654.2025.11438231",
       "source": "library",
       "kind": "conference",
@@ -6048,36 +5377,6 @@
       "url": "https://ieeexplore.ieee.org/document/11438085/",
       "publisher": "IEEE",
       "publisherUrl": "https://doi.org/10.1109/iccc68654.2025.11438085"
-    },
-    {
-      "id": "doi:10.1109/iccc68654.2025.11437956",
-      "source": "library",
-      "kind": "conference",
-      "title": "Design and Development of an E-Commerce Website and Mobile App for Silk Testing Services",
-      "authors": [
-        "Vaibhavi Katate",
-        "Akash Katate",
-        "Santosh P",
-        "Meharchand",
-        "Nivedita S",
-        "Periyasamy S",
-        "Manikandan J"
-      ],
-      "summary": "",
-      "venue": "INFOCOM",
-      "venueName": "INFOCOM",
-      "area": "Networking",
-      "year": 2025,
-      "month": "",
-      "track": "未标注 Track",
-      "published": "2025-12-12",
-      "pages": "42-46",
-      "doi": "10.1109/iccc68654.2025.11437956",
-      "dblpKey": "",
-      "dblpUrl": "",
-      "url": "https://ieeexplore.ieee.org/document/11437956/",
-      "publisher": "IEEE",
-      "publisherUrl": "https://doi.org/10.1109/iccc68654.2025.11437956"
     },
     {
       "id": "doi:10.1109/iccc68654.2025.11437580",
@@ -6417,32 +5716,6 @@
       "publisherUrl": "https://doi.org/10.1109/iccc68654.2025.11437670"
     },
     {
-      "id": "doi:10.1109/iccc68654.2025.11437592",
-      "source": "library",
-      "kind": "conference",
-      "title": "Cross Frequency Spatial Attention Based Motion Blur Restoration Algorithm for Aerial Images",
-      "authors": [
-        "Wenhai Liu",
-        "Wenyi Wu",
-        "Chongyao Wang"
-      ],
-      "summary": "",
-      "venue": "INFOCOM",
-      "venueName": "INFOCOM",
-      "area": "Networking",
-      "year": 2025,
-      "month": "",
-      "track": "未标注 Track",
-      "published": "2025-12-12",
-      "pages": "1089-1093",
-      "doi": "10.1109/iccc68654.2025.11437592",
-      "dblpKey": "",
-      "dblpUrl": "",
-      "url": "https://ieeexplore.ieee.org/document/11437592/",
-      "publisher": "IEEE",
-      "publisherUrl": "https://doi.org/10.1109/iccc68654.2025.11437592"
-    },
-    {
       "id": "doi:10.1109/iccc68654.2025.11438129",
       "source": "library",
       "kind": "conference",
@@ -6526,32 +5799,6 @@
       "publisherUrl": "https://doi.org/10.1109/iccc68654.2025.11437666"
     },
     {
-      "id": "doi:10.1109/iccc68654.2025.11438083",
-      "source": "library",
-      "kind": "conference",
-      "title": "Containerized and Host-Based RDBMSs Performance Comparison",
-      "authors": [
-        "Angkun Napradit",
-        "Phakphoom Masrijun",
-        "Ittipon Rassameeroj"
-      ],
-      "summary": "",
-      "venue": "INFOCOM",
-      "venueName": "INFOCOM",
-      "area": "Networking",
-      "year": 2025,
-      "month": "",
-      "track": "未标注 Track",
-      "published": "2025-12-12",
-      "pages": "12-16",
-      "doi": "10.1109/iccc68654.2025.11438083",
-      "dblpKey": "",
-      "dblpUrl": "",
-      "url": "https://ieeexplore.ieee.org/document/11438083/",
-      "publisher": "IEEE",
-      "publisherUrl": "https://doi.org/10.1109/iccc68654.2025.11438083"
-    },
-    {
       "id": "doi:10.1109/iccc68654.2025.11437762",
       "source": "library",
       "kind": "conference",
@@ -6630,34 +5877,6 @@
       "publisherUrl": "https://doi.org/10.1109/iccc68654.2025.11437649"
     },
     {
-      "id": "doi:10.1109/iccc68654.2025.11438048",
-      "source": "library",
-      "kind": "conference",
-      "title": "Cnn-Bilstm Based Cross-Condition Fault Diagnosis for Crane Gearboxes with Attention and Residual Enhancement",
-      "authors": [
-        "Feiqing Zhang",
-        "Shihua Chen",
-        "Zhenyu Yin",
-        "Qingfang Zhang",
-        "Leile Ma"
-      ],
-      "summary": "",
-      "venue": "INFOCOM",
-      "venueName": "INFOCOM",
-      "area": "Networking",
-      "year": 2025,
-      "month": "",
-      "track": "未标注 Track",
-      "published": "2025-12-12",
-      "pages": "648-652",
-      "doi": "10.1109/iccc68654.2025.11438048",
-      "dblpKey": "",
-      "dblpUrl": "",
-      "url": "https://ieeexplore.ieee.org/document/11438048/",
-      "publisher": "IEEE",
-      "publisherUrl": "https://doi.org/10.1109/iccc68654.2025.11438048"
-    },
-    {
       "id": "doi:10.1109/iccc68654.2025.11437763",
       "source": "library",
       "kind": "conference",
@@ -6685,30 +5904,6 @@
       "url": "https://ieeexplore.ieee.org/document/11437763/",
       "publisher": "IEEE",
       "publisherUrl": "https://doi.org/10.1109/iccc68654.2025.11437763"
-    },
-    {
-      "id": "doi:10.1109/iccc68654.2025.11438198",
-      "source": "library",
-      "kind": "conference",
-      "title": "Cheap-Tune: A Low-Resource Framework for Text-to-Video Generation via Single-Video Fine-Tuning of Diffusion Models",
-      "authors": [
-        "Ao He"
-      ],
-      "summary": "",
-      "venue": "INFOCOM",
-      "venueName": "INFOCOM",
-      "area": "Networking",
-      "year": 2025,
-      "month": "",
-      "track": "未标注 Track",
-      "published": "2025-12-12",
-      "pages": "1271-1275",
-      "doi": "10.1109/iccc68654.2025.11438198",
-      "dblpKey": "",
-      "dblpUrl": "",
-      "url": "https://ieeexplore.ieee.org/document/11438198/",
-      "publisher": "IEEE",
-      "publisherUrl": "https://doi.org/10.1109/iccc68654.2025.11438198"
     },
     {
       "id": "doi:10.1109/iccc68654.2025.11437988",
@@ -6763,32 +5958,6 @@
       "publisherUrl": "https://doi.org/10.1109/iccc68654.2025.11437707"
     },
     {
-      "id": "doi:10.1109/iccc68654.2025.11438117",
-      "source": "library",
-      "kind": "conference",
-      "title": "CNSD-YOLO: A Multi-Class Abnormal Behavior Detection Framework for Complex Industrial Workshop Scenarios",
-      "authors": [
-        "Jin Li",
-        "Shuming Ying",
-        "Liang Qu"
-      ],
-      "summary": "",
-      "venue": "INFOCOM",
-      "venueName": "INFOCOM",
-      "area": "Networking",
-      "year": 2025,
-      "month": "",
-      "track": "未标注 Track",
-      "published": "2025-12-12",
-      "pages": "1990-1996",
-      "doi": "10.1109/iccc68654.2025.11438117",
-      "dblpKey": "",
-      "dblpUrl": "",
-      "url": "https://ieeexplore.ieee.org/document/11438117/",
-      "publisher": "IEEE",
-      "publisherUrl": "https://doi.org/10.1109/iccc68654.2025.11438117"
-    },
-    {
       "id": "doi:10.1109/iccc68654.2025.11437638",
       "source": "library",
       "kind": "conference",
@@ -6815,35 +5984,6 @@
       "url": "https://ieeexplore.ieee.org/document/11437638/",
       "publisher": "IEEE",
       "publisherUrl": "https://doi.org/10.1109/iccc68654.2025.11437638"
-    },
-    {
-      "id": "doi:10.1109/iccc68654.2025.11438078",
-      "source": "library",
-      "kind": "conference",
-      "title": "Bnu Student Visual Interactive Behaviour Dataset",
-      "authors": [
-        "Minglin Hong",
-        "Bo Sun",
-        "Jun He",
-        "Li Yuan",
-        "Tore Hoel",
-        "Yinghui Zhang"
-      ],
-      "summary": "",
-      "venue": "INFOCOM",
-      "venueName": "INFOCOM",
-      "area": "Networking",
-      "year": 2025,
-      "month": "",
-      "track": "未标注 Track",
-      "published": "2025-12-12",
-      "pages": "835-839",
-      "doi": "10.1109/iccc68654.2025.11438078",
-      "dblpKey": "",
-      "dblpUrl": "",
-      "url": "https://ieeexplore.ieee.org/document/11438078/",
-      "publisher": "IEEE",
-      "publisherUrl": "https://doi.org/10.1109/iccc68654.2025.11438078"
     },
     {
       "id": "doi:10.1109/iccc68654.2025.11437939",
@@ -7090,33 +6230,6 @@
       "publisherUrl": "https://doi.org/10.1109/iccc68654.2025.11437815"
     },
     {
-      "id": "doi:10.1109/iccc68654.2025.11437676",
-      "source": "library",
-      "kind": "conference",
-      "title": "Analysis of Prediction Error's Impact of Usable Frequency Window on HF Communications Success Rate",
-      "authors": [
-        "Ke Du",
-        "Kun Xu",
-        "Yangyang Li",
-        "Yangpeng Dan"
-      ],
-      "summary": "",
-      "venue": "INFOCOM",
-      "venueName": "INFOCOM",
-      "area": "Networking",
-      "year": 2025,
-      "month": "",
-      "track": "未标注 Track",
-      "published": "2025-12-12",
-      "pages": "1978-1984",
-      "doi": "10.1109/iccc68654.2025.11437676",
-      "dblpKey": "",
-      "dblpUrl": "",
-      "url": "https://ieeexplore.ieee.org/document/11437676/",
-      "publisher": "IEEE",
-      "publisherUrl": "https://doi.org/10.1109/iccc68654.2025.11437676"
-    },
-    {
       "id": "doi:10.1109/iccc68654.2025.11438123",
       "source": "library",
       "kind": "conference",
@@ -7140,37 +6253,6 @@
       "url": "https://ieeexplore.ieee.org/document/11438123/",
       "publisher": "IEEE",
       "publisherUrl": "https://doi.org/10.1109/iccc68654.2025.11438123"
-    },
-    {
-      "id": "doi:10.1109/iccc68654.2025.11437652",
-      "source": "library",
-      "kind": "conference",
-      "title": "An Indoor Moving Personnel Detection Algorithm Based on Adaptive DBSCAN",
-      "authors": [
-        "Xinyi Yang",
-        "Wei Cheng",
-        "Xinsheng Zhu",
-        "Zhentao Feng",
-        "Shengbo Wang",
-        "Yuchen Wu",
-        "Jingnan Nie",
-        "Bailin Li"
-      ],
-      "summary": "",
-      "venue": "INFOCOM",
-      "venueName": "INFOCOM",
-      "area": "Networking",
-      "year": 2025,
-      "month": "",
-      "track": "未标注 Track",
-      "published": "2025-12-12",
-      "pages": "1306-1312",
-      "doi": "10.1109/iccc68654.2025.11437652",
-      "dblpKey": "",
-      "dblpUrl": "",
-      "url": "https://ieeexplore.ieee.org/document/11437652/",
-      "publisher": "IEEE",
-      "publisherUrl": "https://doi.org/10.1109/iccc68654.2025.11437652"
     },
     {
       "id": "doi:10.1109/iccc68654.2025.11437802",
@@ -7283,33 +6365,6 @@
       "url": "https://ieeexplore.ieee.org/document/11438072/",
       "publisher": "IEEE",
       "publisherUrl": "https://doi.org/10.1109/iccc68654.2025.11438072"
-    },
-    {
-      "id": "doi:10.1109/iccc68654.2025.11437892",
-      "source": "library",
-      "kind": "conference",
-      "title": "An Adaptive QOS Optimization Framework for Realtime IOT Applications",
-      "authors": [
-        "Zaheer Abbas",
-        "Jianxun Zhang",
-        "Amjad Ali",
-        "Aftab Ullah"
-      ],
-      "summary": "",
-      "venue": "INFOCOM",
-      "venueName": "INFOCOM",
-      "area": "Networking",
-      "year": 2025,
-      "month": "",
-      "track": "未标注 Track",
-      "published": "2025-12-12",
-      "pages": "1616-1620",
-      "doi": "10.1109/iccc68654.2025.11437892",
-      "dblpKey": "",
-      "dblpUrl": "",
-      "url": "https://ieeexplore.ieee.org/document/11437892/",
-      "publisher": "IEEE",
-      "publisherUrl": "https://doi.org/10.1109/iccc68654.2025.11437892"
     },
     {
       "id": "doi:10.1109/iccc68654.2025.11438032",
@@ -8136,35 +7191,6 @@
       "publisherUrl": "https://doi.org/10.1109/iccc68654.2025.11437767"
     },
     {
-      "id": "doi:10.1109/iccc68654.2025.11438010",
-      "source": "library",
-      "kind": "conference",
-      "title": "A Multi-Task Learning Framework for Signal Detection and Modulation Recognition",
-      "authors": [
-        "Lanxin Cui",
-        "Fang Zhou",
-        "Guangxiao Song",
-        "Qi Zheng",
-        "Ning Jin",
-        "Daying Quan"
-      ],
-      "summary": "",
-      "venue": "INFOCOM",
-      "venueName": "INFOCOM",
-      "area": "Networking",
-      "year": 2025,
-      "month": "",
-      "track": "未标注 Track",
-      "published": "2025-12-12",
-      "pages": "2498-2502",
-      "doi": "10.1109/iccc68654.2025.11438010",
-      "dblpKey": "",
-      "dblpUrl": "",
-      "url": "https://ieeexplore.ieee.org/document/11438010/",
-      "publisher": "IEEE",
-      "publisherUrl": "https://doi.org/10.1109/iccc68654.2025.11438010"
-    },
-    {
       "id": "doi:10.1109/iccc68654.2025.11438224",
       "source": "library",
       "kind": "conference",
@@ -8299,32 +7325,6 @@
       "url": "https://ieeexplore.ieee.org/document/11437610/",
       "publisher": "IEEE",
       "publisherUrl": "https://doi.org/10.1109/iccc68654.2025.11437610"
-    },
-    {
-      "id": "doi:10.1109/iccc68654.2025.11437985",
-      "source": "library",
-      "kind": "conference",
-      "title": "A Low-Complexity LADMM-Based Papr Reduction Method for OFDM-Based Mixed-Numerology Systems",
-      "authors": [
-        "Huazeng Zheng",
-        "Kaiming Liu",
-        "Yuan'an Liu"
-      ],
-      "summary": "",
-      "venue": "INFOCOM",
-      "venueName": "INFOCOM",
-      "area": "Networking",
-      "year": 2025,
-      "month": "",
-      "track": "未标注 Track",
-      "published": "2025-12-12",
-      "pages": "2070-2075",
-      "doi": "10.1109/iccc68654.2025.11437985",
-      "dblpKey": "",
-      "dblpUrl": "",
-      "url": "https://ieeexplore.ieee.org/document/11437985/",
-      "publisher": "IEEE",
-      "publisherUrl": "https://doi.org/10.1109/iccc68654.2025.11437985"
     },
     {
       "id": "doi:10.1109/iccc68654.2025.11437889",
@@ -8601,32 +7601,6 @@
       "publisherUrl": "https://doi.org/10.1109/iccc68654.2025.11437897"
     },
     {
-      "id": "doi:10.1109/iccc68654.2025.11437643",
-      "source": "library",
-      "kind": "conference",
-      "title": "A Cybersecurity Event Reconstruction Framework Considering Source Accuracy and Conflict Validation",
-      "authors": [
-        "Shuaichen Ye",
-        "Zhe Bu",
-        "Yuetao Ge"
-      ],
-      "summary": "",
-      "venue": "INFOCOM",
-      "venueName": "INFOCOM",
-      "area": "Networking",
-      "year": 2025,
-      "month": "",
-      "track": "未标注 Track",
-      "published": "2025-12-12",
-      "pages": "2240-2245",
-      "doi": "10.1109/iccc68654.2025.11437643",
-      "dblpKey": "",
-      "dblpUrl": "",
-      "url": "https://ieeexplore.ieee.org/document/11437643/",
-      "publisher": "IEEE",
-      "publisherUrl": "https://doi.org/10.1109/iccc68654.2025.11437643"
-    },
-    {
       "id": "doi:10.1109/iccc68654.2025.11438104",
       "source": "library",
       "kind": "conference",
@@ -8736,97 +7710,6 @@
       "publisherUrl": "https://doi.org/10.1109/iccc68654.2025.11437966"
     },
     {
-      "id": "doi:10.1109/iccc68654.2025.11437743",
-      "source": "library",
-      "kind": "conference",
-      "title": "Web Attack Traffic Classification and Payload Extraction Via Lightweight LLM Fine-Tuning",
-      "authors": [
-        "Boren Deng",
-        "Bowen Hu",
-        "Wenyu Song",
-        "Yun Duan",
-        "Dongxin Liu",
-        "Ziming Huang"
-      ],
-      "summary": "",
-      "venue": "INFOCOM",
-      "venueName": "INFOCOM",
-      "area": "Networking",
-      "year": 2025,
-      "month": "",
-      "track": "未标注 Track",
-      "published": "2025-12-01",
-      "pages": "1403-1411",
-      "doi": "10.1109/iccc68654.2025.11437743",
-      "dblpKey": "",
-      "dblpUrl": "",
-      "url": "https://ieeexplore.ieee.org/document/11437743/",
-      "publisher": "IEEE",
-      "publisherUrl": "https://doi.org/10.1109/iccc68654.2025.11437743"
-    },
-    {
-      "id": "doi:10.1109/iccc68654.2025.11437753",
-      "source": "library",
-      "kind": "conference",
-      "title": "Transparent Relay Backhaul Architecture and Adaptive Hovering Height Optimization for Tethered UAV Base Stations",
-      "authors": [
-        "Lingjun Xu",
-        "Jing Li",
-        "Tao Lv",
-        "Hongfa Li",
-        "Peng Gu",
-        "Xiaoyan Jiang",
-        "Qingyu Cai",
-        "Wenhui Ma"
-      ],
-      "summary": "",
-      "venue": "INFOCOM",
-      "venueName": "INFOCOM",
-      "area": "Networking",
-      "year": 2025,
-      "month": "",
-      "track": "未标注 Track",
-      "published": "2025-12-01",
-      "pages": "1804-1807",
-      "doi": "10.1109/iccc68654.2025.11437753",
-      "dblpKey": "",
-      "dblpUrl": "",
-      "url": "https://ieeexplore.ieee.org/document/11437753/",
-      "publisher": "IEEE",
-      "publisherUrl": "https://doi.org/10.1109/iccc68654.2025.11437753"
-    },
-    {
-      "id": "doi:10.1109/iccc68654.2025.11437604",
-      "source": "library",
-      "kind": "conference",
-      "title": "Self-Organizing 5G-A Emergency Network with Tethered UAV and Transparent Relay Autonomy",
-      "authors": [
-        "Lingjun Xu",
-        "Jing Li",
-        "Tao Lv",
-        "Hongfa Li",
-        "Peng Gu",
-        "Xiaoyan Jiang",
-        "Qingyu Cai",
-        "Wenhui Ma"
-      ],
-      "summary": "",
-      "venue": "INFOCOM",
-      "venueName": "INFOCOM",
-      "area": "Networking",
-      "year": 2025,
-      "month": "",
-      "track": "未标注 Track",
-      "published": "2025-12-01",
-      "pages": "1751-1755",
-      "doi": "10.1109/iccc68654.2025.11437604",
-      "dblpKey": "",
-      "dblpUrl": "",
-      "url": "https://ieeexplore.ieee.org/document/11437604/",
-      "publisher": "IEEE",
-      "publisherUrl": "https://doi.org/10.1109/iccc68654.2025.11437604"
-    },
-    {
       "id": "doi:10.1109/iccc68654.2025.11437777",
       "source": "library",
       "kind": "conference",
@@ -8856,37 +7739,6 @@
       "url": "https://ieeexplore.ieee.org/document/11437777/",
       "publisher": "IEEE",
       "publisherUrl": "https://doi.org/10.1109/iccc68654.2025.11437777"
-    },
-    {
-      "id": "doi:10.1109/iccc68654.2025.11438236",
-      "source": "library",
-      "kind": "conference",
-      "title": "Research on 5G-Enabled Immersive Remote Control Drone Method",
-      "authors": [
-        "Lingjun Xu",
-        "Jing Li",
-        "Tao Lv",
-        "Hongfa Li",
-        "Peng Gu",
-        "Xiaoyan Jiang",
-        "Qingyu Cai",
-        "Wenhui Ma"
-      ],
-      "summary": "",
-      "venue": "INFOCOM",
-      "venueName": "INFOCOM",
-      "area": "Networking",
-      "year": 2025,
-      "month": "",
-      "track": "未标注 Track",
-      "published": "2025-12-01",
-      "pages": "1739-1743",
-      "doi": "10.1109/iccc68654.2025.11438236",
-      "dblpKey": "",
-      "dblpUrl": "",
-      "url": "https://ieeexplore.ieee.org/document/11438236/",
-      "publisher": "IEEE",
-      "publisherUrl": "https://doi.org/10.1109/iccc68654.2025.11438236"
     },
     {
       "id": "doi:10.1109/iccc68654.2025.11437591",

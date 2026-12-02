@@ -2,7 +2,7 @@
   "meta": {
     "journal": "TRETS",
     "month": "2026-08",
-    "count": 4
+    "count": 7
   },
   "records": [
     {
@@ -64,6 +64,63 @@
       "publisherUrl": "https://dl.acm.org/doi/10.1145/3841481"
     },
     {
+      "id": "doi:10.1145/3840385",
+      "source": "library",
+      "kind": "journal",
+      "title": "Hardware Acceleration of Fully Homomorphic Encryption: A Comprehensive Review of FPGA Implementations",
+      "authors": [
+        "Lingyu Gong",
+        "Farhad Merchant"
+      ],
+      "summary": "",
+      "venue": "TRETS",
+      "venueName": "TRETS",
+      "journalName": "ACM Transactions on Reconfigurable Technology and Systems",
+      "area": "Reconfigurable Computing",
+      "year": 2026,
+      "month": "2026-08",
+      "track": "未标注 Track",
+      "published": "2026-08-14",
+      "volume": "",
+      "issue": "",
+      "pages": "",
+      "doi": "10.1145/3840385",
+      "dblpKey": "",
+      "dblpUrl": "",
+      "url": "https://doi.org/10.1145/3840385",
+      "publisher": "ACM",
+      "publisherUrl": "https://dl.acm.org/doi/10.1145/3840385"
+    },
+    {
+      "id": "doi:10.1145/3839563",
+      "source": "library",
+      "kind": "journal",
+      "title": "S 2 MM: S calable FPGA Acceleration of S ecure M atrix M ultiplication with Homomorphic Encryption",
+      "authors": [
+        "Zhihan Xu",
+        "Rajgopal Kannan",
+        "Viktor Prasanna"
+      ],
+      "summary": "",
+      "venue": "TRETS",
+      "venueName": "TRETS",
+      "journalName": "ACM Transactions on Reconfigurable Technology and Systems",
+      "area": "Reconfigurable Computing",
+      "year": 2026,
+      "month": "2026-08",
+      "track": "未标注 Track",
+      "published": "2026-08-12",
+      "volume": "",
+      "issue": "",
+      "pages": "",
+      "doi": "10.1145/3839563",
+      "dblpKey": "",
+      "dblpUrl": "",
+      "url": "https://doi.org/10.1145/3839563",
+      "publisher": "ACM",
+      "publisherUrl": "https://dl.acm.org/doi/10.1145/3839563"
+    },
+    {
       "id": "doi:10.1145/3839367",
       "source": "library",
       "kind": "journal",
@@ -92,6 +149,36 @@
       "url": "https://doi.org/10.1145/3839367",
       "publisher": "ACM",
       "publisherUrl": "https://dl.acm.org/doi/10.1145/3839367"
+    },
+    {
+      "id": "doi:10.1145/3830470",
+      "source": "library",
+      "kind": "journal",
+      "title": "Cut Topology-Based FPGA Logic Architecture with Powerful Logic Capacity and Area Efficiency",
+      "authors": [
+        "Xianfeng Cao",
+        "Jiangnan Li",
+        "Chenyu Jiang",
+        "Lingli Wang"
+      ],
+      "summary": "",
+      "venue": "TRETS",
+      "venueName": "TRETS",
+      "journalName": "ACM Transactions on Reconfigurable Technology and Systems",
+      "area": "Reconfigurable Computing",
+      "year": 2026,
+      "month": "2026-08",
+      "track": "未标注 Track",
+      "published": "2026-08-03",
+      "volume": "",
+      "issue": "",
+      "pages": "",
+      "doi": "10.1145/3830470",
+      "dblpKey": "",
+      "dblpUrl": "",
+      "url": "https://doi.org/10.1145/3830470",
+      "publisher": "ACM",
+      "publisherUrl": "https://dl.acm.org/doi/10.1145/3830470"
     },
     {
       "id": "doi:10.1145/3837086",
