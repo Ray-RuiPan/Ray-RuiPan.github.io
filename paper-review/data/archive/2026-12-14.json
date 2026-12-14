@@ -1,0 +1,1920 @@
+{
+  "meta": {
+    "generatedAt": "2026-12-14T05:55:18.036288Z",
+    "displayTimeZone": "Asia/Shanghai",
+    "feedUpdated": "2026-12-14T05:55:17.963475+00:00",
+    "sourceUrl": "https://rss.arxiv.org/atom/cs.AR+cs.DC+cs.NI+cs.PL+cs.OS",
+    "categories": [
+      "cs.AR",
+      "cs.DC",
+      "cs.NI",
+      "cs.PL",
+      "cs.OS"
+    ],
+    "count": 87,
+    "displayDate": "2026-12-14"
+  },
+  "papers": [
+    {
+      "id": "2612.17363",
+      "versionedId": "2612.17363v1",
+      "title": "Frontier Evaluation for Delay-Aware Two-Link Reinforcement of Tree Networks",
+      "authors": [
+        "Ahaan Pathak",
+        "Adi Bawiskar"
+      ],
+      "summary": "Tree-shaped communication networks are inexpensive to deploy but vulnerable: the failure of one original cable can disconnect an entire downstream subtree from its root. We study a restricted reinforcement problem in which at most two backup links may be added to a rooted tree whose devices have nonnegative criticality weights. When a failed edge is covered by a backup link, affected devices can reconnect through a detour, although the detour may increase communication latency. We therefore measure service loss using both weighted disconnection penalties and weighted additional rerouting latency. For any fixed pair of backup links, we show that the worst covered failure can be identified by evaluating at most ten representative tree edges. To obtain this bound, we partition the two protected paths into at most five regions whose edges are covered by the same links, split each region into at most two root-directed branches, and prove that failure loss cannot decrease toward the root within a branch. Across 868, 893 validation comparisons, frontier and exhaustive evaluation agreed exactly. On networks with n = 400 vertices, frontier evaluation reduced full failure evaluations by 98.7% and achieved an aggregate runtime speedup of approximately 19.6x.",
+      "categories": [
+        "cs.NI"
+      ],
+      "primaryCategory": "cs.NI",
+      "announceType": "new",
+      "published": "2026-12-14T00:00:00-05:00",
+      "updated": "2026-12-14T05:55:17.963544+00:00",
+      "absUrl": "https://arxiv.org/abs/2612.17363",
+      "pdfUrl": "https://arxiv.org/pdf/2612.17363"
+    },
+    {
+      "id": "2612.17393",
+      "versionedId": "2612.17393v1",
+      "title": "Token Communication for End-Edge-Cloud AI Services: Framework, Applications, and Challenges",
+      "authors": [
+        "Zhouxiang Zhao",
+        "Zhaohui Yang",
+        "Xu Gan",
+        "Zhaoyang Zhang",
+        "Yuanwei Liu",
+        "Jiangzhou Wang"
+      ],
+      "summary": "Large artificial intelligence (AI) models are changing wireless services from human-consumed content delivery to model-mediated intelligence. At the model interface, information exchanged among end devices, edge servers, cloud models, and autonomous agents is encoded and processed as tokens. This article proposes token communication (ToC) as a model-native interface between distributed AI computation and wireless transmission. Unlike conventional bit-centric designs, ToC treats tokens as schedulable, protectable, recoverable, and task-aware traffic units while retaining digital transmission. We define the communication objects of ToC and show that the token-to-packet granularity mismatch arises because service success depends on token utility and recoverability, whereas network reliability is applied to packets. We then develop a cross-layer framework that links computation placement, tokenizer and model interfaces, token selection, dependency-aware packetization, radio adaptation, model-side recovery, and feedback. The probabilistic token graph (PTG) is designed to represent joint token utility, dependencies, and recoverability. Human-centric and agent-centric applications illustrate how ToC supports diverse services across end, edge, and cloud nodes. A wearable visual question answering (VQA) case study further demonstrates the joint benefits of task-aware token selection and unequal error protection, motivating future research on end-edge-cloud orchestration, interoperability, security, and practical deployment.",
+      "categories": [
+        "cs.NI"
+      ],
+      "primaryCategory": "cs.NI",
+      "announceType": "new",
+      "published": "2026-12-14T00:00:00-05:00",
+      "updated": "2026-12-14T05:55:17.963635+00:00",
+      "absUrl": "https://arxiv.org/abs/2612.17393",
+      "pdfUrl": "https://arxiv.org/pdf/2612.17393"
+    },
+    {
+      "id": "2612.17399",
+      "versionedId": "2612.17399v1",
+      "title": "TinyML: Applications, Algorithms, Co-design and Implementations",
+      "authors": [
+        "Omar Ghazal",
+        "Tousif Rahman",
+        "Rishad Shafik"
+      ],
+      "summary": "Tiny Machine Learning (TinyML) is a subset of Machine Learning (ML) application deployment where design focus is placed on transitioning memory and compute intensive ML models, typically trained on the cloud in large data-centres, into resource constrained edge devices. The motivation for this transition is to enable better energy efficiency, preserve user data security and minimize network usage. This article explores the deployment of a TinyML application through a pipeline of algorithm exploration, co-design techniques to optimize these algorithms for edge devices, and custom and commercial implementations of edge device architectures. In particular the chapter focuses on current developments with Neural Network TinyML: Applications, Algorithms, Co-design and Implementations based approaches that offer state of the art performance and functionality as well as an emerging algorithm called the Tsetlin Machine to understand whether this recently proposed method ca be a suitable alternative. This algorithm-to-hardware approach is now developed into popular automation flows, libraries and toolchains; this chapter examines the scope, usability and drawbacks of these tools and platforms.",
+      "categories": [
+        "cs.DC"
+      ],
+      "primaryCategory": "cs.DC",
+      "announceType": "new",
+      "published": "2026-12-14T00:00:00-05:00",
+      "updated": "2026-12-14T05:55:17.963690+00:00",
+      "absUrl": "https://arxiv.org/abs/2612.17399",
+      "pdfUrl": "https://arxiv.org/pdf/2612.17399"
+    },
+    {
+      "id": "2612.17412",
+      "versionedId": "2612.17412v1",
+      "title": "Rhylthyme: A Declarative Language and Agent-Native Runtime for Human-Executed, Resource-Constrained Schedules",
+      "authors": [
+        "Jeremy Leipzig"
+      ],
+      "summary": "Scheduling software falls into three kinds: tools that compute a plan and hand it to a person as a static artifact; engines that execute a dependency graph on machines with no person in the loop; and checklists with timers that walk a person through steps without any model of shared resources or parallel work. Rhylthyme (\"real time\") is built for what falls between them: capacity-constrained, multi-track schedules whose executor is a human working against a clock, with steps the executor starts and ends. We describe (i) a compact JSON language of parallel tracks, timed steps, dependency triggers, environments and resource constraints, annotated with workflow and time ontology terms; (ii) a validator, an auto-planner with several strategies, and two runtimes (a terminal runner and a web player with timeline, itinerary and dependency-graph views); and (iii) a Model Context Protocol server that exposes validation, timing analysis, catalog search, import and publication as annotated tools, so that a language-model agent authors and delivers a schedule as tool calls, not prose. On 24 expert-authored programs, a four-turn authoring prompt improves step and dependency extraction on all seven models tested, from six vendors, and raises the number that validate and match the expert's makespan and critical chain from at most 4 to between 9 and 16 on the four models that ran the full set; the prompt matters more than the model. We position the system against project scheduling, air-traffic flow management, temporal constraint networks, robot task scheduling, kitchen and laboratory schedulers, and workflow engines, arguing that its contribution is a narrow one: capacity constraints and cross-track dependencies inside a followable, human-executed timeline, one schema used across domains, and an agent interface whose validator refuses malformed programs before they are published.",
+      "categories": [
+        "cs.DC"
+      ],
+      "primaryCategory": "cs.DC",
+      "announceType": "new",
+      "published": "2026-12-14T00:00:00-05:00",
+      "updated": "2026-12-14T05:55:17.963737+00:00",
+      "absUrl": "https://arxiv.org/abs/2612.17412",
+      "pdfUrl": "https://arxiv.org/pdf/2612.17412"
+    },
+    {
+      "id": "2612.17415",
+      "versionedId": "2612.17415v1",
+      "title": "MFAST-Chain: A Tradability-Screened Expert System for On-Chain Event Trading",
+      "authors": [
+        "Kemal Kirtac"
+      ],
+      "summary": "Decentralized exchanges generate transparent high-frequency trading traces, but those traces are not automatically usable as trading decisions. This paper develops MFAST-Chain, a tradability-screened expert system that converts Ethereum DEX activity into token-hour event observations, applies liquidity and participation screens, predicts short-horizon token returns, explains model behavior, and ranks deployable alerts. Using DEX trade data from January 1, 2024 through January 31, 2026, the final panel contains 551,288 token-hour observations across 1,907 token addresses and 1,791 token symbols. Each row summarizes volume, buy and sell pressure, transaction count, wallet participation, pool breadth, order imbalance, and VWAPbased prices. Forward returns are measured at 1-, 6-, 24-, and 72-hour horizons, with coverage above 98%. Event-definition audits show that broad activity screens are too loose, whereas rules combining volume, directional pressure, trader attention, and pool breadth produce forecast-relevant event domains. In a chronological train-2024/test-2025-2026 design, XGBoost reaches AUC 0.736 and balanced accuracy 0.668 for the 1-hour target; a logistic baseline reaches AUC 0.687 and accuracy 0.656. Walk-forward validation confirms that predictive value is concentrated at 1-hour and 6-hour horizons and weakens by 72 hours. A no-leakage deployment audit further shows that ranked alerts remain sensitive to stable/wrapped-asset exclusions and cost haircuts. The contribution is a measurement-centered expert-system architecture for turning noisy on-chain traces into validated, interpretable, ranked decision support.",
+      "categories": [
+        "cs.DC"
+      ],
+      "primaryCategory": "cs.DC",
+      "announceType": "new",
+      "published": "2026-12-14T00:00:00-05:00",
+      "updated": "2026-12-14T05:55:17.963784+00:00",
+      "absUrl": "https://arxiv.org/abs/2612.17415",
+      "pdfUrl": "https://arxiv.org/pdf/2612.17415"
+    },
+    {
+      "id": "2612.17421",
+      "versionedId": "2612.17421v1",
+      "title": "Operational HPC lessons learnt training the Tessera geospatial foundation model series",
+      "authors": [
+        "Zhengpeng Feng",
+        "Mark T. Elvers",
+        "Sadiq Jaffer",
+        "Michael W. Dales",
+        "Malcolm Scott",
+        "Pedro Sousa",
+        "Will Tebbutt",
+        "Richard E. Turner",
+        "David A. Coomes",
+        "Srinivasan Keshav",
+        "Anil Madhavapeddy"
+      ],
+      "summary": "Tessera is a pixel-wise Earth-observation foundation model that fuses irregular satellite optical and radar time series into a single annual embedding\\footnote{An ``embedding'' is a compact numerical description of surface state.} for every 10m land pixel on the planet. Researchers can use these open, analysis-ready vectors for classification, segmentation, and regression tasks without repeating satellite preprocessing or model inference. Applications span ecology, agriculture, forestry, biodiversity, biomass estimation, and weather. At its core, Tessera takes a large number of isolated time-series observations and reduces them to compact annual embeddings. This separation between learning a shared representation once with large-scale self-supervised training, and then applying it globally to generate easy-to-use map tiles is what makes both the scientific payoff worthwhile and the infrastructure challenge significant. It is unusual to train a state-of-the-art geospatial foundation model of this scale from scratch in an academic setting. We are a University of Cambridge research group without dedicated access to a cluster at the scale required for planetary computation. We therefore assembled a succession of national, institutional, developer-cloud, and commercial compute allocations to train and publish Tessera, including large runs using Intel (Dawn), NVIDIA (Isambard) and AMD (Vultr) GPUs. This report is aimed at research-computing practitioners who also need to move data-intensive models between heterogeneous systems. We first describe the scientific payoff and workload, then report what worked and what failed on each platform, before distilling cross-provider recommendations, energy-accounting lessons, and future requirements.",
+      "categories": [
+        "cs.DC"
+      ],
+      "primaryCategory": "cs.DC",
+      "announceType": "new",
+      "published": "2026-12-14T00:00:00-05:00",
+      "updated": "2026-12-14T05:55:17.963830+00:00",
+      "absUrl": "https://arxiv.org/abs/2612.17421",
+      "pdfUrl": "https://arxiv.org/pdf/2612.17421"
+    },
+    {
+      "id": "2612.17432",
+      "versionedId": "2612.17432v1",
+      "title": "Automatic Rule Generation for Network Intent Assurance Using Decision Trees",
+      "authors": [
+        "Michael Franklin Mbouopda",
+        "Vincenzo Riccobene"
+      ],
+      "summary": "Explainable Artificial Intelligence (XAI) aims to make AI models more transparent to humans and has become essential in multiple industries. Specifically, in the context of network service assurance, XAI can assist domain experts in understanding what characterizes network incidents, making it easier and faster to fix issues, thereby significantly reducing the mean time to repair (MTTR). However, current XAI models always provide only partial explanations, as they are constructed using prediction objective functions. In this work, we propose the Beam Decision Tree (BDT), an XAI model that generalizes decision tree induction by retaining the top-k splits at each level, producing multiple alternative and complementary explanations of AI predictions. Our method produces human-readable explanation rules from raw data within seconds on state-of-the-art datasets. Our experiments demonstrate that BDT not only outperforms existing XAI models in terms of rule generation speed and rule quality but also uniquely offers alternative and complementary explanations. Notably, BDT can generate 77 rules for explaining service-level agreement violations in telecommunication networks under 1 minute, whereas the best exiting model takes 5 hours to generate only 2 rules.",
+      "categories": [
+        "cs.NI"
+      ],
+      "primaryCategory": "cs.NI",
+      "announceType": "new",
+      "published": "2026-12-14T00:00:00-05:00",
+      "updated": "2026-12-14T05:55:17.963874+00:00",
+      "absUrl": "https://arxiv.org/abs/2612.17432",
+      "pdfUrl": "https://arxiv.org/pdf/2612.17432"
+    },
+    {
+      "id": "2612.17436",
+      "versionedId": "2612.17436v1",
+      "title": "Decision Span: A Schedule-Independent Measure of Decision Time for LLM Agent Systems",
+      "authors": [
+        "Swarna Kamal Paul"
+      ],
+      "summary": "Comparing LLM agent systems (a serial tool loop, a parallel ensemble, an orchestrator, or a decentralized swarm) needs a resource axis. Wall-clock time folds in scheduling and hardware, while total tokens, call counts, and dollar cost measure work, not time, scoring 100 calls in parallel like 100 in series. We formalize Decision Span (DS): the output-token-weighted longest path through an agent system's generation DAG, up to the action that commits to the environment. As a span it credits parallelism (branches count as max, not a sum) and charges serial depth; measured in decode steps it is schedule-independent, and it reads only the text flowing between calls, so it fits any architecture. DS separates a decision's span T (its time axis) from compute work W, with P=W/T a parallelism index; we ground it in sequential-decision theory (SPRT/DDM). On MATH-500 with a fixed model, DS draws a distinction cost metrics cannot: parallel breadth (selfconsistency) reaches the same accuracy as serial depth at 4.4x lower T without more work, and a genuine multi-agent orchestrator beats self-consistency under a DS budget on fan-out tasks, while a single agent is preferable only at unbounded budget. The work-optimal shape and the time-optimal shape differ, and only a span metric distinguishes them.",
+      "categories": [
+        "cs.DC"
+      ],
+      "primaryCategory": "cs.DC",
+      "announceType": "new",
+      "published": "2026-12-14T00:00:00-05:00",
+      "updated": "2026-12-14T05:55:17.963918+00:00",
+      "absUrl": "https://arxiv.org/abs/2612.17436",
+      "pdfUrl": "https://arxiv.org/pdf/2612.17436"
+    },
+    {
+      "id": "2612.17454",
+      "versionedId": "2612.17454v1",
+      "title": "NetMAT: Memory-Governed Multi-Agent Framework for Agentic Networks",
+      "authors": [
+        "Nan CHeng",
+        "Junxi Huang",
+        "Xiucheng Wang",
+        "Conghao Zhou",
+        "Fan Wu",
+        "Wenchao Xu",
+        "Xuemin Shen"
+      ],
+      "summary": "Agentic networks place large language model (LLM) agents inside feedback loops that govern shared infrastructure. Persistent memory gives these collectives continuity, but it can also turn relational language into control state. We introduce NetMAT, a memory-governed multi-agent framework that assigns action authority by information provenance. A typed router admits verified performance memory to candidate selection and releases interaction history only after action commit. A domain adapter supplies legal candidates, task features, typed messages, and verifiable telemetry. An LLM scores the frozen candidates, while a conditional-choice calibrator combines those scores with authorised task evidence. Under the stated adapter and inference assumptions, relational history cannot change the joint action committed in the current control cycle. A repeat-corrected audit separates memory response from black-box serving variation and traces it from model scores to physical outcomes. We instantiate the interface in multi-cell downlink orthogonal frequency-division multiple access and evaluate model-based, score-free, and deterministic selectors. Matched component contrasts localise the primary-topology utility gain to the trained calibrator within the reputation-only branch. The feature-only selector further shows that the authority contract composes with either model-based or deterministic ranking. A longer-horizon evaluation improves final proportional-fair utility over raw control by 0.812 units and exposes the resulting throughput--power operating point.",
+      "categories": [
+        "cs.DC"
+      ],
+      "primaryCategory": "cs.DC",
+      "announceType": "new",
+      "published": "2026-12-14T00:00:00-05:00",
+      "updated": "2026-12-14T05:55:17.963962+00:00",
+      "absUrl": "https://arxiv.org/abs/2612.17454",
+      "pdfUrl": "https://arxiv.org/pdf/2612.17454"
+    },
+    {
+      "id": "2612.17460",
+      "versionedId": "2612.17460v1",
+      "title": "Towards Verified RCU Reclamation in Asterinas under Relaxed Memory",
+      "authors": [
+        "Haobin Hiroki Chen",
+        "Xinyi Wan",
+        "Yuwei Liu",
+        "Sean Anderson",
+        "Lin Huang"
+      ],
+      "summary": "Conventional formal verification of operating systems often relies on the assumption that the underlying memory model is sequentially consistent (SC), under which memory operations appear to execute in a single global order consistent with each core's program order. While this abstraction can simplify reasoning, it is inadequate for low-level kernel code that makes intensive use of atomic operations and cross-core synchronization primitives, such as barriers and fences. Such mechanisms form the basis of synchronization constructs including read-copy-update (RCU) and atomic exchanges. Verifying this code under SC alone may therefore mask behaviors permitted by weak memory models, leaving subtle concurrency bugs or even system crashes undetected. There is ongoing verification work on the ostd module of the Asterinas kernel, where we use Verus, a deductive verifier for Rust, to establish memory safety for core kernel functionality and expose safe interfaces to external callers. One major missing component, however, is support for weak-memory reasoning. Our current verification largely assumes SC, in part because the necessary weak-memory features have not yet been officially integrated into upstream Verus. This limitation makes it difficult, and in particular prevents us, from verifying the RCU implementation and other synchronization mechanisms whose correctness depends on precise memory-ordering guarantees. In this report, we present the technical challenges involved in incorporating weak-memory reasoning into the verification of a real-world operating-system kernel, and describe our approaches to verifying RCU and integrating weak-memory semantics into the existing Asterinas verification framework.",
+      "categories": [
+        "cs.DC",
+        "cs.PL"
+      ],
+      "primaryCategory": "cs.DC",
+      "announceType": "new",
+      "published": "2026-12-14T00:00:00-05:00",
+      "updated": "2026-12-14T05:55:17.964009+00:00",
+      "absUrl": "https://arxiv.org/abs/2612.17460",
+      "pdfUrl": "https://arxiv.org/pdf/2612.17460"
+    },
+    {
+      "id": "2612.17479",
+      "versionedId": "2612.17479v1",
+      "title": "The Reach and Ceiling of Rebuilding the Chip Design Toolchain with LLM Agents",
+      "authors": [
+        "Zhengqi Gao"
+      ],
+      "summary": "Large language model (LLM) agents can now operate in complex computer environments and solve long-horizon software engineering tasks. Electronic design automation (EDA) tools are a particularly demanding target: they encode decades of algorithmic and engineering expertise, and every chip design depends on them. We investigate how far LLM agents can optimize existing EDA tools and rebuild more efficient ones across three regimes. First, agents develop nine CPU-based EDA tools from scratch in Rust; the majority match or exceed the quality of mature open-source references such as ABC, Ngspice, and OpenSTA while attaining 2 to 13x runtime speedups, with routing the hardest to reproduce. Second, agents optimize three GPU-accelerated tools (DREAMPlace, InstantGR, and GEM) given their source code, with the best chains achieving 1.3 to 2x speedups. Third, agents rebuild a complete digital design flow from scratch in Rust and deploy it for end-to-end IC design. The agent-native flow is competitive with OpenROAD on a Tier-1 suite of small blocks containing fewer than 2K standard cells under an open-source PDK, but scaling to substantially larger designs remains out of reach. The campaign was carried out primarily by a single human intermittently in the loop over roughly two months. Our results show that present-day agents can largely rebuild open-source-grade individual EDA tools and a small-scale overall flow, with back-end tools harder than front-end tools, but cannot yet produce proprietary-grade tools for large, state-of-the-art ICs or leading process nodes.",
+      "categories": [
+        "cs.AR"
+      ],
+      "primaryCategory": "cs.AR",
+      "announceType": "new",
+      "published": "2026-12-14T00:00:00-05:00",
+      "updated": "2026-12-14T05:55:17.964055+00:00",
+      "absUrl": "https://arxiv.org/abs/2612.17479",
+      "pdfUrl": "https://arxiv.org/pdf/2612.17479"
+    },
+    {
+      "id": "2612.17516",
+      "versionedId": "2612.17516v1",
+      "title": "Energy-Efficient Generative AI Inference Through Hybrid Stochastic Computing and Monolithic 3D Near-Memory Co-Design",
+      "authors": [
+        "Bipin Thapa Magar",
+        "Ishan Thakkar",
+        "Sudeep Pasricha"
+      ],
+      "summary": "Normalizing Flows (NFs) have shown strong results in generative modeling, recently reaching state-of-the-art image generation performance. However, their repetitive, sequential operations limit the computational and memory efficiency achievable with GPUs and TPUs. We propose M3D-FLOW, a novel monolithic 3D-stackable (M3D) DRAM-based processing-near-memory (PNM) architecture that eliminates memory bottlenecks using a Cu-Cu hybrid-bonded logic die integrated with an M3D DRAM die. The M3D DRAM provides dense bank integration and a tiered organization with variable access latencies that M3D-FLOW exploits for the efficient processing of different NF workloads. To maximize compute density while minimizing area, energy, and thermal overhead, M3D-FLOW employs hybrid binary--stochastic floating-point multipliers, performing mantissa multiplication in the stochastic domain and exponent operations in the binary domain. A pipelined execution strategy maps sequential NF stages across dynamically partitioned PE groups, and together with the stochastic hardware, enables M3D-FLOW to achieve at least $6.6\\times$ higher performance and $3\\times$ better energy efficiency than prior PNM accelerators, with only a 2.2\\% bits-per-dimension (BPD) increase over bfloat16 and 4.1\\% over FP32. An analysis of stochastic hardware variants further shows that shorter stochastic bitstreams reduce execution time by up to $3.3\\times$ at the cost of higher approximation error, providing a concrete design guide for latency--accuracy trade-offs.",
+      "categories": [
+        "cs.AR"
+      ],
+      "primaryCategory": "cs.AR",
+      "announceType": "new",
+      "published": "2026-12-14T00:00:00-05:00",
+      "updated": "2026-12-14T05:55:17.964109+00:00",
+      "absUrl": "https://arxiv.org/abs/2612.17516",
+      "pdfUrl": "https://arxiv.org/pdf/2612.17516"
+    },
+    {
+      "id": "2612.17570",
+      "versionedId": "2612.17570v1",
+      "title": "Evaluating Parallelism Strategies in LLM Inference via Performance Modeling and Benchmarking",
+      "authors": [
+        "Prajwal Singhania",
+        "Emir Gencer",
+        "Abhinav Bhatele"
+      ],
+      "summary": "Large language models (LLMs) are increasingly important for agentic and scientific computing workflows. With large open-weight models exceeding the aggregate HBM capacity of a single GPU-based node, inference deployments often span multiple nodes over heterogeneous interconnects. Choosing the appropriate parallelization strategy is crucial for efficient hardware utilization and optimal performance. However, this is challenging because the configuration space grows combinatorially and the compute, memory, and communication bottlenecks vary across inference phases, workloads, and model architectures. Consequently, multi-node inference performance remains poorly characterized on current-generation HPC systems. Our work addresses this gap by conducting a large-scale empirical study of multi-node LLM inference on two TOP500 supercomputers. Using vLLM, we evaluate combinations of tensor, pipeline, data, and expert parallelism for dense and mixture-of-experts models across a range of workloads. We develop a performance model based on KV-cache capacity and communication costs to explain the empirical trends. The results reveal the key throughput and latency bottlenecks, which we distill into observations that guide HPC and ML researchers deploying LLM inference.",
+      "categories": [
+        "cs.DC"
+      ],
+      "primaryCategory": "cs.DC",
+      "announceType": "new",
+      "published": "2026-12-14T00:00:00-05:00",
+      "updated": "2026-12-14T05:55:17.964152+00:00",
+      "absUrl": "https://arxiv.org/abs/2612.17570",
+      "pdfUrl": "https://arxiv.org/pdf/2612.17570"
+    },
+    {
+      "id": "2612.17586",
+      "versionedId": "2612.17586v1",
+      "title": "Mallorn: Scale-Invariant Causal Performance Modeling of Cloud Microservices",
+      "authors": [
+        "Han-Ting Liang",
+        "Yinjie Zhao",
+        "Ang Li",
+        "Anya Gill",
+        "Chieh-Jan Mike Liang",
+        "Indranil Gupta",
+        "Francis Y. Yan"
+      ],
+      "summary": "Operating cloud microservices requires predicting how system interventions (e.g., scaling replicas or rerouting traffic) would affect end-to-end latency before actually deploying them. Existing learning-based predictors rely on observational correlations that break down under such interventions, while prior causal methods struggle to generalize across deployment scales. We present Mallorn, a scale-invariant causal performance prediction framework for microservices that combines causal inference with learning. Mallorn extracts and composes: it (1) extracts local causal mechanisms among each service instance's workload, configuration, resource state, and latency, and (2) composes them to estimate causal effects on service-level and end-to-end metrics. This design makes the learned mechanisms reusable across deployments, enabling Mallorn to train on data collected in small-scale staging environments-where interventional experiments are practical-and transfer directly to large-scale production clusters. To evaluate Mallorn, we construct a benchmark for interventional performance prediction. It features a 3.76 TB dataset collected from 30,038 controlled experiments across staging (200 vCPUs) and production-scale (2,200 vCPUs) Kubernetes deployments. When trained in staging and tested in the production-scale cluster, Mallorn reduces P95 latency prediction error by 28.1%-53.2% compared with baselines.",
+      "categories": [
+        "cs.DC"
+      ],
+      "primaryCategory": "cs.DC",
+      "announceType": "new",
+      "published": "2026-12-14T00:00:00-05:00",
+      "updated": "2026-12-14T05:55:17.964194+00:00",
+      "absUrl": "https://arxiv.org/abs/2612.17586",
+      "pdfUrl": "https://arxiv.org/pdf/2612.17586"
+    },
+    {
+      "id": "2612.17590",
+      "versionedId": "2612.17590v1",
+      "title": "BRACE: Distortion-Budgeted KV-Cache Communication and Repair for Efficient Multi-Agent LLM Serving",
+      "authors": [
+        "Xiangchen Li",
+        "Falong Fan",
+        "Saeid Ghafouri",
+        "Farhana Amin",
+        "Mona Moghadampanah",
+        "Harpreet Dhillon",
+        "Dimitrios S. Nikolopoulos"
+      ],
+      "summary": "Multi-agent LLMs repeatedly prefill messages whose KV caches their senders have already computed. Reusing those caches unchanged saves work but can change a receiver's answer under a different context. We present BRACE, built on a read-level distortion model that measures normalized, attention-weighted value error under cross-context KV reuse. We validate the model against executed repairs. Offline, BRACE trains a token scorer from sender-side statistics and fits a read-specific distortion predictor using context signatures and repair profiles. At runtime, it uses these estimates to choose text transfer or selective KV repair for each message read, minimizing estimated communication and recomputation cost under per-read and average predicted-distortion limits. In a Llama-3.1-8B debate, repairing only 10% of message tokens achieves 77.3% accuracy versus 77.7% with text prefill. In a loaded A100 prefill pool with the same model, BRACE raises peak SLO goodput by 1.73x against prefix-cached text and reduces p95 time to first token from 341 to 117 ms at 18.7 offered requests/s, a 66% reduction.",
+      "categories": [
+        "cs.DC"
+      ],
+      "primaryCategory": "cs.DC",
+      "announceType": "new",
+      "published": "2026-12-14T00:00:00-05:00",
+      "updated": "2026-12-14T05:55:17.964235+00:00",
+      "absUrl": "https://arxiv.org/abs/2612.17590",
+      "pdfUrl": "https://arxiv.org/pdf/2612.17590"
+    },
+    {
+      "id": "2612.17629",
+      "versionedId": "2612.17629v1",
+      "title": "Monolithic Graph Optimization and Co-Design for FPGA Vision Inference",
+      "authors": [
+        "Uygar Ege Kocakir",
+        "H. Fatih Ugurdag"
+      ],
+      "summary": "Fixed-instruction-set neural accelerators execute only the operators that their compilers support, and a loss of accuracy or speed after deployment can originate in the network graph, in its numerics, or in the host runtime. An end-to-end measurement combines these sources, so the loss is easily attributed to the wrong one. This paper describes a measurement-driven methodology that isolates the three sources in a fixed order. It first replaces unsupported activations, such as SiLU, with hardware-compatible alternatives and rewrites dynamic channel splits, such as the chunk operation of the C2f block, into function-preserving static branches. It then verifies that the exported network computes the trained function before quantization error is assessed, and finally evaluates host-side bottlenecks through staged runtime measurements. The use case is YOLOv8m on an FPGA-based deep-learning processing unit; generality is tested on YOLOv5su, from the same detector family, and on SSDLite320, from a different one. For YOLOv8m, these two graph changes collapse 149 compiler partitions into one accelerator subgraph with no host fallback. An FP32 equivalence check then identified a defect in the earlier graph export, before any quantization, so an accuracy collapse resembling a quantization failure cannot be attributed to quantization alone. After correction, features computed on the accelerator and evaluated with the same FP32 detection head reach 68.19% mAP@0.5 on a fixed 500-image COCO val2017 subset, 0.72 points below the matched FP32 reference. In a separate on-board benchmark, the same compiled model sustains 37.40 frames per second in a video pipeline whose timing ends before output readback, detection decoding, and non-maximum suppression. Across the three detectors, the same sequence leads to different, model-specific interventions.",
+      "categories": [
+        "cs.AR"
+      ],
+      "primaryCategory": "cs.AR",
+      "announceType": "new",
+      "published": "2026-12-14T00:00:00-05:00",
+      "updated": "2026-12-14T05:55:17.964275+00:00",
+      "absUrl": "https://arxiv.org/abs/2612.17629",
+      "pdfUrl": "https://arxiv.org/pdf/2612.17629"
+    },
+    {
+      "id": "2612.17668",
+      "versionedId": "2612.17668v1",
+      "title": "Behind the Task Abstraction: Visualizing How HPX Parcels Become MPI Messages",
+      "authors": [
+        "Anna-Lena Roth",
+        "Mia Reitz",
+        "Hartmut Kaiser",
+        "Jonas Posner"
+      ],
+      "summary": "In Asynchronous Many-Task (AMT) runtimes such as HPX, programmers express parallelism as tasks, which the runtime schedules on a cluster. HPX invokes remote functions by sending parcels through a parcelport, for example the MPI parcelport, which turns them into MPI messages. Behind this task abstraction, communication is hidden from the programmer. When a program scales poorly, it is unclear whether time is lost in HPX or MPI. Task-level tracers show tasks but no MPI messages, and MPI tracers cannot tell which parcel a message belongs to. We present Exploration, Visualization & Analysis HPX (EvaHPX), an open-source tool for visualizing how HPX parcels become MPI messages. It links parcels to the MPI messages that carry them, splits the time of each parcel into HPX and MPI, and shows critical paths in timelines, trees, and a 3D view of the cluster. EvaHPX combines a small parcel log in HPX with EduMPI, an Open MPI fork that records MPI communication inside the library, which we extend to multithreaded AMT runtimes. On the flat collectives of HPX and the hierarchical ones added in version 2.0.0, EvaHPX reveals that the flat broadcast loses its time waiting at the root, not in MPI, and with many localities per node is four to eight times slower than the hierarchical one. It also uncovers a 3 ms delay inside MPI that the critical path alone attributes to HPX. EvaHPX helps AMT runtime developers analyze the boundary between HPX and MPI, and users tune programs that contain no explicit messages.",
+      "categories": [
+        "cs.DC"
+      ],
+      "primaryCategory": "cs.DC",
+      "announceType": "new",
+      "published": "2026-12-14T00:00:00-05:00",
+      "updated": "2026-12-14T05:55:17.964319+00:00",
+      "absUrl": "https://arxiv.org/abs/2612.17668",
+      "pdfUrl": "https://arxiv.org/pdf/2612.17668"
+    },
+    {
+      "id": "2612.17672",
+      "versionedId": "2612.17672v1",
+      "title": "ReFlex: Verifying Real-World Distributed Systems in Rust through Refinement",
+      "authors": [
+        "Zihao Zhang",
+        "Zeyu Yang",
+        "Omar Chowdhury",
+        "Tianyin Xu",
+        "Shuai Mu"
+      ],
+      "summary": "State machine refinement is a classic approach to formally verifying distributed systems. Existing refinement-based verification techniques typically require implementations under verification to closely mirror the structure of their specifications. Real-world systems, however, routinely break this correspondence: performance optimizations such as batching, pipelining, and asynchronous I/O can spread one specification action across multiple steps in the code or combine multiple actions into one step, making refinement difficult to establish. We present ReFlex, a verification framework for proving that optimized distributed system implementations refine their abstract specifications, without forcing either to mirror the other's structure. ReFlex reasons over an implementation's semantic effects, using a specificational ghost log to record state updates and messages even when the effects of different actions are incomplete and interleaved. ReFlex establishes refinement through two global proof obligations: (1) the ghost log faithfully captures the implementation's execution effects, and (2) the recorded effects can be regrouped into a legal execution of the specification. To make these global obligations locally provable, ReFlex decomposes them into contracts on individual code steps and composes the resulting proofs across an execution. This decomposition enables AI-assisted proving while keeping the human audit surface small. We build ReFlex on Verus and use it to verify six real-world Rust systems across distributed databases, network stacks, peer-to-peer systems, and dataflow systems, where developers only need to audit 0.5-2.2% of proofs. During verification, we found 48 bugs (34 new), and the verified systems perform comparably to the originals.",
+      "categories": [
+        "cs.DC"
+      ],
+      "primaryCategory": "cs.DC",
+      "announceType": "new",
+      "published": "2026-12-14T00:00:00-05:00",
+      "updated": "2026-12-14T05:55:17.964360+00:00",
+      "absUrl": "https://arxiv.org/abs/2612.17672",
+      "pdfUrl": "https://arxiv.org/pdf/2612.17672"
+    },
+    {
+      "id": "2612.17739",
+      "versionedId": "2612.17739v1",
+      "title": "Reducing Verification and Drafting Costs in Lossless Speculative Decoding",
+      "authors": [
+        "Haoxuan Luo",
+        "Jameson Sandler",
+        "Ferdinando Fioretto"
+      ],
+      "summary": "In SGLang's DSpark implementation, the cost model used to select verification budgets misses CUDA Graph boundaries, while the drafter still computes full blocks even when only some positions are verified. We introduce BudgetSpec, a DSpark-based system combining budget-aware sparse drafting, CUDA Graph-aware cost estimation, and position calibration. Sparse drafting uses the verification budget available before proposal sampling to select draft prefixes and performs packed vocabulary projection and draft-token sampling only for selected positions, preserving the target distribution. Our cost model reduces held-out decode-time prediction mean absolute percentage error (MAPE) by 49% relative to SGLang's additive model. In Qwen3-8B serving on a single A100 GPU at concurrency 64, BudgetSpec improves end-to-end throughput by 6.07% over the raw-confidence baseline and 7.90% over our reproduction of DSpark's Sequential Temperature Scaling (STS) baseline. With other components fixed, graph-aware cost estimation improves throughput by 5.46% over the additive model, while sparse drafting adds 1.62% over fused dense drafting. Sparse drafting also improves throughput by 1.80% on three additional workloads and 2.43% on a long-output workload.",
+      "categories": [
+        "cs.DC"
+      ],
+      "primaryCategory": "cs.DC",
+      "announceType": "new",
+      "published": "2026-12-14T00:00:00-05:00",
+      "updated": "2026-12-14T05:55:17.964403+00:00",
+      "absUrl": "https://arxiv.org/abs/2612.17739",
+      "pdfUrl": "https://arxiv.org/pdf/2612.17739"
+    },
+    {
+      "id": "2612.17776",
+      "versionedId": "2612.17776v1",
+      "title": "Premix: Towards Optimal Caching for Hybrid LLM Serving",
+      "authors": [
+        "Yi Pan",
+        "Yibo Wu",
+        "Kan Zhu",
+        "Ziming Mao",
+        "Shu Liu",
+        "Hanfei Yu",
+        "Yiyu Liu",
+        "William X. Zheng",
+        "Ziyun Chen",
+        "Xingyang Li",
+        "Hongtao Zhang",
+        "Yichuan Wang",
+        "Yibo Peng",
+        "Kunjun Li",
+        "Baris Kasikci",
+        "Ion Stoica"
+      ],
+      "summary": "Prefix caching is essential for serving agentic workloads, yet it remains inefficient for hybrid LLMs, which combine standard attention with linear or sliding-window attention. Reusing a prefix requires the caches of all layers, but existing serving systems manage the key-value (KV) cache and the recurrent state separately, so much of their memory holds data that no request can reuse. Co-scheduling the two is fundamentally harder than managing a single KV cache, because the value of each cached object depends on which other objects are cached. We present Premix, a serving system that co-schedules all caches of a hybrid LLM on RadixGraph to serve agentic workloads efficiently. RadixGraph models the dependencies among different caches and the cost of recovering each of them, which enables provably near-optimal cache eviction. Premix further extends RadixGraph to tiered memory, request scheduling, and data-parallel replicas, closing the gaps between this theory. On three hybrid LLMs and realistic agentic workloads, Premix achieves 2.8--7.1$\\times$ higher throughput, 1.9--2.0$\\times$ lower mean time-to-first-token (TTFT), and 2.2--3.5$\\times$ lower P99 TTFT on average than state-of-the-art LLM serving systems. In terms of cache miss penalty, it closes 59--99\\% of the gap between vLLM and an offline optimal cache.",
+      "categories": [
+        "cs.DC"
+      ],
+      "primaryCategory": "cs.DC",
+      "announceType": "new",
+      "published": "2026-12-14T00:00:00-05:00",
+      "updated": "2026-12-14T05:55:17.964446+00:00",
+      "absUrl": "https://arxiv.org/abs/2612.17776",
+      "pdfUrl": "https://arxiv.org/pdf/2612.17776"
+    },
+    {
+      "id": "2612.17866",
+      "versionedId": "2612.17866v1",
+      "title": "HIFI: Revealing ROV Enforcement Heterogeneity across Ingress Groups",
+      "authors": [
+        "Letong Sun",
+        "Xingang Shi",
+        "Wenqi Chen",
+        "Fengyan Han",
+        "Jiangyu Feng",
+        "Zhaozhen Wang",
+        "Xia Yin",
+        "Zhiliang Wang",
+        "Han Zhang"
+      ],
+      "summary": "RPKI aims to mitigate route hijacking, yet its effectiveness remains unclear because ROV deployment is not well understood. Existing inference methods often assume uniform filtering within an Autonomous System (AS), overlooking the reality that ROV policies can be heterogeneous across different ingresses. Extending ROV inference to finer intra-AS granularity is challenging: it requires diverse ingress observations and robust inference against routing ambiguity and sparse or conflicting evidence. We present HIFI, a framework for reliable fine-grained ROV inference across ingress groups within an AS. HIFI transforms diverse path observations into topology-constrained filtering evidence that substantially reduces routing ambiguity and employs an error-tolerant Boolean tomography model to reliably identify enforcing IGs. HIFI resolves IG-level ROV states across 2,668 ASes and identifies 104 partial-ROV ASes, showing that intra-AS ROV heterogeneity is not an isolated phenomenon. Comparisons with external measurements show favorable overall consistency, while apparent AS-level conflicts are compatible with heterogeneous enforcement across different IGs. We further uncover prominent heterogeneity patterns, with operator feedback providing deeper insight into their operational causes. Finally, IG-level simulations show that the identified IG-level enforcement gaps in these 104 ASes can substantially increase global invalid-route propagation, demonstrating that ROV security depends not only on which ASes deploy it, but also on where enforcement gaps remain within them.",
+      "categories": [
+        "cs.NI"
+      ],
+      "primaryCategory": "cs.NI",
+      "announceType": "new",
+      "published": "2026-12-14T00:00:00-05:00",
+      "updated": "2026-12-14T05:55:17.964489+00:00",
+      "absUrl": "https://arxiv.org/abs/2612.17866",
+      "pdfUrl": "https://arxiv.org/pdf/2612.17866"
+    },
+    {
+      "id": "2612.17900",
+      "versionedId": "2612.17900v1",
+      "title": "Breaking the Wall: Unifying Heterogeneous Edge Accelerators into Pipeline Parallelism for Collaborative LLMs Fine-tuning",
+      "authors": [
+        "Yan Li",
+        "Xiao Zhang",
+        "Tianen Song",
+        "Mingyi Li",
+        "Mengbai Xiao",
+        "Xu Chen",
+        "Dongxiao Yu"
+      ],
+      "summary": "On-device collaborative fine-tuning of Large Language Models (LLMs) is crucial for tailoring models to specific tasks while maintaining data privacy at the edge, but heterogeneous edge accelerators pose significant challenges due to their different computational capabilities. In particular, the backward performance of some edge neural processing units (e-NPUs) can be up to 10 times lower than their forward performance. To address this, we propose HybridOP, a hybrid optimization pipeline parallelism that employs zeroth-order optimization to estimate gradients without any backward propagation on e-NPUs, while using conventional first-order optimization on e-GPUs for accurate gradient computation. To efficiently coordinate these heterogeneous devices, we develop a cost model that captures the distinct costs of unperturbed forward/backward computation and repeated perturbed forward passes, together with communication and memory overhead. Based on this model, we design a heterogeneity-aware layer partition planner that jointly searches the e-NPU/e-GPU layer boundary and two execution-time limits, decomposing the global partition problem into two dynamic programming subproblems to efficiently find the layer allocation with minimum modeled latency. We further introduce a zeroth-order early-exit fine-tuning mechanism that uses otherwise idle e-NPU time for additional local perturbation passes, without traversing the e-GPUs. We implement HybridOP on a heterogeneous testbed with 4 e-NPUs and 6 e-GPUs, and evaluate it using LLaMA-3.2-3B and LLaMA-3.1-8B. Experimental results show that HybridOP achieves up to 1.8x higher throughput, reduces time to target performance by up to 46.9%, and improves computation utilization by up to 27.7% compared with Asteroid, while maintaining comparable task performance.",
+      "categories": [
+        "cs.DC"
+      ],
+      "primaryCategory": "cs.DC",
+      "announceType": "new",
+      "published": "2026-12-14T00:00:00-05:00",
+      "updated": "2026-12-14T05:55:17.964530+00:00",
+      "absUrl": "https://arxiv.org/abs/2612.17900",
+      "pdfUrl": "https://arxiv.org/pdf/2612.17900"
+    },
+    {
+      "id": "2612.18011",
+      "versionedId": "2612.18011v1",
+      "title": "Promptly Crashed: Systematic Crash Consistency Testing for LLM Agents",
+      "authors": [
+        "Kangqi Zhang",
+        "Wentao Ni",
+        "Hejia Zhang",
+        "Jishen Zhao",
+        "Jinghan Sun"
+      ],
+      "summary": "LLM agents are evolving into heavy file system users that execute long-horizon coding and computer-use tasks over persistent files. As these complex workflows issue millions of file system operations per task, they become increasingly prone to power outages and software crashes that corrupt data on disk. Unlike traditional storage systems such as file systems and databases, whose update protocols are engineered once and hardened over years, an LLM agent dynamically synthesizes an ad-hoc write workflow for each task; yet, what a power failure or kernel crash leaves on disk remains unstudied. Traditional crash consistency checkers fall short on agentic workloads, as they lack the agent workload semantics needed to effectively explore the huge crash state space. We propose PromptCrash, a cross-layer crash consistency checking framework for agentic LLM workloads. PromptCrash traces agent execution across the file system and agent runtime layers to map each system call to its issuing tool call, using these workload semantics to prioritize and prune crash states under the file system persistence model. Using PromptCrash, we evaluate 767 tasks across four popular agent benchmarks and multi-agent team workloads, identifying 185 crash consistency bugs across Claude Code and Codex agents. Our study further reveals that stronger LLMs can trigger even more bugs, durable snapshots remain vulnerable to crashes, and multi-agent coordination protocols amplify failures, showing that crash-safe agent systems must co-design storage durability with agent workload semantics.",
+      "categories": [
+        "cs.OS"
+      ],
+      "primaryCategory": "cs.OS",
+      "announceType": "new",
+      "published": "2026-12-14T00:00:00-05:00",
+      "updated": "2026-12-14T05:55:17.964580+00:00",
+      "absUrl": "https://arxiv.org/abs/2612.18011",
+      "pdfUrl": "https://arxiv.org/pdf/2612.18011"
+    },
+    {
+      "id": "2612.18018",
+      "versionedId": "2612.18018v1",
+      "title": "No More Engine Support Required: Turning Any PyTorch Model into Fast LLM Inference",
+      "authors": [
+        "Ting Sun",
+        "Yixuan Qiu",
+        "Yanru Li",
+        "Quzhe Huang",
+        "Miaolei Zhang",
+        "Guangrong He",
+        "Xupeng Miao",
+        "ChonLam Lao"
+      ],
+      "summary": "Efficient inference is essential to both developing and deploying large language models (LLMs). However, existing inference engines rely on model-specific implementations that struggle to keep pace with rapidly evolving model architectures, leaving many models without efficient inference support even when their definitions and trained weights are available. This calls for ad hoc inference: the ability to run efficient inference on demand without developing a dedicated inference implementation for each model. We present InferGen, a compiler and runtime for model-agnostic ad hoc inference. By analyzing operator semantics and dependencies, InferGen automatically transforms the forward computation used for training into incremental execution, derives state management semantics, and lowers the resulting program to existing inference engines including vLLM, SGLang, and HuggingFace Transformers, as well as a standalone native runtime. InferGen requires no modifications to the original model implementation. Across nine diverse models, InferGen generates efficient inference implementations in under 30 seconds. For models without native engine support, InferGen improves throughput by up to 789.1x over compiled full-prefix execution. For models already supported by vLLM, InferGen achieves 1.00x native vLLM throughput on geometric average; the same compiled plans also transfer to SGLang and Transformers, tracking native Qwen3-8B within 1% and reaching 1.09x-1.18x native SGLang throughput on hybrid LFM2-2.6B.",
+      "categories": [
+        "cs.DC",
+        "cs.PL"
+      ],
+      "primaryCategory": "cs.DC",
+      "announceType": "new",
+      "published": "2026-12-14T00:00:00-05:00",
+      "updated": "2026-12-14T05:55:17.964620+00:00",
+      "absUrl": "https://arxiv.org/abs/2612.18018",
+      "pdfUrl": "https://arxiv.org/pdf/2612.18018"
+    },
+    {
+      "id": "2612.18027",
+      "versionedId": "2612.18027v1",
+      "title": "Accelerating Tiled Programs with Lazy Hardware (De)compression",
+      "authors": [
+        "Pranav Dangi",
+        "Supun Kuruppu",
+        "Aritra Bagchi",
+        "Bai Zhenyu",
+        "Tulika Mitra"
+      ],
+      "summary": "The performance of the now pervasive tiled programs hinges on utilising off-chip bandwidth and reusing fetched data, which depends on keeping data resident in a core's local memory and sharing it over the network-on-chip (NoC). The memory bandwidth wall and the stagnation of interconnect and SRAM scaling create complementary bottlenecks of data movement and residency. Lossless compression has long addressed both, but has historically been integrated at the memory controller or last-level cache for conventional cores. Tiled programs expose structured operand layouts, access orders and throughput requirements, and need no fine-grained random access. We use this to revisit where decompression occurs, and present Decompresso, a consumer-centric compressed storage idiom. Decompresso restores addressability in compressed local memory lazily, at the program's access granularity, with a lightweight decoder tailored to each consumer. An encoder using Misra-Gries heavy-hitter counters on the L1 write path builds each output tile's code at runtime, extending lazy decompression to next consumers. A compression-aware compiler then turns the freed resources into previously infeasible schedules. We realise Decompresso with an exponent-similarity codec, simulated on a Tenstorrent Wormhole. At a mere 1.6% area overhead per core, Decompresso provides a gmean speedup of 25%, and up to 28% energy savings, across 24 kernels in five domains. Interestingly, compression also speeds up non-memory-bound kernels by up to 10% by enabling previously infeasible tiles. On GPUs, emulated on an H100, Decompresso can speed up kernels by up to 42%, where fused software decompression slows them down or cannot be applied. On SRAM-only accelerators like Groq LPUv1, it cuts the chips needed to hold GLM-5.3 by 25% (1,800 chips). Decompresso shows that lightweight, consumer-centric compression can be an almost free lunch.",
+      "categories": [
+        "cs.AR"
+      ],
+      "primaryCategory": "cs.AR",
+      "announceType": "new",
+      "published": "2026-12-14T00:00:00-05:00",
+      "updated": "2026-12-14T05:55:17.964663+00:00",
+      "absUrl": "https://arxiv.org/abs/2612.18027",
+      "pdfUrl": "https://arxiv.org/pdf/2612.18027"
+    },
+    {
+      "id": "2612.18034",
+      "versionedId": "2612.18034v1",
+      "title": "Astraea: Traffic-Aware Topology Reduction for Scalable Routing in LEO Satellite Networks",
+      "authors": [
+        "Zhaoqing Jiang",
+        "Lin Shang",
+        "Jingyi Qian",
+        "Jin Zhao",
+        "Kun Qiu",
+        "Yue Gao"
+      ],
+      "summary": "Ultra-dense low Earth orbit (LEO) satellite constellations rely on large-scale routing to provide global connectivity under non-uniform and time-varying traffic demand. A significant technical challenge in such networks is the computation and maintenance of scalable routes over rapidly changing topologies. Traditional full-topology approaches require the control plane to track thousands of moving satellites and inter-satellite links and repeatedly compute paths over the complete physical graph, resulting in substantial computation overhead. Moreover, this overhead becomes increasingly prohibitive as constellation size and traffic dynamics grow. In this paper, we introduce Astraea, a traffic-aware hierarchical routing architecture designed to address this challenge. Astraea identifies demand-critical satellites under traffic and visibility constraints, constructs a sparse logical topology, and maps logical routes onto feasible multi-hop physical paths. Specifically, Astraea reduces a 9,602-satellite physical topology to an average of 3,110 key satellites, achieving a 3.09$\\times$ reduction in topology scale. To reduce online route-search overhead, Astraea precomputes the logical topology and stores the physical paths between key satellites offline, while hierarchical routes are computed online over these precomputed structures. Our evaluation results show that Astraea can accelerate Dijkstra-based path computation by 6.12$\\times$, demonstrating substantial improvements in routing scalability.",
+      "categories": [
+        "cs.NI"
+      ],
+      "primaryCategory": "cs.NI",
+      "announceType": "new",
+      "published": "2026-12-14T00:00:00-05:00",
+      "updated": "2026-12-14T05:55:17.964705+00:00",
+      "absUrl": "https://arxiv.org/abs/2612.18034",
+      "pdfUrl": "https://arxiv.org/pdf/2612.18034"
+    },
+    {
+      "id": "2612.18039",
+      "versionedId": "2612.18039v1",
+      "title": "EATS: Energy-Aware Tile Selection for Intermittent Inference",
+      "authors": [
+        "Chin-Fu Kuo",
+        "Yu-Yi Chu",
+        "Kenny Gunawan Tjakrawinata",
+        "Ya-Shu Chen"
+      ],
+      "summary": "In intermittent inference, an atomic section makes no progress if it cannot finish within one active window. Depth-first inference reduces checkpoint traffic, but each tile must complete atomically. Large tiles reduce NVM overhead but may become infeasible under weak power, while small tiles incur more NVM accesses. EATS models expected tile latency and derives a feasibility condition for tile completion. EATS proposes lightweight runtime selection with admission control, using an energy-independent offline reduction that preserves the optimal configuration. We implement EATS on a real energy-harvesting platform, improving inference throughput by 33% over a fixed-tile configuration and by 100% over DynBal.",
+      "categories": [
+        "cs.OS"
+      ],
+      "primaryCategory": "cs.OS",
+      "announceType": "new",
+      "published": "2026-12-14T00:00:00-05:00",
+      "updated": "2026-12-14T05:55:17.964745+00:00",
+      "absUrl": "https://arxiv.org/abs/2612.18039",
+      "pdfUrl": "https://arxiv.org/pdf/2612.18039"
+    },
+    {
+      "id": "2612.18060",
+      "versionedId": "2612.18060v1",
+      "title": "Downshift: Workload-Adaptive LLM Serving with Dynamic KV Precision",
+      "authors": [
+        "Tianle Zhou",
+        "Yang Zhang",
+        "Tianyu Wu",
+        "Zhuohan Wang",
+        "William Nixon",
+        "Zhaoyuan Su",
+        "Juncheng Yang"
+      ],
+      "summary": "LLM serving engines batch requests on a GPU and cache each request's attention keys and values (KV) so later decode steps can reuse them. Bursty arrivals and unpredictable generation lengths can fill the KV cache midway through decoding, even when the requests fit at admission. Today's engines cannot adapt the KV cache to such a burst. They fix one KV datatype for the whole engine at startup and specialize their decode kernels and CUDA graphs to it, so they can absorb a burst only by preempting running requests, which stalls them. A fixed low-precision cache avoids some preemptions, but it lowers output quality even at light load and can still exceed the decode latency limit due to high arithmetic intensity. We argue that an LLM serving engine should treat the KV datatype as a system primitive that it can change for running requests. We present Downshift, which adapts the KV precision of running requests to memory pressure and decode latency. Its nested INT8 format frees memory blocks in place by dropping low-order bits within one decode step, and its mixed-precision attention kernel keeps decoding the whole batch under the same CUDA graph. As pressure subsides, Downshift writes new KV pages at higher precision. Optional deferred verification uses spare compute to check provisional tokens against the INT8 base. We implement Downshift on vLLM 0.26. Across five models and three workloads on RTX PRO 6000, H100 and H200, Downshift reduces the latency service-level objective (SLO) miss rate by 54% and 89% compared to static FP8 KV and BF16 KV, respectively. On the agentic workload with Qwen3-8B, Downshift cuts the SLO miss rate from 27% with FP8 offloading to 1% under the same host-memory budget. With alternating bursts and light load, Downshift with deferred verification preserves INT8 outputs while meeting the SLO for 99.6% of requests.",
+      "categories": [
+        "cs.DC"
+      ],
+      "primaryCategory": "cs.DC",
+      "announceType": "new",
+      "published": "2026-12-14T00:00:00-05:00",
+      "updated": "2026-12-14T05:55:17.964786+00:00",
+      "absUrl": "https://arxiv.org/abs/2612.18060",
+      "pdfUrl": "https://arxiv.org/pdf/2612.18060"
+    },
+    {
+      "id": "2612.18092",
+      "versionedId": "2612.18092v1",
+      "title": "Unison: Unifying Weight Synchronization and Weight Offloading for LLM RL Post-Training via CXL Memory Pool",
+      "authors": [
+        "Xi Wang",
+        "Yizhuo Liang",
+        "Taeyoon Kim",
+        "Vinicius Petrucci",
+        "Felippe Vieira Zacarias",
+        "Myeongjae Jeon",
+        "Seo Jin Park",
+        "Dong Li"
+      ],
+      "summary": "Reinforcement learning (RL) post-training of large language models runs a trainer and rollout workers on dedicated GPUs, so the rollout workers must obtain the updated weights after every update. We observe that the weight transfer in existing RL systems is highly inefficient: it moves bytes that the reader does not need, moves weights that do not change, and moves offloaded bytes unnecessarily. We argue that weight synchronization should be treated as a weight sharing problem, not a weight transfer problem. We present Unison, a unified weight pool: one copy of the weights in a CXL memory pool serving as both the trainer's offload tier and weight sharing tier. The trainer updates the copy in place, and each rollout worker reads only its own shard of each tensor, or only the changed elements, without the need of building a communication group or a predetermined transfer plan. We implement Unison and evaluate it on a multi-node GPU cluster with a real CXL memory pool. Compared to state-of-the-art weight transfer systems, Unison shortens the weight synchronization time by up to 4.0x with 400 Gbps RDMA and 5.2x with 200 Gbps RDMA on full weight synchronization, and by up to 7.8x and 109x on sparse weight synchronization.",
+      "categories": [
+        "cs.DC",
+        "cs.AR"
+      ],
+      "primaryCategory": "cs.DC",
+      "announceType": "new",
+      "published": "2026-12-14T00:00:00-05:00",
+      "updated": "2026-12-14T05:55:17.964828+00:00",
+      "absUrl": "https://arxiv.org/abs/2612.18092",
+      "pdfUrl": "https://arxiv.org/pdf/2612.18092"
+    },
+    {
+      "id": "2612.18139",
+      "versionedId": "2612.18139v1",
+      "title": "Age-Optimal Transmit Power Control for LEO Satellite IoT Systems",
+      "authors": [
+        "Sunjung Kang",
+        "Vishrant Tripathi",
+        "Christopher G. Brinton"
+      ],
+      "summary": "Low Earth Orbit (LEO) can support freshness-critical IoT applications in remote and underserved areas. In these systems, the uplink quality varies predictably with satellite motion, enabling transmit-power allocation across favorable and unfavorable channel phases. In this work, we study age-aware transmit-power allocation for power-constrained ground sensors with the goal of minimizing long-term average Age of Information (AoI). A central challenge is that average AoI depends not only on the frequency of successful updates but also on their temporal placement along the predictable LEO channel cycle. We capture this effect through a novel phase-aware lower bound and show that throughput maximization can be substantially misaligned with time-average AoI minimization. This motivates age-aware power control, where the value of transmit power depends jointly on the current AoI, predictable channel evolution, and long-term power budget. We formulate the problem as a constrained Markov decision process (CMDP) and show that, despite this coupling, the optimal policy admits an age and phase dependent threshold structure. To reduce the computational burden of the CMDP, we develop lower-complexity phase-aware policies with explicit performance guarantees. Numerical results show that age and phase aware power allocation reduces time-average AoI compared with success rate oriented and phase-only baselines.",
+      "categories": [
+        "cs.NI"
+      ],
+      "primaryCategory": "cs.NI",
+      "announceType": "new",
+      "published": "2026-12-14T00:00:00-05:00",
+      "updated": "2026-12-14T05:55:17.964872+00:00",
+      "absUrl": "https://arxiv.org/abs/2612.18139",
+      "pdfUrl": "https://arxiv.org/pdf/2612.18139"
+    },
+    {
+      "id": "2612.18212",
+      "versionedId": "2612.18212v1",
+      "title": "Near Linear OS Scheduling Algorithm for Sharing Intensive Workloads on Multi-socket Multi-core servers",
+      "authors": [
+        "Murthy Durbhakula"
+      ],
+      "summary": "Multi-socket multi-core servers are used for solving some of the important problems in computing. Depending on the application, inter-socket cache-to-cache transfers can severely impact the performance of such workloads. This paper presents a new OS scheduling optimization, using a near linear algorithm, for reducing remote cache-to-cache transfers. By keeping track of number of intra-socket and inter-socket/remote cache-to-cache transfers for every thread and applying the OS scheduling optimization, I come up with a new schedule of threads for the next quantum. This new schedule cuts down remote cache-to-cache transfers for the next scheduling quantum and improves overall performance. Since I use past behavior to predict future behavior there is a possibility of performance loss. Hence I added shadowing optimization to my algorithm to make it adaptive to phases of application where we may lose performance, resulting in an overall performance benefit. I compared the algorithm presented in this paper with a brute-force optimal algorithm and an another algorithm similar to a state-of-the-art algorithm presented in the literature. I have used benchmarks representing Engineering, Graph algorithms, and BioInformatics domains to evaluate these algorithms. For these benchmarks the near linear algorithm reduces overall latency by up to 14.96%. The benefit of near linear algorithm is at least 18% of the optimal algorithm or in most cases much better than that. Further the near linear algorithm performance is almost always better than the state-of-the-art algorithm, up to 2.37 times better. Since the algorithm is near-linear it is more amenable to be implemented in a real operating system. To the best of my knowledge current commercial operating system's schedulers are not optimized for reducing remote cache-to-cache transfers.",
+      "categories": [
+        "cs.DC"
+      ],
+      "primaryCategory": "cs.DC",
+      "announceType": "new",
+      "published": "2026-12-14T00:00:00-05:00",
+      "updated": "2026-12-14T05:55:17.964914+00:00",
+      "absUrl": "https://arxiv.org/abs/2612.18212",
+      "pdfUrl": "https://arxiv.org/pdf/2612.18212"
+    },
+    {
+      "id": "2612.18308",
+      "versionedId": "2612.18308v1",
+      "title": "FlowMamba: Efficient and High-Fidelity Packet Attribute Generation for Network Flow Synthesis",
+      "authors": [
+        "Maurice Falk",
+        "Hannes Schwanzer",
+        "Adrian Ulges",
+        "Martin Gergeleit",
+        "Alexander Prange"
+      ],
+      "summary": "Data-driven methods in networking require traffic data from target networks, which is hardly available due to privacy and security concerns. Therefore, recent research has targeted the ML-based synthesis of network traffic that resembles that of the target network. Prior work synthesizes flows either in form of packet headers' raw bytes, which is resource-intensive, or by modeling packet attributes, which is limited in accuracy so far. To close this gap, we propose FlowMamba, a packet-attribute level traffic generator built on top of the state-space model Mamba2. In contrast to prior traffic generators based on state-space models, FlowMamba operates more efficiently on packet attribute level. Also, unlike prior methods, FlowMamba explicitly addresses flag-level TCP state compliance during the generation process. Experiments on two networking datasets demonstrate that FlowMamba generates high fidelity flows regarding statistical similarity and flag-level TCP state compliance, while maintaining downstream classification Macro ROC AUC within $0.015$ of the real data on average. Moreover, its training time is $8.5\\times$ faster and inference time is $7\\times$ faster compared to the current state of the art. Finally, in a blind discrimination study, two domain experts annotated our synthetic flows as likely real traffic in $0.63\\%$ and $0.49\\%$ of cases.",
+      "categories": [
+        "cs.NI"
+      ],
+      "primaryCategory": "cs.NI",
+      "announceType": "new",
+      "published": "2026-12-14T00:00:00-05:00",
+      "updated": "2026-12-14T05:55:17.964955+00:00",
+      "absUrl": "https://arxiv.org/abs/2612.18308",
+      "pdfUrl": "https://arxiv.org/pdf/2612.18308"
+    },
+    {
+      "id": "2612.18369",
+      "versionedId": "2612.18369v1",
+      "title": "QiMeng-KernelAgent: Closing the Feedback-Action Loop for High-Performance Kernel Generation",
+      "authors": [
+        "Wenyi Li",
+        "Shaohui Peng",
+        "Jiangwei Liu",
+        "Rulan Ai",
+        "Yuanbo Wen",
+        "Pucheng Dang",
+        "Qi Guo",
+        "Yunji Chen",
+        "Ling Li"
+      ],
+      "summary": "High-performance GPU kernels are critical to modern AI systems, yet their development traditionally requires substantial hardware expertise. Recent large language model (LLM) agents can generate, validate, and optimize kernels using runtime and profiling feedback, but performance optimization remains token-intensive and often falls far short of expert practice. We find that the central bottleneck is a broken feedback-action loop: hardware profiles expose execution symptoms but do not provide a reliable causal mapping to bottlenecks or actionable program revisions. Consequently, existing agents largely perform black-box trial-and-error over an enormous, coupled CUDA optimization space, leading to redundant iterations and high token consumption. We propose QiMeng-KernelAgent, a dual-layer closed-loop framework that aligns performance feedback with targeted optimization actions. Its upper layer introduces PlanDSL, a domain-specific language that explicitly represents parallel decomposition, dataflow, and pipeline structure in a unified hardware-execution space. A Formal Performance Analyzer deterministically models data movement, computation, resource utilization, and pipeline overlap, enabling agents to diagnose structural bottlenecks and iteratively refine execution plans. Its lower layer freezes the optimized PlanDSL program and reliably lowers it into efficient CUDA implementations while preserving freedom for hardware-specific realization. Across kernels from FlashInferBench and KernelBench on NVIDIA A800 and H100 GPUs, QiMeng-KernelAgent achieves geometric-mean speedups of up to 5.24x over expert libraries and outperforms the strongest kernel agents by up to 2.64x. On a DSA kernel optimization task, QiMeng-KernelAgent reduces token consumption by 87.9% while delivering 1.62x the speedup of the strongest baseline.",
+      "categories": [
+        "cs.DC"
+      ],
+      "primaryCategory": "cs.DC",
+      "announceType": "new",
+      "published": "2026-12-14T00:00:00-05:00",
+      "updated": "2026-12-14T05:55:17.964996+00:00",
+      "absUrl": "https://arxiv.org/abs/2612.18369",
+      "pdfUrl": "https://arxiv.org/pdf/2612.18369"
+    },
+    {
+      "id": "2612.18491",
+      "versionedId": "2612.18491v1",
+      "title": "Elements to Blocks: Extending RISC-V Vector Memory Operations for Efficient Indexed-Block Accesses",
+      "authors": [
+        "Bowen Wang",
+        "Diyou Shen",
+        "Chi Zhang",
+        "Angelo Garofalo",
+        "Luca Benini"
+      ],
+      "summary": "Indexed-block accesses, where each index identifies a contiguous sequence of elements in memory rather than a single element, arise in data-intensive workloads such as graph processing and LLM inference employing contextual sparsity and vector quantization. Efficient support for this access pattern requires block-granular indexed addressing with contiguous transfers across configurable block lengths. However, memory operations in vector ISAs, including Arm SVE, Intel AVX2, and RVV, are not tailored to this access pattern: existing element-wise indexed operations fail to exploit intra-block contiguity, repeated contiguous accesses incur per-block address-generation overhead, and indexed-segment operations impose restrictive segment sizes and register layouts. Leveraging RVV's extensibility, we propose indexed-block memory operations that transfer blocks of contiguous elements with configurable length between indexed memory locations and consecutive regions of a vector register group. To support the extension, we implement a block-aware vector load/store unit and compare indexed-block operations against optimized kernels that emulate the same access pattern using conventional RVV memory instructions. By sweeping block length, memory bandwidth and access latency, we identify the operating regimes in which indexed-block operations provide performance benefits and expose the microarchitectural factors that limit their gains. We integrate the extension into two open-source RVV processors spanning compact and scalable high-performance designs, and evaluate representative indexed-block workloads, achieving 1.22-8.32x speedup over optimized RVV baselines using conventional memory instructions. Implemented in TSMC 7 nm technology, the extension incurs 2.40% to 3.96% vector-unit area overhead without introducing a new critical timing path, while improving energy efficiency by 1.06-7.50x.",
+      "categories": [
+        "cs.AR"
+      ],
+      "primaryCategory": "cs.AR",
+      "announceType": "new",
+      "published": "2026-12-14T00:00:00-05:00",
+      "updated": "2026-12-14T05:55:17.965041+00:00",
+      "absUrl": "https://arxiv.org/abs/2612.18491",
+      "pdfUrl": "https://arxiv.org/pdf/2612.18491"
+    },
+    {
+      "id": "2612.18508",
+      "versionedId": "2612.18508v1",
+      "title": "Semantic Reasoning About Probabilistic Correlations",
+      "authors": [
+        "Torben Amtoft",
+        "Anindya Banerjee"
+      ],
+      "summary": "The article investigates probabilistic correlations (negative correlation, positive correlation, and probabilistic independence) between variables of probabilistic programs, and how to reason semantically about preservation of correlations across loop iterations. We present two definitions of probabilistic correlation: one, U-correlation, replaces equality with inequality (<= for negative correlation, >= for positive correlation) in the standard definition of probabilistic independence; another, E-correlation, is based on expected values and is a special case of the standard notion of negative association. We explore relationships between the two definitions: we provide conditions where one holds but the other doesn't, as well as conditions under which the definitions coincide. Our key example involves the correctness of Srinivasan's sampling process (SSP). Surprisingly, while U-negative correlation will eventually be established by SSP, it may be temporarily violated as one step of SSP may not preserve U-negative correlation. On the other hand, we prove that each step of SSP does preserve E-negative correlation, which is thus a loop invariant of a probabilistic program representing the process, and which at termination coincides with U-negative correlation. We represent a probabilistic program, in particular SSP, as a transition system with a trace semantics that transforms distributions in every step. Hence our proof that SSP establishes negative correlation is semantics-based and thus complements extant mathematical proofs of SSP based on probability theory. We give broadly applicable conditions for when commands will preserve negative and/or positive correlation. In general, our concepts and results may thus facilitate semantic reasoning about how program variables are correlated in probabilistic programs.",
+      "categories": [
+        "cs.PL"
+      ],
+      "primaryCategory": "cs.PL",
+      "announceType": "new",
+      "published": "2026-12-14T00:00:00-05:00",
+      "updated": "2026-12-14T05:55:17.965091+00:00",
+      "absUrl": "https://arxiv.org/abs/2612.18508",
+      "pdfUrl": "https://arxiv.org/pdf/2612.18508"
+    },
+    {
+      "id": "2612.18509",
+      "versionedId": "2612.18509v1",
+      "title": "Quality-Aware Formal Verification of LLM-Generated RTL Assertions",
+      "authors": [
+        "Ramesh Krishnamurthy",
+        "Danial Chitnis",
+        "Themis Prodromakis"
+      ],
+      "summary": "Large language models (LLMs) now draft assertions for register-transfer-level (RTL) designs in seconds, but a passing formal check does not establish whether an assertion adequately captures the intended design behavior. This article presents a three-component framework for building trust in LLM-generated assertions. Mutation testing exposes gaps in assertion coverage and guides refinement. RTL structure provides an early solver recommendation. When a check fails, an LLM drafts an explanation of the failing trace, and the engineer checks its claims against the evidence. In a Serial Peripheral Interface (SPI) controller, two harness revisions increased the effective mutation kill rate from 66.7% to 88.9%, and additional mutations exposed a design--specification mismatch. Across thirteen designs, nine achieved the 85% target under their respective mutation campaigns. Survivor diagnosis distinguished harness deficiencies from limitations of the mutant sets and verification conditions. Solver choice affected runtime by more than a factor of 50.",
+      "categories": [
+        "cs.AR"
+      ],
+      "primaryCategory": "cs.AR",
+      "announceType": "new",
+      "published": "2026-12-14T00:00:00-05:00",
+      "updated": "2026-12-14T05:55:17.965133+00:00",
+      "absUrl": "https://arxiv.org/abs/2612.18509",
+      "pdfUrl": "https://arxiv.org/pdf/2612.18509"
+    },
+    {
+      "id": "2612.18722",
+      "versionedId": "2612.18722v1",
+      "title": "Mutual Recursion on Values in a First-Order Probabilistic Language",
+      "authors": [
+        "Guillaume Baudart",
+        "Louis Mandel",
+        "Christine Tasson"
+      ],
+      "summary": "In this paper we extend a first-order probabilistic language with mutually recursive definitions. Our goal is to define the semantics of this new construct with a call-by-value evaluation strategy. We propose a new recursion operator that naturally extends the s-finite kernel semantics of Staton (2017). The key idea is that the fixpoint is computed under nested integrals and random variables are thus only sampled once. We prove that a block of mutually recursive equations is equivalent to a sequence of dynamically scheduled let-bindings. We formalize our semantics in Rocq as a conservative extension of the formalization of the s-finite kernel semantics by Affeldt, Cohen, and Saito (2023).",
+      "categories": [
+        "cs.PL"
+      ],
+      "primaryCategory": "cs.PL",
+      "announceType": "new",
+      "published": "2026-12-14T00:00:00-05:00",
+      "updated": "2026-12-14T05:55:17.965174+00:00",
+      "absUrl": "https://arxiv.org/abs/2612.18722",
+      "pdfUrl": "https://arxiv.org/pdf/2612.18722"
+    },
+    {
+      "id": "2612.18739",
+      "versionedId": "2612.18739v1",
+      "title": "A 1.8-V Second-Order VCO Delta-Sigma ADC with Linear V-to-I and On-Chip Sinc^3 CIC in 130-nm CMOS",
+      "authors": [
+        "Zhishuai Zhang"
+      ],
+      "summary": "We present a 1.8-V pseudo-differential second-order continuous-time VCO Delta-Sigma ADC in SkyWater 130-nm CMOS designed, laid out, and signed off with minimal human guidance using four AI models (Gemini 4 Neon, MiniMax M4, Claude Opus 5.5, and Claude Fable 5.2) driving open-source EDA and showcase workflows under Git, without GUI-based manual layout. Built inside a single Tiny Tapeout 1x2 analog tile (0.036 mm^2, 50 kHz bandwidth, 20 MHz clock), the chip addresses the core linearity and stability bottlenecks of ring-VCO modulators by combining a gain-boosted linear V-to-I stage with ratio-tracked current subtraction, matched 4x NRZ DAC drivers for edge symmetry, and a zero-static-power active anti-latchup clamp, paired with a clock-gated on-chip Sinc^3 CIC decimator that outputs 15-bit PCM at lower I/O power while retaining a raw phase-bypass mode for bench debug. In all-transistor BSIM4 post-layout simulations, the converter reaches 77.2-79.5 dB SNDR (74.3-80.0 dB across PVT and supply corners) and a 158.4 dB Schreier FoM including thermal noise at 301 uW modulator power, passing DRC, LVS, timing, and Tiny Tapeout precheck sign-off.",
+      "categories": [
+        "cs.AR"
+      ],
+      "primaryCategory": "cs.AR",
+      "announceType": "new",
+      "published": "2026-12-14T00:00:00-05:00",
+      "updated": "2026-12-14T05:55:17.965216+00:00",
+      "absUrl": "https://arxiv.org/abs/2612.18739",
+      "pdfUrl": "https://arxiv.org/pdf/2612.18739"
+    },
+    {
+      "id": "2612.18765",
+      "versionedId": "2612.18765v1",
+      "title": "Co-DATA: Co-scheduling Data and Tasks for Locality-Aware Particle Tracing on GPUs",
+      "authors": [
+        "Yongfeng Qiu",
+        "Thomas Peterka",
+        "Han-Wei Shen",
+        "Hanqi Guo"
+      ],
+      "summary": "This paper presents Co-DATA, a GPU particle-tracing algorithm that dynamically groups and reschedules particle tasks according to the vector-field regions required during integration, allowing multiple particles to reuse field data stored in fast on-chip memory. Particle tracing repeatedly interpolates a vector field to advance particles from prescribed seed positions. The naive GPU parallelize-over-particles (POP) implementation assigns one particle to one GPU thread, causing nearby particles to fetch overlapping vector-field samples frequently from GPU global memory. As numerical integration progresses, initially nearby particles can separate into different spatial regions, causing neighboring GPU threads to request less overlapping vector-field data and reducing cross-particle data locality. Co-DATA associates particles requiring the same field region and assigns each particle group to an available persistent thread block. The persistent thread block accesses the required field data through either cooperative shared-memory staging or texture-unit access and then advances the associated particles in parallel. Experiments using Euler and RK4 integration on multiple scientific vector fields and two NVIDIA GPUs show maximum speedups of 10.22$\\times$ over a naive one-thread-per-particle CUDA implementation and 32.63$\\times$ over a state-of-the-art third-party particle-advection library. Co-DATA achieves 28.30\\% of the GPU's theoretical peak floating-point performance, compared with only 2.09\\% for the naive GPU POP",
+      "categories": [
+        "cs.DC"
+      ],
+      "primaryCategory": "cs.DC",
+      "announceType": "new",
+      "published": "2026-12-14T00:00:00-05:00",
+      "updated": "2026-12-14T05:55:17.965257+00:00",
+      "absUrl": "https://arxiv.org/abs/2612.18765",
+      "pdfUrl": "https://arxiv.org/pdf/2612.18765"
+    },
+    {
+      "id": "2612.18767",
+      "versionedId": "2612.18767v1",
+      "title": "Axilicon: Lean 4 Framework for Multi-Level Hardware Verification",
+      "authors": [
+        "Bhuvanesh S Kayarabettu"
+      ],
+      "summary": "A chip reaches tape-out on a checklist: simulation coverage, property checks, an RTL-to-gate equivalence check, a CDC review, timing and layout checks. Each item is a PASS from one tool about one form of the design, and no tool turns the list into one claim that the netlist meets its specification. Axilicon proves that claim in the Lean 4 proof assistant. It runs alongside the open-source LibreLane flow, and its compiler, the Lean Chip Engine, translates Yosys netlists into executable Lean models at the RTL and at the sky130 gate level, with one fixed rule per cell. Where Yosys leaves a value undefined, the model gets a free input, and a cell without an exact rule is refused. Refinement proofs link the levels, so a specification proved for the RTL also holds for every gate netlist that refines it. Each clock and asynchronous reset is a separate event, and a register that samples another clock domain may capture any mix of old and new bits, so a proof about a crossing holds for every way a metastable capture can resolve. Lean's kernel checks every proof, and the SAT steps also trust the Lean compiler. We apply Axilicon to three open-source designs. For a 2x2 systolic multiplier, the whole chain holds: the RTL meets its datasheet, the sky130 gate netlist refines the RTL, and the routed netlist refines the gates. The RTL model of a dual-clock FIFO meets twelve properties written from its documentation, from data order to how late each flag may clear, for every way its synchronizers resolve, and its routed netlist refines its gate netlist. An AXI4-Lite crossbar with 2,244 flip-flops tests how the refinement proofs scale.",
+      "categories": [
+        "cs.AR"
+      ],
+      "primaryCategory": "cs.AR",
+      "announceType": "new",
+      "published": "2026-12-14T00:00:00-05:00",
+      "updated": "2026-12-14T05:55:17.965298+00:00",
+      "absUrl": "https://arxiv.org/abs/2612.18767",
+      "pdfUrl": "https://arxiv.org/pdf/2612.18767"
+    },
+    {
+      "id": "2612.18788",
+      "versionedId": "2612.18788v1",
+      "title": "Boosting FP64 Linear Algebra on Apple Silicon with GPU Neural Accelerators via the Ozaki-II Scheme",
+      "authors": [
+        "Huanyu Zhang"
+      ],
+      "summary": "Apple's Pro and Max chips give their CPUs far more memory bandwidth than most consumer x86 processors: on an Apple M5 Pro, the 18 CPU cores sustain 255 GB/s from DRAM, a level usually associated with server sockets. Bandwidth-bound scientific kernels run well as a result, but dense FP64 linear algebra is limited by arithmetic: even with the matrix units of Arm's Scalable Matrix Extension (SME), the CPU's modeled FP64 ceiling is 1.68 TFLOPS, and Apple's Accelerate library sustains 0.52 TFLOPS in DGEMM at order 8192. The Neural Accelerators that Metal 4 exposes on M5-generation GPUs offer a way past this limit: like other matrix units, they gain more throughput from narrower operands than operand width alone predicts, reaching 60.4 TOPS in INT8, 7.6x the GPU's FP32 vector rate. To turn this integer throughput into FP64, the Ozaki-II scheme reduces an FP64 matrix product to s INT8 matrix products modulo pairwise coprime integers; on large matrices, the encoding and reconstruction around these products cost little in comparison, so effective FP64 throughput approaches 1/s of the INT8 rate. In this paper, we present Metal-Ozaki-FP64, an open-source library built on this path. At s = 16 and order 8192, real DGEMM reaches 3.57 TFLOPS, 95% of this bound, 6.9x Accelerate and 2.1x the CPU's FP64 ceiling. Because arithmetic modulo each modulus is exact, Ozaki-II also admits subcubic algorithms such as Strassen-Winograd and Smirnov, which raise throughput by 13-19% at orders 12k to 16k without changing any output bit. We also provide a three-stage dense linear solver that refines low-precision GPU factorizations in FP64. On well-conditioned systems of order 16k with one right-hand side, it reaches effective rates of 9.1 TFLOPS for LU and 10.9 TFLOPS for Cholesky, 20-23x Accelerate and 10.7-14.0x our SME+NEON CPU solver.",
+      "categories": [
+        "cs.AR",
+        "cs.DC"
+      ],
+      "primaryCategory": "cs.AR",
+      "announceType": "new",
+      "published": "2026-12-14T00:00:00-05:00",
+      "updated": "2026-12-14T05:55:17.965339+00:00",
+      "absUrl": "https://arxiv.org/abs/2612.18788",
+      "pdfUrl": "https://arxiv.org/pdf/2612.18788"
+    },
+    {
+      "id": "2612.18795",
+      "versionedId": "2612.18795v1",
+      "title": "KCert: A Verified Optimizing Compiler for GPU Kernels",
+      "authors": [
+        "Aananth Venkatesh",
+        "Saurabh Agarwal",
+        "Yoga Sri Varshan Varadharajan",
+        "Aditya Akella"
+      ],
+      "summary": "AI agents are increasingly used to generate and optimize the GPU kernels on which ML systems depend. The correctness of these kernels is established only through numerical tests on sampled inputs, which incorrect kernels frequently pass, while existing equivalence checkers verify each finished kernel separately and only for fixed problem sizes. We present KCert, a verified MLIR-to-MLIR GPU compiler in which untrusted agents search for high-performance kernels by composing verified passes, each proved once in Rocq against a formal GPU execution model. KCert checks if a pass applies in milliseconds, without compiling or running the kernel. Every accepted kernel is memory-safe and race-free, and it matches its reference bit for bit or within a proved error bound for all inputs that its contract admits. We bootstrap KCert's pass library with 250 kernels from KernelBench, generating a total of 96 verified passes. We show that, with these passes, we generate verified kernels that achieve geometric mean speedups of up to 2.10$\\times$ over PyTorch Eager and 1.42$\\times$ over \\texttt{torch.compile}. Further, extending existing agentic frameworks to search over KCert pass schedules instead of generating CUDA kernels passes held-out correctness checks on all 25 evaluated tasks while reducing LLM API costs by 30--41\\%.",
+      "categories": [
+        "cs.PL",
+        "cs.DC"
+      ],
+      "primaryCategory": "cs.PL",
+      "announceType": "new",
+      "published": "2026-12-14T00:00:00-05:00",
+      "updated": "2026-12-14T05:55:17.965385+00:00",
+      "absUrl": "https://arxiv.org/abs/2612.18795",
+      "pdfUrl": "https://arxiv.org/pdf/2612.18795"
+    },
+    {
+      "id": "2612.18893",
+      "versionedId": "2612.18893v1",
+      "title": "Dynamic Task Offloading in Edge Computing Based on Dependency-Aware Reinforcement Learning",
+      "authors": [
+        "Xiangchun Chen",
+        "Jiannong Cao",
+        "Yuvraj Sahni",
+        "Shan Jiang",
+        "Zhixuan Liang"
+      ],
+      "summary": "Collaborative edge computing (CEC) is an emerging computing paradigm in which edge nodes collaborate to perform tasks from end devices. Task offloading decides when and at which edge node tasks are executed. Most existing studies assume task profiles and network conditions are known in advance, which can hardly adapt to dynamic real-world computation environments. Some learning-based methods use online task offloading without considering task dependency and network flow scheduling, leading to underutilized resources and flow congestion. We study Online Dependent Task Offloading (ODTO) in CEC, jointly optimizing network flow scheduling to optimize quality of service by reducing task completion time and energy consumption. The challenge of ODTO lies in how to offload dependent tasks and schedule network flows in dynamic networks. We model ODTO as the Markov Decision Process (MDP) and propose an Asynchronous Deep Progressive Reinforcement Learning (ADPRL) approach that optimize offloading and bandwidth decisions. We design a novel dependency-aware reward mechanism to address task dependency and dynamic network. Extensive experiments on Alibaba cluster trace dataset and synthetic dataset indicate that our algorithm outperforms heuristic and learning-based methods in average task completion time and energy consumption.",
+      "categories": [
+        "cs.DC"
+      ],
+      "primaryCategory": "cs.DC",
+      "announceType": "new",
+      "published": "2026-12-14T00:00:00-05:00",
+      "updated": "2026-12-14T05:55:17.965428+00:00",
+      "absUrl": "https://arxiv.org/abs/2612.18893",
+      "pdfUrl": "https://arxiv.org/pdf/2612.18893"
+    },
+    {
+      "id": "2612.18902",
+      "versionedId": "2612.18902v1",
+      "title": "Mobility-Aware Dependent Task Offloading in Edge Computing: A Digital Twin-Assisted Reinforcement Learning Approach",
+      "authors": [
+        "Xiangchun Chen",
+        "Jiannong Cao",
+        "Yuvraj Sahni",
+        "Mingjin Zhang",
+        "Zhixuan Liang",
+        "Lei Yang"
+      ],
+      "summary": "Collaborative edge computing (CEC) has emerged as a promising paradigm, enabling edge nodes to collaborate and execute tasks from end devices. Task offloading is a fundamental problem in CEC that decides when and where tasks are executed upon the arrival of tasks. However, the mobility of users often results in unstable connections, leading to network failures and resource underutilization. Existing works have not adequately addressed joint mobility-aware dependent task offloading and network flow scheduling, resulting in network congestion and suboptimal performance. To address this, we formulate an online joint mobility-aware dependent task offloading and bandwidth allocation problem, to improve the quality of service by reducing task completion time and energy consumption. We introduce a Mobility-aware Digital Twin-assisted Deep Reinforcement Learning (MDT-DRL) algorithm. Our digital twin model equips the reinforcement learning process by providing future states of mobile users, enabling efficient offloading plans for adapting to the mobile CEC system. Experimental results on real-world and synthetic datasets show that MDT-DRL surpasses state-of-the-art baselines on average task completion time and energy consumption.",
+      "categories": [
+        "cs.DC"
+      ],
+      "primaryCategory": "cs.DC",
+      "announceType": "new",
+      "published": "2026-12-14T00:00:00-05:00",
+      "updated": "2026-12-14T05:55:17.965471+00:00",
+      "absUrl": "https://arxiv.org/abs/2612.18902",
+      "pdfUrl": "https://arxiv.org/pdf/2612.18902"
+    },
+    {
+      "id": "2612.18931",
+      "versionedId": "2612.18931v1",
+      "title": "A Faster Universal Construction of Detectable Read-Modify-Write Objects for Persistent Memory",
+      "authors": [
+        "Kahbod Aeini",
+        "Brianna Wang",
+        "Wojciech Golab",
+        "Neeraj Mittal"
+      ],
+      "summary": "Modern multiprocessors incorporate high-density persistent memories and disaggregated architectures to reduce capital costs, which imposes new challenges on the design and implementation of data structures. In addition to synchronizing concurrent access by multiple threads, the data structures must also recover from inconsistencies that arise from the loss of state in volatile layers of the memory hierarchy during crash failures. Fault-tolerant realizations of atomic read-modify-write primitives are increasingly recognized as important building blocks of such structures, and have been implemented in several earlier works. In this paper, we extend the lock-based generic construction of Fetch-And-$\\phi$ primitives by Dhoked, Fahmy, Golab, and Mittal (OPODIS'24) by integrating a fast path that leverages hardware transactional memory. Our experimental evaluation on an Intel multiprocessor demonstrates significant speedups, especially in the oversubscribed regime where conventional lock-based solutions are inferior to non-blocking alternatives.",
+      "categories": [
+        "cs.DC"
+      ],
+      "primaryCategory": "cs.DC",
+      "announceType": "new",
+      "published": "2026-12-14T00:00:00-05:00",
+      "updated": "2026-12-14T05:55:17.965512+00:00",
+      "absUrl": "https://arxiv.org/abs/2612.18931",
+      "pdfUrl": "https://arxiv.org/pdf/2612.18931"
+    },
+    {
+      "id": "2612.18973",
+      "versionedId": "2612.18973v1",
+      "title": "TAME: Training-Free Approximate Multiplier Error Compensation for Transformer Accelerators",
+      "authors": [
+        "Chang Meng",
+        "Xiangfei Hu",
+        "Yuyang Ye",
+        "Nirvana Meratnia"
+      ],
+      "summary": "Approximate multipliers (AxMs) offer a promising way to reduce power consumption and latency in AI accelerators. When AxMs are used in transformer models such as large language models (LLMs) and vision transformers (ViTs), AxM errors accumulate across layers and degrade model accuracy. Existing methods recover accuracy in ViTs through AxM-aware retraining, but retraining LLMs is prohibitively expensive. To address this, we propose TAME, a training-free AxM error compensation technique. TAME introduces scale and bias parameters for each approximate general matrix multiplication (GEMM) so that its output closely matches the exact GEMM output. We fit these parameters from a small calibration set using regularized closed-form regression, without gradient computation or weight updates. TAME is the first training-free error compensation method for integer AxMs in transformers and the first to enable integer AxMs in billion-parameter LLMs. On ViTs, TAME is 11.1x faster in average runtime than the state-of-the-art retraining method TransAxx, while achieving slightly higher average accuracy. On LLMs, TAME calibrates Llama-2-7B in 1.4 hours on an RTX 4090 GPU with almost no accuracy loss. The corresponding AxM-based systolic-array core reduces area, delay, and power by up to 24.0%, 19.8%, and 34.9%, respectively.",
+      "categories": [
+        "cs.AR"
+      ],
+      "primaryCategory": "cs.AR",
+      "announceType": "new",
+      "published": "2026-12-14T00:00:00-05:00",
+      "updated": "2026-12-14T05:55:17.965552+00:00",
+      "absUrl": "https://arxiv.org/abs/2612.18973",
+      "pdfUrl": "https://arxiv.org/pdf/2612.18973"
+    },
+    {
+      "id": "2612.17357",
+      "versionedId": "2612.17357v1",
+      "title": "CARE-PIC: Context-Adaptive Reuse Engine for Position-Independent KV Caching",
+      "authors": [
+        "Ebod Shojaei",
+        "Adil Nadeem",
+        "Zhi-Qi Cheng",
+        "John C. S. Liu",
+        "Xutong Liu"
+      ],
+      "summary": "Position-independent caching (PIC) accelerates large language model serving by compiling reusable context chunks once and assembling their key-value (KV) caches on demand. This suits retrieval-augmented generation, where requests reuse overlapping documents in different orders. However, PIC introduces context staleness: independently compiled chunks encode local positions, so linked caches suffer positional misalignment and repeated position-zero attention sinks. Prior link-time repair engines differ only in which tokens they recompute, yet all assemble every cached chunk regardless of relevance to the query. A request therefore retains context the model does not need: in our workloads, 74-94% of chunks are irrelevant to the query. Repair cannot remove this dilution, the spread of attention over keys the query does not need, and full assembly pins resident KV at the full context size. We propose CARE-PIC (Context-Adaptive Reuse Engine for Position-Independent Caching), a link-time engine that decides which cached chunks to reuse before repairing them. At the coarse chunk level, it ranks cached chunks against the query with a lightweight encoder and keeps the highest-ranked whole chunks within a token budget, in their original order. At the fine-grained token level, it repairs only the survivors, recomputing their leading tokens under correct global positions. Resident KV and downstream attention then scale with the retained chunks, not the full context. CARE-PIC preserves 94.6% of full-recompute QA-F1 at a 4.25x time-to-first-token (TTFT) speedup and 40.5% of full-context KV across four question-answering workloads and three models. Relative to EPIC-128, the strongest repair-only baseline, it cuts TTFT by 25% with less than half the resident KV at matched quality, and a matched random control attributes +9.18 QA-F1 points to relevance ranking, not to shortening the context.",
+      "categories": [
+        "cs.DC"
+      ],
+      "primaryCategory": "cs.DC",
+      "announceType": "cross",
+      "published": "2026-12-14T00:00:00-05:00",
+      "updated": "2026-12-14T05:55:17.965594+00:00",
+      "absUrl": "https://arxiv.org/abs/2612.17357",
+      "pdfUrl": "https://arxiv.org/pdf/2612.17357"
+    },
+    {
+      "id": "2612.17468",
+      "versionedId": "2612.17468v1",
+      "title": "Millrace: Efficient Pipelined Training for Speculative Decoding",
+      "authors": [
+        "Si Shen",
+        "Chen Chen",
+        "Hao-Yuan He",
+        "Jiajie Huang",
+        "Pengfei Liu",
+        "Tingxuan Han",
+        "Jiaqi Zheng",
+        "Runzhou Liu",
+        "Xinqi Li",
+        "Zhongzhe Hu",
+        "Zhenhua Dong",
+        "Guihai Chen"
+      ],
+      "summary": "Speculative decoding accelerates large language model inference by using a smaller draft model to propose tokens for the larger model to verify in parallel. Modern drafts learn from the larger model's intermediate features, making their training cost depend on how these features are prepared and delivered. Storing all features for 250B tokens requires 7.68 PB with a 92B model, yet preparing them during training can leave trainers waiting for complete inputs. We present Millrace, a streaming system based on the observation that record selections and reuse can be known before expensive feature computation. Replaying the configured sampler ahead of execution exposes immediate demand and retention value while preserving its selections. This lets the system prepare features for upcoming inputs and retain frequently reused features in fast memory, reducing repeated reads and recomputation. An independent pool of high-bandwidth memory (HBM) Relay workers decouples shared features from producer buffers and delivers the required feature ranges into training inputs. Using this demand, Millrace chooses retention versus reconstruction, schedules contending operations jointly, and compares device partitions as training stages change. For Qwen3-8B, Millrace reduces the time spent on feature preparation and draft training by 40.5-57.6% across 8K-32K compared with the fastest baseline. A 4,432-step production run with a 92B feature producer demonstrates sustained draft training.",
+      "categories": [
+        "cs.DC"
+      ],
+      "primaryCategory": "cs.DC",
+      "announceType": "cross",
+      "published": "2026-12-14T00:00:00-05:00",
+      "updated": "2026-12-14T05:55:17.965637+00:00",
+      "absUrl": "https://arxiv.org/abs/2612.17468",
+      "pdfUrl": "https://arxiv.org/pdf/2612.17468"
+    },
+    {
+      "id": "2612.17610",
+      "versionedId": "2612.17610v1",
+      "title": "CoMask: Collaborative Masking in Cluster-based Decentralized Learning",
+      "authors": [
+        "Saul Urso",
+        "Emanuele Carlini",
+        "Patrizio Dazzi",
+        "Matteo Mordacchini"
+      ],
+      "summary": "Two fundamental challenges in Federated Learning (FL) are handling non-IID data and reducing communication overhead. To address these, we introduce CoMask (Collaborative Masking), a decentralized FL framework that combines autonomous client clustering with collaborative cluster-level model pruning. Clients self-organize into clusters based on the semantic dissimilarity of local data embeddings and elect a cluster leader via decentralized protocols. Within clusters, CoMask collaboratively constructs a pruning mask to derive a unified, communication-efficient cluster model, significantly reducing the size of transmitted model updates. Extensive experiments on HARBox, FEMNIST, and CIFAR-10 show that CoMask improves the accuracy-communication trade-off across heterogeneous settings. In its default configuration, CoMask reduces communication costs substantially with limited accuracy degradation, and in some settings it also improves global accuracy over standard baselines. The benefits are particularly evident when client data exhibit meaningful semantic clusters, highlighting the potential of cluster-level collaborative masking for resource-constrained decentralized learning.",
+      "categories": [
+        "cs.DC"
+      ],
+      "primaryCategory": "cs.DC",
+      "announceType": "cross",
+      "published": "2026-12-14T00:00:00-05:00",
+      "updated": "2026-12-14T05:55:17.965682+00:00",
+      "absUrl": "https://arxiv.org/abs/2612.17610",
+      "pdfUrl": "https://arxiv.org/pdf/2612.17610"
+    },
+    {
+      "id": "2612.17856",
+      "versionedId": "2612.17856v1",
+      "title": "Qwen4-35B-A3B on One H100: A Deployment-Centric Analysis of a Hybrid Linear/Sparse-Attention Mixture-of-Experts Model",
+      "authors": [
+        "Divakar Kumar Yadav",
+        "Deepak Kumar",
+        "Tian Zhao"
+      ],
+      "summary": "Qwen4-35B-A3B combines Gated DeltaNet linear attention, sparse attention, a 256-expert mixture of experts, a 20.5 GB n-gram embedding table and a built-in multi-token-prediction (MTP) head. We measure what this design means for serving the model on one NVIDIA H100 NVL. We compare vLLM, SGLang, TokenSpeed and llama.cpp, each with MTP on and off, on fixed-length and conversational workloads at concurrency 1-64 with three repeats per cell, ablate the vLLM configuration one setting at a time, sweep the prompt length up to 256K tokens, and record memory, GPU power and energy. With the n-gram table in host memory the GPU holds 39.7 GB of weights; whether memory or an engine's admission limit bounds concurrency depends on the engine and the prompt length. vLLM with MTP is the fastest engine for a single user (355 output tokens/s on conversational prompts) and reaches 4,050 tokens/s at 64 concurrent requests. MTP raises single-user speed by 15-88% on vLLM, SGLang and TokenSpeed but not on llama.cpp, and under load it helps on the conversational workload while lowering throughput on the fixed-length one; the recipe's default of three draft tokens was not faster than two in any cell we measured. KV-cache precision (NVFP4, FP8 or BF16) changes vLLM decode throughput by only a few percent, but NVFP4 prefill is 5-9% slower than FP8, and the NVFP4 pool holds 2.1 times as many tokens as BF16. Prefix caching raises throughput 2.5-fold on a shared-prefix workload at 64 concurrent requests, and single-request decode speed stays flat up to 256K-token prompts. At high concurrency the GPU sits at its 400 W power cap, and energy falls to 27 Wh per million output tokens. Every number is regenerated from logged runs by scripts that, with the harness and raw logs, are available at https://github.com/divakar-yadav/qwen4-h100-serving.",
+      "categories": [
+        "cs.DC"
+      ],
+      "primaryCategory": "cs.DC",
+      "announceType": "cross",
+      "published": "2026-12-14T00:00:00-05:00",
+      "updated": "2026-12-14T05:55:17.965724+00:00",
+      "absUrl": "https://arxiv.org/abs/2612.17856",
+      "pdfUrl": "https://arxiv.org/pdf/2612.17856"
+    },
+    {
+      "id": "2612.17887",
+      "versionedId": "2612.17887v1",
+      "title": "FedHyperM: Modality-Sensitive Federated Hypergraph Learning for Heterogeneous Multimodal Edge Intelligence",
+      "authors": [
+        "Qibin Zhou",
+        "Jianqi Shi",
+        "Boon Xian Chai",
+        "Rifai Chai",
+        "Xin Li",
+        "Di Guo"
+      ],
+      "summary": "Federated learning enables edge devices to collaboratively train models in edge-cloud environments without sharing raw sensor data. In practical edge deployments, however, devices often have access to different subsets of modalities due to hardware heterogeneity, varying sensing conditions, or temporary sensor failures. Such modality heterogeneity makes conventional federated aggregation unreliable, as parameters learned from different modality evidence may not be directly comparable. Meanwhile, this setting also raises privacy concerns, since image, depth, and signal data may reveal sensitive user or environmental information. To address these challenges, we propose FedHyperM, a privacy-preserving federated multimodal learning framework for edge devices. FedHyperM performs hypergraph-based multimodal prediction by treating modality-specific features as nodes and adaptively constructing hyperedges to capture high-order correlations among multimodal features. On the cloud server, FedHyperM further introduces modality-sensitive aggregation (MSA), which uses the minimum edit distance (MinED) between available modality names to weight uploaded hypergraph learning parameters during aggregation. Experiments on the UR-FALL dataset under different modality existence rate (MER) settings demonstrate that FedHyperM consistently outperforms representative federated multimodal baselines, including FedAvg, FedCor, FedProx, AutoFed, and FedInMM. Compared with the five baselines, FedHyperM improves average accuracy by 3.64% to 22.33% and average F1-score by 2.91% to 26.82%.",
+      "categories": [
+        "cs.DC"
+      ],
+      "primaryCategory": "cs.DC",
+      "announceType": "cross",
+      "published": "2026-12-14T00:00:00-05:00",
+      "updated": "2026-12-14T05:55:17.965766+00:00",
+      "absUrl": "https://arxiv.org/abs/2612.17887",
+      "pdfUrl": "https://arxiv.org/pdf/2612.17887"
+    },
+    {
+      "id": "2612.18118",
+      "versionedId": "2612.18118v1",
+      "title": "PQ-DNS over QUIC: An Empirical Analysis",
+      "authors": [
+        "Fokke Heikamp",
+        "Syed W. Shah",
+        "Je Sen Teh",
+        "Zubair Baig",
+        "Robin Doss",
+        "Dongxi Liu",
+        "Warren Armstrong"
+      ],
+      "summary": "DNSSEC, the security extension of DNS, will suffer from a `maximum message size issue' once NIST's newly selected post-quantum digital signature algorithms are adopted. This could slow resolution when the standard DNS protocol with TCP fallback is used and significantly increase the proportion of queries over TCP. Additionally, unlike conventional DNS, the Internet community is increasingly leaning toward encrypted DNS, especially between resolvers and authoritative servers. In light of these two issues, we investigate DNS over QUIC (DoQ) as a solution for the post-quantum era. To do this, we built a custom testbed with QUIC support while ensuring a quantum-safe state. We then deployed our testbed on AWS across different geographic locations, simulating a real-world DNS infrastructure, and conducted comprehensive data collection and analysis under different settings and modes. Our investigation shows that DoQ with 0-RTT offers benefits over standard DNS with TCP fallback and leads to 43-57\\% faster resolution when hybrid signatures are used in DNSSEC. Similarly, with UDP-DoQ, the resolution time with hybrid signatures stays within 4 - 5 ms of what was observed with classical signatures or vanilla DNS (i.e., without DNSSEC). This demonstrates DoQ's efficacy for the post-quantum era in terms of resolution time. However, this advantage comes with CPU overhead that may be partly due to faster resolution over QUIC. Further investigation is needed to pinpoint the exact cause and devise an appropriate remedy for optimising the CPU usage.",
+      "categories": [
+        "cs.NI"
+      ],
+      "primaryCategory": "cs.NI",
+      "announceType": "cross",
+      "published": "2026-12-14T00:00:00-05:00",
+      "updated": "2026-12-14T05:55:17.965807+00:00",
+      "absUrl": "https://arxiv.org/abs/2612.18118",
+      "pdfUrl": "https://arxiv.org/pdf/2612.18118"
+    },
+    {
+      "id": "2612.18125",
+      "versionedId": "2612.18125v1",
+      "title": "Auditing Acceptance-Curve Transfer for MTP Serving Under a Joint Latency Objective",
+      "authors": [
+        "You Liu"
+      ],
+      "summary": "We compare the choice and predicted benefit of enabling multi-token prediction (MTP) on a Qwen3.8-27B chat replay using acceptance curves measured on code and chat. Goodput counts requests meeting both latency limits per second of cohort intake. At 1.5 seconds to the first token and a mean of 30 ms per subsequent token, both curves and an always-ON rule matched the native winner in all nine paired runs across 8, 16, and 24 clients. Both curves underestimated every native gain with an ON timing adjustment calibrated at 96 clients and overestimated every gain with the OFF-based scale shared by both arms. In a retrospective 20-ms rescore at 24 clients, the adjusted chat forecast tied OFF in all three pairs despite native gains above six requests/s. At 30 ms, both curves favored ON in all 90 blocks with positive OFF goodput. The full simulated grid had zero strict disagreements: 135 blocks ran both ON curves, and 249 had zero OFF goodput, which precludes a strict disagreement. With C96-adjusted timing at 40 ms, six directly compared blocks disagreed and 94 newly positive OFF blocks lacked ON runs. With the same timing model, ending the scoring window at cohort completion gave seven disagreements at 30 ms. The results separate the winning action, the predicted gain, and sensitivity to the scoring definition.",
+      "categories": [
+        "cs.DC"
+      ],
+      "primaryCategory": "cs.DC",
+      "announceType": "cross",
+      "published": "2026-12-14T00:00:00-05:00",
+      "updated": "2026-12-14T05:55:17.965852+00:00",
+      "absUrl": "https://arxiv.org/abs/2612.18125",
+      "pdfUrl": "https://arxiv.org/pdf/2612.18125"
+    },
+    {
+      "id": "2612.18194",
+      "versionedId": "2612.18194v1",
+      "title": "CipherScope: Runtime Semantic Observability and Diagnosis for OpenFHE Programs",
+      "authors": [
+        "Kimon Antonios Provatas",
+        "Ilias Georgakopoulos-Soares",
+        "Samuel-Karim Elyes Benhamou"
+      ],
+      "summary": "Applications built using fully homomorphic encryption (FHE) schemes present several challenges for developers attempting to understand their execution. Traditional profiling tools identify where execution time is spent, but generally do not capture semantic properties relevant to the correctness and efficiency of encrypted programs. Examples include whether multiple rotations operate on the same ciphertext, whether generated evaluation keys are subsequently used, and how much of the configured multiplicative-depth budget is consumed during execution. Such properties are often best examined at runtime. We present CipherScope, a diagnosis and observability system for OpenFHE programs. CipherScope reconstructs program execution as a validated graph of ciphertext versions, state transitions, and provenance information. It applies a collection of conservative diagnostic rules to this graph to identify potential optimizations and configuration problems. Each rule records the evidence supporting its finding and provides an explanation when its preconditions are not satisfied. An additional focus of the system is measuring its observation boundary. Runs are assigned coverage classifications, and only completely observed runs are included in the evaluation. We evaluate CipherScope across CKKS, BFV, and BGV, measuring tracing fidelity and workload coverage. We also verify that instrumentation preserves program output for all three schemes. On a known-answer benchmark, the system detects all seeded positive cases without triggering on the hard negatives. On an independently authored workload corpus, six of eight adjudicated findings were considered actionable. Applying the corresponding changes produced speedups of up to 4x.",
+      "categories": [
+        "cs.PL"
+      ],
+      "primaryCategory": "cs.PL",
+      "announceType": "cross",
+      "published": "2026-12-14T00:00:00-05:00",
+      "updated": "2026-12-14T05:55:17.965896+00:00",
+      "absUrl": "https://arxiv.org/abs/2612.18194",
+      "pdfUrl": "https://arxiv.org/pdf/2612.18194"
+    },
+    {
+      "id": "2612.18224",
+      "versionedId": "2612.18224v1",
+      "title": "An Information-Theoretic Approach to Constellation Rotation for Secure Communication in MIMO Networks",
+      "authors": [
+        "Gaoyuan Zhang",
+        "Xinyao Tang",
+        "Weiguang Wang"
+      ],
+      "summary": "Constellation rotation (CR) is a common approach for achieving physical-layer security (PLS), yet existing schemes often rely on empirical rotation rules, pre-shared sequences, or the instantaneous channel state information (CSI) of the passive eavesdropper. From an information-theoretic perspective, this paper develops a CR scheme for multiple-input multiple-output (MIMO) networks, in which the passive eavesdropper may employ an arbitrary number of receive antennas. The main idea is that the data processing involved in CR can be equivalently modeled as a discrete memoryless channel, and we derive the transition probability matrix that ensures zero mutual information between the confidential symbol and encrypted symbol after CR. The corresponding results depict that the transition probability matrix with identical rows can achieve the zero-mutual-information security, and the constellation rotation process is not unique. From a practical implementation perspective, the amplitude and phase of the main channel is selected to determine the rotation index and rotation probability for CR implementation of each confidential symbol. Simulation results show constellation ambiguity at Eve while Bob can reliably recover the confidential symbols.",
+      "categories": [
+        "cs.DC"
+      ],
+      "primaryCategory": "cs.DC",
+      "announceType": "cross",
+      "published": "2026-12-14T00:00:00-05:00",
+      "updated": "2026-12-14T05:55:17.965941+00:00",
+      "absUrl": "https://arxiv.org/abs/2612.18224",
+      "pdfUrl": "https://arxiv.org/pdf/2612.18224"
+    },
+    {
+      "id": "2612.18453",
+      "versionedId": "2612.18453v1",
+      "title": "Removing the Last Trusted Server: Self-Hosted VPNs with Live Post-Quantum Rekeying Through NATs",
+      "authors": [
+        "Manuel Herrador"
+      ],
+      "summary": "VPNs are among the most widely used privacy tools, yet they move trust rather than remove it: a commercial provider sees its customers' destinations and identity, and mesh VPNs depend on a coordination server that registers every device, distributes its keys and learns its addresses and online times. Providers now add post-quantum key exchange against \"harvest now, decrypt later\", but the trust model stays. We present PQP2P, a personal VPN between a user's own devices that needs no account, provider or coordination server. Two devices pair once through a 558-byte encrypted file on any untrusted web space, or a pasted code; the pairing transcript yields the first pre-shared key. The devices then traverse NATs on one UDP port, fall back to the user's own relay only when no direct path exists, and run unmodified WireGuard whose pre-shared key is replaced every two minutes by a hybrid ML-KEM-768/X25519 exchange in the tunnel's own socket, so the post-quantum exchange follows hole-punched and relayed paths alike. The tunnel starts only after the first exchange and fails closed when the key stops refreshing. A commit-reveal safety number bounds a man-in-the-middle's success to $10^{-6}$, opt-in remembered devices reconnect without codes, and the user's own server can be the exit, with IPv6 and (except on macOS) DNS leak protection. We evaluate PQP2P in a NAT laboratory, on six platforms and on real devices and networks, measure its costs (0.5 ms of CPU and 2.6 kB per rekeying), and report a NAT failure mode in which the order of the first probes decides whether a direct path exists.",
+      "categories": [
+        "cs.NI"
+      ],
+      "primaryCategory": "cs.NI",
+      "announceType": "cross",
+      "published": "2026-12-14T00:00:00-05:00",
+      "updated": "2026-12-14T05:55:17.966102+00:00",
+      "absUrl": "https://arxiv.org/abs/2612.18453",
+      "pdfUrl": "https://arxiv.org/pdf/2612.18453"
+    },
+    {
+      "id": "2612.18536",
+      "versionedId": "2612.18536v1",
+      "title": "\\kappa Prof: A Lightweight, Fast Microkernel Benchmarking Library with Systematic Overhead Assessment",
+      "authors": [
+        "Prateek Chawla",
+        "Stepan Nassyr",
+        "Daniel Seibel",
+        "Jayesh Badwaik",
+        "Kaveh Haghighi Mood",
+        "Andreas Herten"
+      ],
+      "summary": "We introduce $\\kappa$Prof, a lightweight benchmarking library for precise microkernel performance evaluation across architectures, particularly RISC-V. It provides instrumentation of code regions, and abstracts hardware performance counters via a minimal API, eliminating the dependence of kernel developers on vendor-specific nomenclature and IDs. Designed for minimal overhead, $\\kappa$Prof embeds easily, even in restrictive environments such as software emulators, and supports cache-resident working sets for isolated core characterization without memory subsystem variability. $\\kappa$Prof thus allows developers to achieve rapid prototyping and optimization in hardware-software co-design scenarios using precise performance feedback in the early chip-design and implementation phase. We validate $\\kappa$Prof as an essential tool for the evolving ecosystem by showcasing systematic evaluations across established and emerging architectures, with our RISC-V case studies achieving sub-1% overhead on GEMM workloads.",
+      "categories": [
+        "cs.DC"
+      ],
+      "primaryCategory": "cs.DC",
+      "announceType": "cross",
+      "published": "2026-12-14T00:00:00-05:00",
+      "updated": "2026-12-14T05:55:17.966155+00:00",
+      "absUrl": "https://arxiv.org/abs/2612.18536",
+      "pdfUrl": "https://arxiv.org/pdf/2612.18536"
+    },
+    {
+      "id": "2612.18616",
+      "versionedId": "2612.18616v1",
+      "title": "Treecode Attention: Multipole Far-Field Approximations for Sub-Linear Long-Context LLM Decoding on GPUs",
+      "authors": [
+        "Berenger Bramas",
+        "Clement Flint"
+      ],
+      "summary": "Long-context LLM decoding is memory-bandwidth bound: each token streams the full KV cache from GPU memory at arithmetic intensity bounded by the GQA ratio G in {4, 7}, far below compute ridge points. Sparse KV methods discard unselected tokens, degrading perplexity and fidelity on diffuse or long-range contexts below 15-20% budgets. Inspired by Barnes-Hut treecodes and N-body multipole expansions, we introduce BIRCH-TC, a training-free, 100% GPU-resident treecode for KV attention replacing hard eviction with continuous, query-adaptive four-tier evaluation: exact sinks/recent tokens, exact critical-leaf particle-to-particle (P2P), rank-r spectral quadrupole (p = 2) far-field corrections (M2P) via Stein's identity, and monopole (p = 0) approximations on negligible clusters. Evaluating N KV sources against G << N queries (d = 128) favors metric-clustered treecodes (P2M + M2P + P2P over BIRCH balls) over spatial octrees or Fast Multipole (M2L) methods. We co-design (i) a zero-padding CSR-packed SoA layout with five CUDA-Graph-safe fused Triton kernels (64-wide Tensor Core tiles, zero host sync) and (ii) a 100% GPU multiblock BIRCH builder/flusher (2.53 us/tok) via matrix-free Cholesky-QR subspace iteration. On RTX 5090, our kernel reaches 1,760 GB/s (98.2% GDDR7 peak) and 7.37x speedup over cuDNN SDPA at 256k context (1.93x-2.00x on untuned H100 NVL). Across Qwen2.5-7B (128k, YaRN) and Llama-3.1-8B (64k RTX 5090; 128k H100 NVL), BIRCH-TC achieves 1.45x end-to-end speedup and 3/3 needle retrieval at 8.4%-8.6% KV bytes (11.6x-11.9x compression, 0.5% P2P tokens). On 128k Llama-3.1-8B, +1.0%-1.2% far-field bytes cuts KL divergence vs. hard pruning by 14.0x-25.6x on RULER (KL = 0.0031 at 8.6% B, 99% Top-1; KL = 0.0007 at 19.5% B, 100% Top-1), avoids a +1.39 PPL collapse on 128k prose (Moby Dick: 12.468 vs. 12.491 exact at 10.2% B), and beats Quest by 5.5x-33x in KL.",
+      "categories": [
+        "cs.DC"
+      ],
+      "primaryCategory": "cs.DC",
+      "announceType": "cross",
+      "published": "2026-12-14T00:00:00-05:00",
+      "updated": "2026-12-14T05:55:17.966202+00:00",
+      "absUrl": "https://arxiv.org/abs/2612.18616",
+      "pdfUrl": "https://arxiv.org/pdf/2612.18616"
+    },
+    {
+      "id": "2612.18701",
+      "versionedId": "2612.18701v1",
+      "title": "OpenAssembler: Customized Machine Learning Compilation and Whole-Model Execution",
+      "authors": [
+        "Qingyang Lucas Fang"
+      ],
+      "summary": "Modern GPU deep-learning compilers such as TorchInductor and Triton emit PTX intermediate code and delegate final register allocation, instruction scheduling, and machine-code generation to NVIDIA's closed-source \\texttt{ptxas} assembler. \\textbf{OpenAssembler} is an open-source native compiler (currently support SM80 (NVIDIA A100)) and runtime that eliminates \\texttt{ptxas}, Triton, TorchInductor, and cuBLAS fallbacks from GPU code execution: every instruction executed on the GPU is generated, scheduled, and encoded as 128-bit SM80 SASS by OpenAssembler, spliced into a donor ELF cubin container, and verified by an ownership audit. In brief, OpenAssembler is designed to compile and run your customized ML repository with at least $20\\%$ speed-up comparing to Triton and Inductor. To construct a sound SM80 backend without vendor ISA documentation, we perform systematic black-box recovery across 13,800 observed instruction records (627 templates) and 136 bit-flip fuzzing seeds (17,408 binary mutations). Controlled A100 microbenchmarks measure scalar fixed-pipe latencies (4, 5, and 13 cycles across 42 instruction pairs), clocked \\texttt{HMMA} throughput, six hardware-only concurrency and numeric hazards invisible to functional emulators, and a bit-exact 1,024/1,024-lane tensor-core nominal-exponent accumulation model. On top of this substrate, OpenAssembler applies Z3-proved 32-bit constant integer division, pressure-aware aligned register allocation and spilling, shape-general FP32 model kernels, a stage-pair FP16/BF16 tensor GEMM pipeline with 42 audited (34 nonbaseline, 8 retained) exact shape policies yielding $1.033\\text{--}2.460\\times$ speedups over its own reference, and per-phase/whole-step CUDA-graph replay (cutting \\texttt{causal decoder small} forward host enqueue from $429\\,\\mu\\text{s}$ to $52\\,\\mu\\text{s}$). ... see full abstract in paper",
+      "categories": [
+        "cs.AR",
+        "cs.DC"
+      ],
+      "primaryCategory": "cs.AR",
+      "announceType": "cross",
+      "published": "2026-12-14T00:00:00-05:00",
+      "updated": "2026-12-14T05:55:17.966248+00:00",
+      "absUrl": "https://arxiv.org/abs/2612.18701",
+      "pdfUrl": "https://arxiv.org/pdf/2612.18701"
+    },
+    {
+      "id": "2612.18764",
+      "versionedId": "2612.18764v1",
+      "title": "Algorithm-Architecture-Front-End Co-Design for Streaming Keyword Spotting and Barge-In on Non-Cacheable-Memory IoT Microcontrollers",
+      "authors": [
+        "Yanbo Li"
+      ],
+      "summary": "Continuous streaming keyword spotting (KWS) and full-duplex barge-in on IoT microcontrollers remain challenging despite strong offline accuracy when long-context models spill into non-cacheable external PSRAM inside sealed enclosures. To resolve cross-layer latency and echo bottlenecks without a neural processing unit (NPU), we present a tri-layer algorithm-architecture-front-end co-design evaluated across public benchmarks, three ARM Cortex-M33 BK7258 boards in two enclosures, and bit-exact Cortex-M33 QEMU emulation. We combine causal eight-frame block-max binary Kullback-Leibler distillation with negative clamping (12.5->100 Hz, 40K multiscale temporal convolution), a bitmasked ring with ARMv8-M INT8 SIMD packing state into SRAM (weights in XIP Flash), and state-gated raw-mic routing isolating standby KWS from nonlinear echo cancellation, bounded gain control, and full per-turn state reset. Experimental results show causal INT8 quantization-aware training (3.83 MMAC/s) leads 5.43-21.02x-heavier causal baselines on Google Speech Commands v2 Official 11K (94.27%) while trading 0.40 pp on balanced GSC-12 (94.72%) and 2.33 pp at 0 dB (70.94%), achieves 17.44% per-keyword false rejection at 1.0 FA/h/kw under causal MA(7) (41.10% raw / 40.03% MA(7) at 10-head 0.10 FA/h/kw), and attains 1.57 FA/h across 354 human speakers. On Cortex-M33 QEMU, INT8 SIMD cuts instructions 4.13-fold (QEMU-estimated 3.13 cycles/MAC, 0.50 ms/20 ms at CPI=1.2) in 22.74 KiB SRAM with zero KWS state-cache PSRAM traffic; live boards run overflow-free under lightweight AP (3.024 h, 23 boots, <1.00 ovf/h, RTF 0.696-0.730) and heavy WebRTC+Silero AP (1,153 steady / 1,489 cumulative 20 ms packets, RTF 0.900), and Stage B QEMU gain reset reaches 48.02 dB echo cancellation. These invariants enable reproducible voice interaction on non-NPU microcontrollers.",
+      "categories": [
+        "cs.AR"
+      ],
+      "primaryCategory": "cs.AR",
+      "announceType": "cross",
+      "published": "2026-12-14T00:00:00-05:00",
+      "updated": "2026-12-14T05:55:17.966293+00:00",
+      "absUrl": "https://arxiv.org/abs/2612.18764",
+      "pdfUrl": "https://arxiv.org/pdf/2612.18764"
+    },
+    {
+      "id": "2612.18879",
+      "versionedId": "2612.18879v1",
+      "title": "Control Flow Trace Recording for Debugging, Testing, and Partial Verification (extended version)",
+      "authors": [
+        "Lukas Grätz",
+        "Reiner Hähnle"
+      ],
+      "summary": "Control flow trace recording is a technique for recording the control flow of a program run without storing memory states. It is more efficient than memory trace recording and does not suffer from privacy issues due to leaked input data. Accordingly, it is used in the software industry to produce automatic bug reports. However, the current state of art produces machine-level and platform dependent traces. Our first contribution is an approach to record source-level control flow traces on the user's side. In our evaluation, trace recording has a modest run time overhead and a negligible memory overhead which makes it usable in interactive scenarios. Our second contribution is the exploration of symbolic execution guided by the recorded traces for novel kinds of analyses between debugging, testing, and verification.",
+      "categories": [
+        "cs.PL"
+      ],
+      "primaryCategory": "cs.PL",
+      "announceType": "cross",
+      "published": "2026-12-14T00:00:00-05:00",
+      "updated": "2026-12-14T05:55:17.966336+00:00",
+      "absUrl": "https://arxiv.org/abs/2612.18879",
+      "pdfUrl": "https://arxiv.org/pdf/2612.18879"
+    },
+    {
+      "id": "2612.18928",
+      "versionedId": "2612.18928v1",
+      "title": "Agentic Intelligence at the Edge: Lifecycles, Orchestration, and System-Level Challenges",
+      "authors": [
+        "Suhib Bani Melhem",
+        "Muhammed Golec",
+        "Abdulmalik Alwarafy",
+        "Yaser Khamayseh"
+      ],
+      "summary": "Agentic intelligence has emerged as a promising paradigm for distributed environments, offering autonomous and adaptive decision-making capabilities. However, there is still a research gap in the literature regarding how agentic intelligence can be systematically operationalized, orchestrated, and evaluated with edge computing, which provides low-latency and context-aware intelligent services in distributed environments. This study aims to fill this gap by providing a lifecycle-focused and system-level examination of agentic intelligence at the edge. Throughout the study, system capabilities, lifecycle stages, orchestration strategies, edge-specific constraints, resilience mechanisms, and evaluation approaches are analyzed in relation to research questions. Based on this analysis, a lifecycle-driven taxonomy is presented that structures agentic intelligence across seven lifecycle phases: instantiation, deployment, runtime operation, adaptation, migration, resilience and recovery, and retirement. Furthermore, the impact of constraints such as edge-based latency, energy limitations, and intermittent connectivity on agentic decision cycles is highlighted. Finally, the open research gaps in scalable orchestration, constraint-aware autonomy, and reliable governance are summarized by identifying limitations in current evaluation practices. Overall, this provides a reference for future research into understanding agentic intelligence design and operation in edge environments, and highlights research gaps.",
+      "categories": [
+        "cs.DC",
+        "cs.NI"
+      ],
+      "primaryCategory": "cs.DC",
+      "announceType": "cross",
+      "published": "2026-12-14T00:00:00-05:00",
+      "updated": "2026-12-14T05:55:17.966377+00:00",
+      "absUrl": "https://arxiv.org/abs/2612.18928",
+      "pdfUrl": "https://arxiv.org/pdf/2612.18928"
+    },
+    {
+      "id": "2205.11652",
+      "versionedId": "2205.11652v3",
+      "title": "BeeGees: Stayin' Alive in Chained BFT",
+      "authors": [
+        "Neil Giridharan",
+        "Florian Suri-Payer",
+        "Matthew Ding",
+        "Heidi Howard",
+        "Ittai Abraham",
+        "Natacha Crooks"
+      ],
+      "summary": "Modern chained Byzantine Fault Tolerant (BFT) systems leverage a combination of pipelining and leader rotation to obtain both efficiency and fairness. These protocols, however, require a sequence of three or four consecutive honest leaders to commit operations. Therefore, even simple leader failures such as crashes can weaken liveness, resulting in high commit latency or lack of commit all together. We show that, unfortunately, this vulnerability is inherent to all existing BFT protocols that rotate leaders with pipelined agreement. To resolve this liveness shortcoming we present BeeGees ,a novel chained BFT protocol that successfully commits blocks even with non-consecutive honest leaders. It does this while also maintaining quadratic word complexity with threshold signatures, linear word complexity with SNARKs, and responsiveness between consecutive honest leaders. BeeGees reduces the expected commit latency of HotStuff by a factor of three under failures, and the worst-case latency by a factor of seven.",
+      "categories": [
+        "cs.DC"
+      ],
+      "primaryCategory": "cs.DC",
+      "announceType": "replace",
+      "published": "2026-12-14T00:00:00-05:00",
+      "updated": "2026-12-14T05:55:17.966422+00:00",
+      "absUrl": "https://arxiv.org/abs/2205.11652",
+      "pdfUrl": "https://arxiv.org/pdf/2205.11652"
+    },
+    {
+      "id": "2602.21343",
+      "versionedId": "2602.21343v3",
+      "title": "UnlinkableDFL: A Framework for Network-Layer Unlinkability in Decentralized Federated Learning",
+      "authors": [
+        "Chao Feng",
+        "Thomas Grubl",
+        "Jan von der Assen",
+        "Sandrin Raphael Hunkeler",
+        "Linn Anna Spitz",
+        "Gerome Bovet",
+        "Burkhard Stiller"
+      ],
+      "summary": "Decentralized Federated Learning (DFL) removes the central aggregator of Federated Learning, but peer-to-peer model exchange still exposes network traces: who communicates, when fragments move, and which packets correlate across rounds. This paper studies network-layer unlinkability between senders and messages in DFL and presents UnlinkableDFL, a framework in which every participant acts as both a learner and a peer-based mix relay. Model states are split into uniform, onion-encrypted fragment packets, carried over a peer-run mixnet with cover traffic, batch mixing, randomized delays, and independently sampled multi-hop paths, and aggregated without sender identities. The analysis identifies the optimal passive adversary, bounds its sender-linking probability, and characterizes when fragment-level aggregation preserves FedAvg-style behavior. Replay and tagging are detected by honest nodes, dropping and flooding mainly reduce availability, and withholding of acknowledgments by a destination increases linking. A prototype implements the protocol with Sphinx-style packets over QUIC. Experiments show that the mixnet does not degrade accuracy across deployment scales, larger models, and emulated WAN conditions, and the design tolerates churn and Byzantine fragments. Without the mixnet, an outside observer links every fragment to its sender. With UnlinkableDFL, the success of a heuristic attack decreases to 21% in the default sparse configuration, and that of the strongest tested attack to 44%. Both fall further toward a random guess with more relays or a denser topology. Delay and forwarding add overhead: the round duration increases from 18 to 103 s and the traffic of a node from 4.0 to 11.1 MB per round. Payload-level fingerprints survive network-layer anonymization, and a clip-and-noise perturbation of the shared update reduces the resulting content linking.",
+      "categories": [
+        "cs.NI"
+      ],
+      "primaryCategory": "cs.NI",
+      "announceType": "replace",
+      "published": "2026-12-14T00:00:00-05:00",
+      "updated": "2026-12-14T05:55:17.966462+00:00",
+      "absUrl": "https://arxiv.org/abs/2602.21343",
+      "pdfUrl": "https://arxiv.org/pdf/2602.21343"
+    },
+    {
+      "id": "2603.00689",
+      "versionedId": "2603.00689v2",
+      "title": "Online Deep Reinforcement Learning for Cellular Link Adaptation Under Scheduling Deadlines and Delayed Feedback",
+      "authors": [
+        "Nanqing Zhou",
+        "Mingyuan Chen",
+        "Lizhao You",
+        "Guanglong Pang",
+        "Jiajie Huang",
+        "Yulin Shao",
+        "Liqun Fu"
+      ],
+      "summary": "A cellular base station uses link adaptation (LA) to select the modulation and coding scheme (MCS) for downlink transmissions as channel conditions change. Deep reinforcement learning (DRL) can use transmission feedback to learn an MCS selection policy that improves throughput. However, if MCS selection must wait for an online policy update, the scheduler may miss the transmission deadline. The learner must also associate each transport block's outcome and retransmission cost with its initial MCS decision, even when feedback from parallel hybrid automatic repeat request (HARQ) processes is delayed and interleaved. To address these challenges, we propose Decoupling-DQN (DC-DQN), a deep Q-network framework with two modules: one serves time-critical inference requests, while the other trains the policy asynchronously outside the decision loop. Building on this framework, we introduce DC-DQN-LA, an online DRL algorithm for downlink LA that directly selects the initial MCS for each new transport block (TB) using the observations available at scheduling time. The algorithm associates delayed feedback from parallel HARQ processes with the corresponding TB and constructs one training experience per TB, assigning the initial MCS decision a reward that reflects both the payload delivered and the cost of retransmissions. We implemented a prototype using USRP software-defined radios and srsRAN \\rev{LTE} software. Experimental results demonstrate that DC-DQN-LA improves throughput by 40\\% to 70\\% in the mobile scenario compared with baseline LA algorithms, while maintaining comparable block error rates, and can quickly adapt to environment changes in the mobile-to-static scenario.",
+      "categories": [
+        "cs.NI"
+      ],
+      "primaryCategory": "cs.NI",
+      "announceType": "replace",
+      "published": "2026-12-14T00:00:00-05:00",
+      "updated": "2026-12-14T05:55:17.966504+00:00",
+      "absUrl": "https://arxiv.org/abs/2603.00689",
+      "pdfUrl": "https://arxiv.org/pdf/2603.00689"
+    },
+    {
+      "id": "2607.22869",
+      "versionedId": "2607.22869v2",
+      "title": "Multi-primitive in-memory computing for Monte Carlo tree search",
+      "authors": [
+        "Tergel Molom-Ochir",
+        "Benjamin F. Morris III",
+        "Yintao He",
+        "Archit Gajjar",
+        "Giacomo Pedretti",
+        "Hai Helen Li",
+        "Yiran Chen",
+        "Jim Ignowski",
+        "Aishwarya Natarajan"
+      ],
+      "summary": "No single in-memory computing primitive serves the four differing phases of Monte Carlo tree search, which means accelerating one phase exposes another. Here, we introduce phase-to-primitive decomposition, which maps selection to content-addressable memory, expansion to child-allocation logic, rollout to resistive-memory neural evaluation, and backpropagation to static random-access memory updates within one core. For empty-board 9x9 Go, an architectural model of a preloaded core at a 22-nm target estimates 55.187 ms latency and 3.704 mJ energy per 5,000-iteration move. The model assumes a 500 MHz clock and excludes host game rules, input and output, and weight programming. Across assumed analog-to-digital converter standby levels, energy spans 2.915 to 6.070 mJ. Latency is comparable to single-position processor searches at this budget, whereas a batched graphics-processor search is 6.7 times faster. Selection and rollout take 92.8% of the latency. Exposing such per-phase costs makes the decomposition a basis for investigating algorithms with heterogeneous phases.",
+      "categories": [
+        "cs.AR"
+      ],
+      "primaryCategory": "cs.AR",
+      "announceType": "replace",
+      "published": "2026-12-14T00:00:00-05:00",
+      "updated": "2026-12-14T05:55:17.966544+00:00",
+      "absUrl": "https://arxiv.org/abs/2607.22869",
+      "pdfUrl": "https://arxiv.org/pdf/2607.22869"
+    },
+    {
+      "id": "2608.03676",
+      "versionedId": "2608.03676v2",
+      "title": "TAOT-MoE: Topology-Aware Optimal Transport for Dynamic Expert Replica Placement in MoE Training",
+      "authors": [
+        "Lingyun Zhang",
+        "Henghua Zhang",
+        "Shilei Gu",
+        "Kai Mo",
+        "Shuai Han",
+        "Shiyong Li",
+        "Yanpeng Wang",
+        "Dou Shen"
+      ],
+      "summary": "Mixture-of-Experts (MoE) has become a key architecture for scaling large language models (LLMs), yet its dynamic routing causes severe load imbalance in expert-parallel training. Existing dynamic-replica methods copy hot experts onto idle ranks to share computation, but they optimize load balance alone and ignore the cost of moving expert weights across a multi-node topology, so the resulting cross-node communication can outweigh the balancing gain and inflate training cost. We present TAOT-MoE, a topology-aware optimal transport method for dynamic expert-replica placement. TAOT-MoE models the overload on hot ranks and the spare capacity on lightly loaded ranks as a balanced entropy-regularized optimal transport problem with a communication-cost matrix, solves it with Sinkhorn-Knopp iterations to produce rank-level flow hints, and combines integer replica matching with token assignment into an executable schedule. At the system level, it overlaps guest-weight transfer with home-expert computation to hide the communication overhead. Experiments show TAOT-MoE achieves up to a $1.43\\times$ end-to-end MoE training speedup, reaches balance quality competitive with or better than existing state-of-the-art methods, and attains the lowest weighted expert-communication cost across all configurations, with up to a $74\\%$ reduction.",
+      "categories": [
+        "cs.DC"
+      ],
+      "primaryCategory": "cs.DC",
+      "announceType": "replace",
+      "published": "2026-12-14T00:00:00-05:00",
+      "updated": "2026-12-14T05:55:17.966588+00:00",
+      "absUrl": "https://arxiv.org/abs/2608.03676",
+      "pdfUrl": "https://arxiv.org/pdf/2608.03676"
+    },
+    {
+      "id": "2609.12075",
+      "versionedId": "2609.12075v2",
+      "title": "Efficient Vision-Language-Action Management and Serving for Robot Factories",
+      "authors": [
+        "Dionysios Adamopoulos",
+        "Nattapol Chanpaisit",
+        "Basel Fakhri",
+        "Christina Giannoula"
+      ],
+      "summary": "Vision-Language-Action (VLA) models show impressive robotic manipulation capabilities via a two-stage design: a Vision-Language Model (VLM) stage followed by an Action Diffusion Transformer (ADiT) stage. Since robots must meet strict latency deadlines and Service-Level Objectives (SLOs) for safety and task effectiveness, VLA inference is inherently latency-critical. Meeting these SLOs requires high-end GPUs, yet weight, cost, and power constraints preclude integrating such GPUs on-robot. Therefore, recent works offload VLA inference to local edge servers that serve many robots across a VLA model. However, current VLA systems lack support for multi-request, multi-model execution on a multi-GPU server under SLOs, while existing serving systems for multi-stage models are optimized for throughput and stage disaggregation across separate GPUs, which are ill-suited for the millisecond-scale stages of VLA models. We design Robion, the first VLA serving and management system for multi-robot, multi-model requests on multi-GPU edge servers that meets SLOs. Robion serving engine disaggregates the VLM and ADiT stages within a GPU via two streams, dynamically restricting the SMs on VLM stream so ADiT always finds SMs to run alongside it, and co-locates multiple models by sharing these streams across them, prioritizing requests by least remaining SLO time. Robion's management engine finds how many robots of each model to assign to each GPU of the server to minimize SLO violations. For individual models, Robion serves on average 4.3x and 1.4x higher robot load within 98% SLO attainment over vLLM-Omni, the most widely used multi-stage serving system, and Monolithic, which runs VLM and ADiT as a single pipeline, respectively. In a large-scale experiment of serving 4 different models on a 4-GPU server, Robion can serve up to 80 robots within 98% SLO attainment.",
+      "categories": [
+        "cs.DC",
+        "cs.AR"
+      ],
+      "primaryCategory": "cs.DC",
+      "announceType": "replace",
+      "published": "2026-12-14T00:00:00-05:00",
+      "updated": "2026-12-14T05:55:17.966629+00:00",
+      "absUrl": "https://arxiv.org/abs/2609.12075",
+      "pdfUrl": "https://arxiv.org/pdf/2609.12075"
+    },
+    {
+      "id": "2609.34045",
+      "versionedId": "2609.34045v2",
+      "title": "Kafila: Serving Large Language Models on a Trusted Set of Heterogeneous Commodity Machines",
+      "authors": [
+        "Murtaza Rangwala",
+        "Richard O. Sinnott",
+        "Rajkumar Buyya"
+      ],
+      "summary": "Large language models with tens of billions of parameters exceed the memory of a single consumer machine, but often fit in the combined memory of the machines that a small group of users owns. Existing decentralized inference systems replicate each part of the model across many peers of an open swarm and route requests around slow peers. A group restricted to trusted machines lacks this redundancy. Its slowest device bounds pipeline throughput, and the set of participating devices and the division of the model must be fixed before serving begins. To tackle this, we propose Kafila which includes a session protocol that forms a pipeline from behind network address translation services without router configuration, and a planner that decides which computers/servers take part. It decides how the model is divided and which drafter to use for speculative decoding, from the measured network. Its goal is to maximize the end-user throughput. On three testbeds with varying network latencies, Kafila's block placement shortens the slowest stage by up to 5.2 times compared to uniform division and 3.0 times compared to memory-proportional division. On seven consumer machines across four continents, Kafila serves Llama-3.3-70B 3.6 times faster than a private Petals swarm deployment, with the first token received six times faster.",
+      "categories": [
+        "cs.DC"
+      ],
+      "primaryCategory": "cs.DC",
+      "announceType": "replace",
+      "published": "2026-12-14T00:00:00-05:00",
+      "updated": "2026-12-14T05:55:17.966676+00:00",
+      "absUrl": "https://arxiv.org/abs/2609.34045",
+      "pdfUrl": "https://arxiv.org/pdf/2609.34045"
+    },
+    {
+      "id": "2611.04222",
+      "versionedId": "2611.04222v2",
+      "title": "GC-MoE: Overlapping Expert-Parallel Token Dispatch with FP8/FP4 Grouped GEMM via Disjoint Execution Partitions",
+      "authors": [
+        "Yong Li",
+        "Kan Liu",
+        "Tao Lan"
+      ],
+      "summary": "An expert-parallel mixture-of-experts (MoE) layer dispatches tokens to their selected experts, evaluates two grouped matrix multiplications and returns the weighted results to the source ranks. In a staged decode path, DeepEP returns expert-grouped rows to DeepGEMM and later combines the results. Mega MoE instead streams ready blocks to the expert computation, fuses SwiGLU and route weighting into the first projection and scatters the weighted partials from the second. GC-MoE retains those handoffs while assigning dispatch and expert computation to disjoint execution partitions. Per-expert count publication orders dispatch metadata, and alternating receive-count banks protect reuse across replays. Once local dispatch and expert computation finish, the finalizer checks completion tags from the owners selected for each token. In an eight-rank evaluation, GC-MoE reduces layer latency relative to Mega MoE at all 36 measured decode points. The mean speedup for routed-only execution and execution with one fused shared expert is 1.162x and 1.195x on GLM-5.2, and 1.138x and 1.160x on DeepSeek-V4.1-Flash. The largest measured speedup is 1.282x.",
+      "categories": [
+        "cs.DC",
+        "cs.AR"
+      ],
+      "primaryCategory": "cs.DC",
+      "announceType": "replace",
+      "published": "2026-12-14T00:00:00-05:00",
+      "updated": "2026-12-14T05:55:17.966717+00:00",
+      "absUrl": "https://arxiv.org/abs/2611.04222",
+      "pdfUrl": "https://arxiv.org/pdf/2611.04222"
+    },
+    {
+      "id": "2611.12570",
+      "versionedId": "2611.12570v2",
+      "title": "Hidden in Plain Sight: Privacy-Enhanced Computing Through Register Renaming",
+      "authors": [
+        "Ahmed Nematallah",
+        "Stefanos Kaxiras"
+      ],
+      "summary": "Privacy-Enhanced Computing (PEC) hides program secrets from the outside world, and approaches that decrypt data only inside trusted hardware avoid the cost of fully homomorphic encryption. Previous work has developed hardware mechanisms to achieve this goal but they require a dedicated processor enclave where all computations are done, requiring duplicate ALU resources and limiting the performance of PEC-utilizing applications due to not being able to access the full compute resources of the processor (e.g., multiple execution units and vector units). In this work, we introduce HPS-PEC (Hidden in Plain Sight PEC), a novel method of utilizing existing infrastructure in the CPU to achieve PEC with minor modifications to the architecture. We show that, on a large modern core, across 25 VIP-Bench benchmarks and with a 7-cycle QARMA-64 cipher, HPS-PEC runs encrypted code at 3.41$\\times$ the execution time of unprotected native code (geometric mean), of which 1.03$\\times$ is the cost of data-oblivious code itself, and is 1.13$\\times$ faster than a Sequestered Encryption (SE) unit while utilizing under 40\\% of its dedicated area. Our method keeps plaintext out of reach of every instruction, as an enclave does.",
+      "categories": [
+        "cs.AR"
+      ],
+      "primaryCategory": "cs.AR",
+      "announceType": "replace",
+      "published": "2026-12-14T00:00:00-05:00",
+      "updated": "2026-12-14T05:55:17.966763+00:00",
+      "absUrl": "https://arxiv.org/abs/2611.12570",
+      "pdfUrl": "https://arxiv.org/pdf/2611.12570"
+    },
+    {
+      "id": "2611.21288",
+      "versionedId": "2611.21288v2",
+      "title": "GNoF: A Low-SM-Overhead GPU-Native NVMe-over-Fabrics Completion Path for Data-Intensive GPU Workloads",
+      "authors": [
+        "Wenhao Gu",
+        "Lei Tian"
+      ],
+      "summary": "GPUs are the main compute engine for data-intensive workloads whose datasets exceed device memory and reside on remote flash. The conventional host CPU orchestrates every NVMe-over-Fabrics (NVMe-oF) transaction and stages data through host memory, costing high CPU usage, repeated CPU-GPU synchronization, and redundant data movement. GPU-initiated storage removes the CPU from the I/O path, but existing designs leave two problems: synchronous lock-step completion pins streaming multiprocessors (SMs) in spin-polling, wasteful over a 10-100 microsecond RDMA round trip, and current GPU-native remote systems focus on target-side firmware while using per-command doorbells and periodic CQ polling. We present GNoF, a GPU-native NVMe-oF/RDMA data path where GPU threads build command capsules, post send work-queue elements, ring doorbells, and reap completions entirely on the device; the CPU only handles one-time connection setup, the admin queue, and a keep-alive thread. Three mechanisms target long fabric round trips: a doorbell mover that coalesces a burst's doorbells into one MMIO ring; a batched CQ poller with a lock-free fast peek and monotonic completion counters that cannot lose a wakeup; and a set-associative, reference-pinned GPU page cache with split fetch/wait pipelining and orphan-fill takeover. GNoF needs no target or firmware change and runs against an unmodified SPDK target. On a 200 Gb/s InfiniBand fabric, GNoF reaches 1.77 million 4 KB IOPS per client at 0.37% host CPU and about 1% SM occupancy, versus 40% CPU for kernel nvme-rdma and about 100% SM occupancy for lock-step polling. Against three existing baselines (kernel nvme-rdma, BaM over a BlueField-3 DPU, and BaM on a local SSD) under identical workloads, we show 10-22x gains on selective column I/O, CPU-burn immunity, and the regime where bulk staging is faster.",
+      "categories": [
+        "cs.DC",
+        "cs.AR"
+      ],
+      "primaryCategory": "cs.DC",
+      "announceType": "replace",
+      "published": "2026-12-14T00:00:00-05:00",
+      "updated": "2026-12-14T05:55:17.966807+00:00",
+      "absUrl": "https://arxiv.org/abs/2611.21288",
+      "pdfUrl": "https://arxiv.org/pdf/2611.21288"
+    },
+    {
+      "id": "2611.30542",
+      "versionedId": "2611.30542v2",
+      "title": "GC-MoE K3: Scheduling the Full MoE Sublayer for the Kimi K3 Family",
+      "authors": [
+        "Yong Li",
+        "Haoyu Wang",
+        "Kan Liu",
+        "Tao Lan"
+      ],
+      "summary": "Kimi K3 and Kimi K3.1 Pro share a mixture-of-experts (MoE) sublayer with a latent routed branch and a full-width shared branch. GC-MoE K3 schedules the complete sublayer, from post-attention input to the final sum, across separate communication and compute partitions. The shared experts read the original input, so their first projection can start before routing completes and, on eligible shapes, overlap the front projection. After local dispatch and expert work finish, each token's routed reduction and normalization wait for the return signals of its selected expert owners. The output projection can prefetch weights in parallel. Each projection worker reads activations once all in-bounds rows in its half-tile are ready. Across 24 configurations with 8, 16, or 32 expert-parallel ranks, the mean speedups are 1.1324x over the SGLang-style baseline and 1.3651x over the separately measured vLLM-style baseline. These measurements time single-sublayer replay with synthetic inputs and weights and include the residual addition. Each baseline comparison passes 142 numerical cases comprising 2,936 rank checks.",
+      "categories": [
+        "cs.DC",
+        "cs.AR"
+      ],
+      "primaryCategory": "cs.DC",
+      "announceType": "replace",
+      "published": "2026-12-14T00:00:00-05:00",
+      "updated": "2026-12-14T05:55:17.966852+00:00",
+      "absUrl": "https://arxiv.org/abs/2611.30542",
+      "pdfUrl": "https://arxiv.org/pdf/2611.30542"
+    },
+    {
+      "id": "2612.05355",
+      "versionedId": "2612.05355v3",
+      "title": "LeanHardware: Bringing Formal Assurance to Vibe Hardware Development from Intent to RTL via Lean 4",
+      "authors": [
+        "Wenji Fang",
+        "Ziyi Yang",
+        "Peichen Xie",
+        "Xian Zhang",
+        "Ruize Tang",
+        "Tianyu Chen",
+        "Fan Yang",
+        "Jing Wang",
+        "Yao Lu",
+        "Mengming Li",
+        "Wenkai Li",
+        "Zhiyuan Yan",
+        "Hongce Zhang",
+        "Zhiyao Xie"
+      ],
+      "summary": "As LLMs become increasingly capable of generating RTL, ensuring that AI-generated hardware faithfully implements designer intent remains a fundamental challenge. This requires addressing two correctness gaps: natural-language specifications may not accurately capture intended behavior, and generated RTL may not satisfy the resulting specifications. To address these challenges, we present LeanHardware, a formal-methods-based framework that brings end-to-end assurance to vibe hardware development from designer intent to RTL in two stages. In Stage 1, LeanHardware uses executable LeanSpec models to identify specification uncertainties through concrete execution and clarify intended behavior through designer feedback. In Stage 2, LeanHardware directly generates Verilog, translates it into LeanRTL using a deterministic parser, and constructs Lean-checked refinement proofs against the clarified LeanSpec reference models. Across 329 designs from four benchmarks, LeanHardware achieves 98%, 98%, 94%, and 91% functional correctness on VerilogEval, RTLLM, CVDP, and ChipBench, respectively. With the same backbone LLM, Stage 1 improves RTL correctness from 81.5% to 96.0% on corrected benchmarks, while Stage 2 establishes unbounded refinement proofs for 79.0% and 92.1% of designs against cycle-level and transaction-level specifications, respectively. Our results show that proof-guided correction further improves weaker LLMs, while for stronger LLMs, specification clarification drives most correctness gains and formal proving primarily provides certification.",
+      "categories": [
+        "cs.AR"
+      ],
+      "primaryCategory": "cs.AR",
+      "announceType": "replace",
+      "published": "2026-12-14T00:00:00-05:00",
+      "updated": "2026-12-14T05:55:17.966903+00:00",
+      "absUrl": "https://arxiv.org/abs/2612.05355",
+      "pdfUrl": "https://arxiv.org/pdf/2612.05355"
+    },
+    {
+      "id": "2612.05815",
+      "versionedId": "2612.05815v3",
+      "title": "RSInfer: Rethinking Inference Infrastructure When AI Agents Become the Systems Engineers",
+      "authors": [
+        "Tianyuan Wu",
+        "Wei Gao",
+        "Ruibo Fan",
+        "Chaokun Chang",
+        "Hanfeng Lu",
+        "Yuechen Tao",
+        "Yinghao Yu",
+        "Wei Wang"
+      ],
+      "summary": "In agent-driven Recursive Self-Improvement (RSI), coding agents iteratively probe, rewrite, and benchmark schedulers, caches, and GPU kernels on a live LLM serving engine every few minutes. Existing engines (vLLM, SGLang, DeepInfer) bind mutable code to context-bound GPU weights, memory pools, communicators, and CUDA graphs, forcing 1-15.5 min restarts across 1-4 GPUs, while in-place patching and host dynamic updaters silently replay stale graphs, deadlock lockstep collectives, or mask bugs behind residual warm state. We present RSInfer, an LLM serving engine re-architected for fast, safe, and accountable RSI. RSInfer keeps early GPU binding on the data plane while turning state ownership, bindings, and identity into statically checked control-plane contracts. A stable, domain-agnostic microkernel decouples resident state units from stateless logic units so all serving code reloads in place in seconds (fast); typed GPU bindings (live, by-address, by-value) drive minimal rebuilds under a TLA+-checked epoch-aligned multi-rank transaction (safe); and canonical state identities pair residue-free reverts with asynchronous cold-start verification (accountable). RSInfer commits 1-GPU code and configuration edits in 1.00-2.22 s (32x-99x faster than warm vLLM/SGLang restarts) and 4-GPU graph reloads in a 5.18 s median. Across 4-12 h autonomous campaigns on three 27B-1.0T models (1-4 GPUs), it blocks 12 silent-corrupting kernels, reverts regressions with zero HBM residue, and catches a warm-masked cold-start bug. All three evolved engines outperform SGLang and prefix-cached DeepInfer, reaching 19.0%-31.8% higher output throughput on unseen 256K AgentX traces and 1.74x higher peak throughput on colocated 1.0T MoE traffic.",
+      "categories": [
+        "cs.DC"
+      ],
+      "primaryCategory": "cs.DC",
+      "announceType": "replace",
+      "published": "2026-12-14T00:00:00-05:00",
+      "updated": "2026-12-14T05:55:17.966946+00:00",
+      "absUrl": "https://arxiv.org/abs/2612.05815",
+      "pdfUrl": "https://arxiv.org/pdf/2612.05815"
+    },
+    {
+      "id": "2612.08359",
+      "versionedId": "2612.08359v2",
+      "title": "Canonifier: Byzantine Fault-Tolerant, Deterministic LLM Inference Across Heterogeneous GPUs",
+      "authors": [
+        "Alberto Sonnino",
+        "Lefteris Kokoris Kogias"
+      ],
+      "summary": "Users, agents, and third parties increasingly act on LLM output, yet they cannot check that it is what the model computes. Byzantine fault-tolerant (BFT) replication lets independent providers vouch for a computation, assuming that correct replicas return the same result. However, GPUs of different types compute different bits for the same request. We present Unison, a BFT inference system in which providers with different GPUs serve LLM sessions and certify every step. Unison makes providers agree on a specification of inference rather than on an implementation. This specification is a canonical function built on exact integer arithmetic that GPUs accelerate. GPUs of multiple vendors compute it bit for bit, and it changes no answer on the dense models we evaluate. Unison then introduces verified generation, a protocol in which f+1 matching statements certify each step's output and state without running consensus. No party can steer the sampling of a step. Finally, Unison keeps latency low by separating generation from verification: one provider generates and the others only check its output. That provider can implement the canonical function by drafting tokens with a stock engine and checking them on a second GPU. Exactness costs mostly GPUs. After a session's first step, drafting keeps request-to-certificate latency at 1.11-1.24x stock vLLM's on Llama-3.1-8B, from 8k to 128k tokens. Offline, exact execution on one H100 delivers 3.8-6.5x fewer tokens per GPU than stock vLLM.",
+      "categories": [
+        "cs.DC"
+      ],
+      "primaryCategory": "cs.DC",
+      "announceType": "replace",
+      "published": "2026-12-14T00:00:00-05:00",
+      "updated": "2026-12-14T05:55:17.966989+00:00",
+      "absUrl": "https://arxiv.org/abs/2612.08359",
+      "pdfUrl": "https://arxiv.org/pdf/2612.08359"
+    },
+    {
+      "id": "2612.09503",
+      "versionedId": "2612.09503v2",
+      "title": "HarnessArch: An Agentic Framework for Requirement-driven Architecture Design and Exploration",
+      "authors": [
+        "Libo Shen",
+        "Rongliang Fu",
+        "Shuo Ren",
+        "Zhiyuan He",
+        "Wei Xuan",
+        "Zhenhua Zhu",
+        "Junying Huang",
+        "Xiaoming Chen",
+        "Yu Wang",
+        "Tsung-Yi Ho"
+      ],
+      "summary": "Architecture design space exploration (DSE) typically assumes that experts have already selected an architecture through its simulator and defined the search problem. Automating these expert decisions remains challenging: direct generation with large language models (LLMs) struggles with routing among competing architecture families and constructing simulator-specific DSE workflows. We present HarnessArch, a framework that translates natural-language design requirements into concrete hardware configurations. It combines retrieved architectural knowledge with adversarial review to identify suitable architecture families and their simulator backends, then constructs their DSE workflows using execution feedback to refine code and revise unsuitable selections. The resulting workflows integrate Bayesian optimization with LLM proposals informed by the requirements and search history to guide costly evaluations. Experiments across three LLMs show that retrieval and adversarial review improve requirement interpretation and candidate selection, while retrieval and iterative feedback strengthen executable DSE construction. Search results demonstrate earlier progress toward high-quality designs with LLM-assisted BO and complementary architectural advantages across workloads. These findings support the feasibility of translating user intent into executable architecture exploration to identify hardware configurations that meet design requirements.",
+      "categories": [
+        "cs.AR"
+      ],
+      "primaryCategory": "cs.AR",
+      "announceType": "replace",
+      "published": "2026-12-14T00:00:00-05:00",
+      "updated": "2026-12-14T05:55:17.967031+00:00",
+      "absUrl": "https://arxiv.org/abs/2612.09503",
+      "pdfUrl": "https://arxiv.org/pdf/2612.09503"
+    },
+    {
+      "id": "2612.14617",
+      "versionedId": "2612.14617v2",
+      "title": "Lauberhorn: Bypassing kernel bypass for flexible, ultra-low-overhead RPC",
+      "authors": [
+        "Pengcheng Xu",
+        "Sven Glinz",
+        "Jasmin Schult",
+        "Zikai Liu",
+        "Timothy Roscoe"
+      ],
+      "summary": "Remote procedure call (RPC) is the backbone of microservices and serverless computing. RPC systems suffer numerous CPU overheads, the data center tax, in addition to executing the desired remote function: CPU-NIC DMA costs, RPC dispatch, marshalling, and scheduler costs due to the need to colocate services. These overheads add latency, cost energy, and limit efficiency in hyperscale data centers, and disproportionately impact small requests -- the common case at hyperscale. In response, production systems use kernel-bypass networking and core pinning to avoid context-switch costs, trading flexibility and co-location for performance. Recent research tries to restore scheduling flexibility to these systems by dedicating CPU cores that re-balance core assignments based on queue observations. We take a radically different approach to low-latency networking with Lauberhorn, a cache-coherent smartNIC deeply integrated with the OS scheduler. Lauberhorn can reduce RPC dispatch to 3 CPU instructions through handler trampolines. Above this low-latency basis, Lauberhorn efficiently co-locates latency-sensitive applications, reassigning worker cores cooperatively according to OS-loaded NIC-side scheduling policies without requiring a dedicated CPU scheduling core. We prototype Lauberhorn on a cache-coherent CPU-FPGA research platform. For small requests, Lauberhorn shows half the latency of kernel-bypass networking yet allows scheduling at request granularity. Lauberhorn can also reassign cores on demand more than twice as fast as state-of-the-art systems like Caladan. Lauberhorn outperforms microsecond-level task schedulers both at median and tail for small requests while maintaining high flexibility, supporting complex RPC and non-RPC applications with specialized scheduling policies.",
+      "categories": [
+        "cs.OS",
+        "cs.NI"
+      ],
+      "primaryCategory": "cs.OS",
+      "announceType": "replace",
+      "published": "2026-12-14T00:00:00-05:00",
+      "updated": "2026-12-14T05:55:17.967074+00:00",
+      "absUrl": "https://arxiv.org/abs/2612.14617",
+      "pdfUrl": "https://arxiv.org/pdf/2612.14617"
+    },
+    {
+      "id": "2612.14800",
+      "versionedId": "2612.14800v2",
+      "title": "Multi-Timescale RAN Intelligent Control: Coordinating Network Slicing and Radio Unit Advanced Sleep Modes for Green O-RAN",
+      "authors": [
+        "Lingyan Bao",
+        "Seong-Lyun Kim",
+        "Riku Jäntti",
+        "Jemin Lee"
+      ],
+      "summary": "Next-generation open radio access network (O-RAN) systems must improve energy efficiency while satisfying the heterogeneous quality-of-service (QoS) requirements of coexisting network slices. In this paper, we formulate a constrained optimization problem that jointly captures slice-aware radio resource scheduling, advanced sleep mode (ASM) decisions, and heterogeneous latency-sensitive traffic, aiming to maximize network-wide energy savings subject to slice-level requirement satisfaction ratio (RSR) constraints. To solve this tightly coupled problem, we propose the multi-timescale joint ASM and network slicing (MT-JAS) framework for multi-cell O-RAN systems. Specifically, a transformer-based multi-head deep reinforcement learning (DRL) agent operates at the larger timescale and determines inter-slice radio resource partitioning and target ASM depth of each radio unit (RU). At the smaller time scale, a buffer-aware finite state machine (FSM) and an earliest deadline first (EDF) scheduler translate these decisions into fine-grained sleep transitions and packet-level resource scheduling. Simulation results show that MT-JAS achieves a better trade-off between energy consumption and slice-level QoS satisfaction than decoupled baselines, with the advantage becoming more pronounced under heavier traffic loads. Furthermore, we implement MT-JAS on an OpenAirInterface (OAI)/FlexRIC-based emulation platform with medium access control (MAC)-layer ASM emulation, demonstrating its practical feasibility with millisecond-level decision latency in a single-cell scenario.",
+      "categories": [
+        "cs.NI"
+      ],
+      "primaryCategory": "cs.NI",
+      "announceType": "replace",
+      "published": "2026-12-14T00:00:00-05:00",
+      "updated": "2026-12-14T05:55:17.967159+00:00",
+      "absUrl": "https://arxiv.org/abs/2612.14800",
+      "pdfUrl": "https://arxiv.org/pdf/2612.14800"
+    },
+    {
+      "id": "2612.16421",
+      "versionedId": "2612.16421v2",
+      "title": "Beyond the Headers: Execution-Tested Hardware Documentation for Coding Agents",
+      "authors": [
+        "Yakup Koray Budanaz",
+        "Shriram Chandran",
+        "Alexandru Calotoiu",
+        "Torsten Hoefler"
+      ],
+      "summary": "Coding agents write working kernels for mainstream GPUs but fail on emerging accelerators, where public native code is scarce and vendor manuals omit runtime contracts. Because retraining per architecture does not scale and models differ sharply in what their weights already know about a target, agents need a way to diagnose missing hardware knowledge and supply it at inference time. We present the Hardware Awareness Benchmark (HAB), 17 execution-free questions that measure a model's target knowledge before synthesis, and Alloy, a catalog of execution-tested kernel primitives delivered either appended to vendor manuals or via an interactive lookup tool that replaces them. Across 17 model-target pairs, unassisted HAB scores track matrix pass rates without target execution (Spearman rho = 0.62), and all four pairs that score at least 95% go on to pass 100% of unassisted GPU matrix tasks. On two RISC-V many-PE accelerators, raw vendor manuals answer none of the execution-only contract questions, whereas Alloy supplies the missing rules and lifts the share of Kimi K3.1's GEMM and Dual-GEMM kernels on the RISC-V research accelerator that are correct and run at least 80% as fast as the best-known implementation from 5% to 55%. Verified content drives this jump rather than the tool wrapper: appended static primitives match interactive lookup in speed, while interactive lookup cuts Kimi K3.1's weighted token cost per passing kernel by 4.9x over the appended catalog on matrix kernels and 12.1x over vendor manuals on the research accelerator's matrix and attention kernels. Hardware documentation for coding agents should therefore be organized around reusable, execution-tested primitives and delivered according to what the agent already knows.",
+      "categories": [
+        "cs.AR",
+        "cs.DC"
+      ],
+      "primaryCategory": "cs.AR",
+      "announceType": "replace",
+      "published": "2026-12-14T00:00:00-05:00",
+      "updated": "2026-12-14T05:55:17.967201+00:00",
+      "absUrl": "https://arxiv.org/abs/2612.16421",
+      "pdfUrl": "https://arxiv.org/pdf/2612.16421"
+    },
+    {
+      "id": "2508.21739",
+      "versionedId": "2508.21739v2",
+      "title": "Neural Network Acceleration on MPSoC board: Integrating SLAC's SNL and Auto-SNL",
+      "authors": [
+        "Hamza Ezzaoui Rahali",
+        "Abhilasha Dave",
+        "Larry Ruckman",
+        "Mohammad Mehdi Rahimifar",
+        "Audrey C. Therrien",
+        "James J. Russel",
+        "Ryan T. Herbst"
+      ],
+      "summary": "The LCLS-II Free Electron Laser (FEL) will generate X-ray pulses for beamline experiments at rates of up to 1~MHz, with detectors producing data throughputs exceeding 1 TB/s. Managing such massive data streams presents significant challenges, as transmission and storage infrastructures become prohibitively expensive. Machine learning (ML) offers a promising solution for real-time data reduction, but conventional implementations introduce excessive latency, making them unsuitable for high-speed experimental environments. To address these challenges, SLAC developed the SLAC Neural Network Library (SNL), a specialized framework designed to deploy real-time ML inference models on Field-Programmable Gate Arrays (FPGA). SNL's key feature is the ability to dynamically update model weights without requiring FPGA resynthesis, enhancing flexibility for adaptive learning applications. To further enhance usability and accessibility, we introduce Auto-SNL, a Python extension that streamlines the process of converting Python-based neural network models into SNL-compatible high-level synthesis code. This paper presents a benchmark comparison against hls4ml, the current state-of-the-art tool, across multiple neural network architectures, fixed-point precisions, and synthesis configurations targeting a Xilinx ZCU102 FPGA. The results showed that SNL achieves competitive or superior latency in most tested architectures, while in some cases also offering FPGA resource savings. This adaptation demonstrates SNL's versatility, opening new opportunities for researchers and academics in fields such as high-energy physics, medical imaging, robotics, and many more.",
+      "categories": [
+        "cs.AR"
+      ],
+      "primaryCategory": "cs.AR",
+      "announceType": "replace-cross",
+      "published": "2026-12-14T00:00:00-05:00",
+      "updated": "2026-12-14T05:55:17.967245+00:00",
+      "absUrl": "https://arxiv.org/abs/2508.21739",
+      "pdfUrl": "https://arxiv.org/pdf/2508.21739"
+    },
+    {
+      "id": "2607.00760",
+      "versionedId": "2607.00760v3",
+      "title": "MosaicKV: Serving Long-Context LLMs with Dynamic Two-D KV Cache Sparsity",
+      "authors": [
+        "Sheng Qiang",
+        "Ruiwei Chen",
+        "Yinpeng Wu",
+        "Jinyu Gu",
+        "Zhichao Hua",
+        "Yubin Xia",
+        "Binyu Zang",
+        "Haibo Chen"
+      ],
+      "summary": "Long-context inference with large language models (LLMs) maintains a growing key-value (KV) cache that limits request concurrency, GPU-resident context length, and decode performance. Existing works introduce KV cache sparsity to select important elements for attention computation along either the sequence or channel dimension. Operating along a single dimension limits achievable memory savings as context windows continue to scale. Na\\\"ively combining both dimensions, however, causes significant accuracy loss. This paper introduces MosaicKV, a system that accelerates extremely long-context serving with dynamic two-D (dimensional) KV cache sparsity. It combines per-vector channel selection with query-dependent token selection to exploit sparsity along both dimensions, while adapting sparsity strategies to individual KV cache segments to preserve accuracy at high sparsity levels. Packed sparse attention computes directly on the sparse KV cache, while heterogeneous double compression buffering offloads incremental strategy generation and asynchronous KV recompression to the CPU. Across multiple LLMs and deployment settings, MosaicKV incurs only 2.3% average accuracy loss. Forcloud-side serving, MosaicKV achieves up to 7.8x higher throughput than vLLM; for device-side serving, it supports 3x longer contexts than Quest.",
+      "categories": [
+        "cs.DC"
+      ],
+      "primaryCategory": "cs.DC",
+      "announceType": "replace-cross",
+      "published": "2026-12-14T00:00:00-05:00",
+      "updated": "2026-12-14T05:55:17.967289+00:00",
+      "absUrl": "https://arxiv.org/abs/2607.00760",
+      "pdfUrl": "https://arxiv.org/pdf/2607.00760"
+    },
+    {
+      "id": "2607.03148",
+      "versionedId": "2607.03148v2",
+      "title": "Rethinking Neural Nonlinearity as Gating",
+      "authors": [
+        "Muhammad Sabih",
+        "Frank Hannig",
+        "Jürgen Teich"
+      ],
+      "summary": "Activation functions are considered an essential primitive for neural nonlinearity, i.e., they enable neural networks to serve as universal approximators. In this paper, we show that this nonlinearity can also be achieved by input-conditioned threshold gating through branches as a universal primitive. We demonstrate that standard activations -- whether piecewise-linear (ReLU, PReLU, Hardtanh) or smooth (SiLU, Sigmoid, Tanh, GELU) -- are in fact instances of a single Threshold Gating (TG) primitive. For softmax, we show that it admits an exact TG conversion via its equivalent per-element Sigmoid form. We then validate these equivalences by converting pretrained networks across CNNs, transformer-based models, and recurrent architectures, preserving model performance without requiring retraining. Threshold Gating also enables training from scratch that goes beyond replacing existing activations, enabling gains in model compression, performance, and shorter training. We also propose a 'Minimal Branch Theorem' which relates the minimum number of required branches in our primitive to the trainability of general deep neural networks. In terms of hardware implementation, TG maps to a unified implementation in the case of analog in-memory systems, addressing the bottleneck of analog-to-digital and digital-to-analog converters (ADC/DAC) that is known to significantly impact power consumption and on-chip area.",
+      "categories": [
+        "cs.AR"
+      ],
+      "primaryCategory": "cs.AR",
+      "announceType": "replace-cross",
+      "published": "2026-12-14T00:00:00-05:00",
+      "updated": "2026-12-14T05:55:17.967332+00:00",
+      "absUrl": "https://arxiv.org/abs/2607.03148",
+      "pdfUrl": "https://arxiv.org/pdf/2607.03148"
+    },
+    {
+      "id": "2607.16372",
+      "versionedId": "2607.16372v4",
+      "title": "Theorem-Proving Agent over Abstract Syntax Tree",
+      "authors": [
+        "Qiyuan Xu",
+        "Joshua Ong Jun Leang",
+        "Renxi Wang",
+        "Wenda Li",
+        "Haonan Li",
+        "Luke Ong",
+        "Conrad Watt"
+      ],
+      "summary": "Interactive theorem proving (ITP) underpins program verification and formalized mathematics, but its manual effort limits scalability. LLM-based proof agents promise to ease this effort, but their heavy token consumption and API cost remain a major obstacle. We trace this cost to a shared root: current agents operate on serialized concrete syntax, emitting proofs as source text and recovering proof states through separate, line-number-based queries, so every edit shifts later lines and forces repeated relocation of errors and states. This same dependence on concrete syntax also blocks adoption of Minilang, a recent proof language that reaches SOTA on LLM-based proving but is too new for LLMs' training corpora. We address both problems by lifting the agent off source text and onto the abstract syntax tree (AST): the model supplies proofs as JSON representations of Minilang's AST---native to tool-calling LLMs---and drives the prover through a tree-edit model that fuses proof operations and states into one proof tree, so each operation carries its own subgoal's state, readable directly off the tree. We realize this design in Agent over AST (AoA). Against Amazon's Isabelle Agent on miniF2F and NTP4VC-Pearl common success sets, AoA cuts API cost by 2.3--4.7x (normalized input-cache accounting), uses 2.9--6.9x fewer tokens and 3.9--8.9x fewer tool calls, and finishes 1.4--2.0x faster, while also solving far more problems on the harder verification benchmark. Across proof languages, AoA sets a new state of the art on NTP4VC-Pearl, with an 89.2% pass rate. On miniF2F with GPT 6 sol, AoA attains 100% pass@1 at an average of $0.17 per case, making AoA the most cost-efficient agent to solve the benchmark in full, to our knowledge.",
+      "categories": [
+        "cs.PL"
+      ],
+      "primaryCategory": "cs.PL",
+      "announceType": "replace-cross",
+      "published": "2026-12-14T00:00:00-05:00",
+      "updated": "2026-12-14T05:55:17.967378+00:00",
+      "absUrl": "https://arxiv.org/abs/2607.16372",
+      "pdfUrl": "https://arxiv.org/pdf/2607.16372"
+    },
+    {
+      "id": "2609.12582",
+      "versionedId": "2609.12582v2",
+      "title": "NovaFabric: Tamper-Evident, Replayable Evidence for Autonomous AI Agent Runs",
+      "authors": [
+        "Mohsen Seyedkazemi Ardebili"
+      ],
+      "summary": "Agent-observability platforms capture traces, but a trace is mutable, carries no re-execution recipe, and is silent on whether captured secrets were removed. Regulation (EU AI Act, ISO 42001, NIST AI RMF) presumes independently checkable records. We present NovaFabric, producing audit-grade execution evidence: provider-neutral, tamper-evident, with a replay recipe, shareable. It records an agent run, without changing agent code, into a portable Run Capsule, sealed with a holistic DSSE signature, RFC 3161 timestamp, Merkle log and redaction attestation. Sealed runs can be re-executed from stored OpenAI/Anthropic responses, inspected offline, and exported as an Evidence Bundle verifiable with stock tools (specified, not evaluated). The contribution is integration (OpenTelemetry, DSSE/in-toto, W3C PROV), not new cryptography. Eight research questions, at measured scope. Evaluated build: replay not demonstrated: 0/10 mocked replays completed; 2 ran no workload; all 28 recorded model calls were Ollama calls without stored responses; whether 8 timeouts reached a live model was not measured; our harness passed every outcome. Pre-registered re-measurement (v0.109.0 pre-release, oracle-scored): 0/270 replays live; 30/30 replays of a minimal OpenAI-compatible agent faithful; file-writing agents 0/30. The trust layer rejects three tested tamper classes; end to end the shipped CLI caught 3/8 mutations (v0.101.0), 8/8 (v0.106.1). Declared-stream completeness: 0.652 (95% CI +/-0.064, ten scenarios). Redaction: 14/14 credential types, 9/9 decoys kept; diff localises 140/140 mutations. Blast radius: 45.5ms p99 at 10M edges (3.3x faster than DuckDB), 167.9ms at 100M (1 client). A 314-machine, ten-region run: ingest lossless but capped at 61.6 req/s (p99 26.8s) by per-worker serialisation. Seven defects: 4 fixed, 2 (ours) withdrawn, 1 open. Verification assumes a stated trusted computing base.",
+      "categories": [
+        "cs.DC"
+      ],
+      "primaryCategory": "cs.DC",
+      "announceType": "replace-cross",
+      "published": "2026-12-14T00:00:00-05:00",
+      "updated": "2026-12-14T05:55:17.967424+00:00",
+      "absUrl": "https://arxiv.org/abs/2609.12582",
+      "pdfUrl": "https://arxiv.org/pdf/2609.12582"
+    },
+    {
+      "id": "2610.36589",
+      "versionedId": "2610.36589v2",
+      "title": "InfraDev: Can Coding Agents Develop AI Infrastructure, and How Can We Tell?",
+      "authors": [
+        "Yangshen Deng",
+        "Jiaqi Ruan",
+        "Yeqi Huang",
+        "Nick Lau",
+        "Guangming Sheng",
+        "Luo Mai"
+      ],
+      "summary": "Coding agents are beginning to develop the production-grade AI infrastructure that trains and serves large models, yet existing benchmarks cover only single kernels or single-GPU tasks, and grade with tests and prompts that misjudge both correct and incorrect patches. We introduce InfraDev, a benchmark of 36 tasks built from real-world pull requests to Megatron-LM, vLLM, and verl, covering infrastructure development for training, inference, and reinforcement learning. Each task asks an agent to reimplement a real change that spans many files and must run correctly across many GPUs. To grade such changes, we jointly synthesize hidden probes, which enforce the requirements the original tests leave unchecked, and a prompt that states every interface the probes call without revealing the solution. Our over-specificity control then restricts every probe to what the prompt states, preventing assertions on conventions private to the reference. We also design a shared execution environment that reuses dependencies and artifacts across tasks, cutting storage by 52-57% and build time by 13-14% on Megatron-LM and vLLM. Across six frontier models, even the best resolves only 44.4% of the tasks, our hidden probes reject 22.8% of the runs that pass every official test, and with the original pull request descriptions as prompts, no model resolves a single task. Failure analysis shows that structural and state errors dominate and that agents' own tests rarely check memory, time, or traffic. Turning these findings into an agent skill raises the resolved rate of a frontier model on the Megatron-LM tasks by 10.5%.",
+      "categories": [
+        "cs.DC"
+      ],
+      "primaryCategory": "cs.DC",
+      "announceType": "replace-cross",
+      "published": "2026-12-14T00:00:00-05:00",
+      "updated": "2026-12-14T05:55:17.967467+00:00",
+      "absUrl": "https://arxiv.org/abs/2610.36589",
+      "pdfUrl": "https://arxiv.org/pdf/2610.36589"
+    },
+    {
+      "id": "2612.06863",
+      "versionedId": "2612.06863v2",
+      "title": "DGPType: A Lean-Verified Assumption Checker for Statistical Data-Generating Processes",
+      "authors": [
+        "Lei Yang",
+        "Fei Jiang",
+        "Tianyu Ding",
+        "Yi Wang"
+      ],
+      "summary": "The guarantees of a statistical procedure hold only under assumptions on the data-generating process (DGP): finite moments, overlap of propensity scores, independent clusters, or a well-defined target parameter. Simulation studies routinely compose DGPs whose assumptions nobody checks. We present DGPType, a static checker for compositional DGPs written in Python as abstract syntax trees. Given a DGP and a contract, a checker written in Lean 4 and compiled to a native binary returns CERTIFIED, REFUTED, UNKNOWN, or INVALID for a malformed AST. Assumption contracts state what a method's theorem requires of the DGP: support and overlap, moment and tail bounds, (conditional) independence, exchangeability and cluster structure, distributional laws, and regularity conditions. Target contracts state which population quantity an estimator aims at: a regression coefficient vector, an average treatment effect, or a policy value. We prove in Lean, against a measure-theoretic semantics built in Mathlib, that CERTIFIED implies the contract and REFUTED implies its negation; the theorems assume only the verdict and depend only on Lean's standard axioms. On a 390-specification benchmark labelled independently of the checker, it decides 245 of the 354 well-formed queries, answers UNKNOWN on the other 109, rejects all 36 malformed inputs, and makes no unsound verdict. A sound per-primitive baseline certifies 26 of the 194 valid specifications, against 157 for DGPType; an unsound one makes 40 wrong verdicts. As the gatekeeper of a falsification harness, DGPType certifies all 973 proposed DGPs that satisfy the contract, including 560 outside the harness's parameter bounds, and none of the 27 that violate it. On eleven designs from ten published simulation studies (20 checks), it certifies 15 and refutes 5, with no unsound verdict. Code: https://github.com/yangleicq/dgptype",
+      "categories": [
+        "cs.PL"
+      ],
+      "primaryCategory": "cs.PL",
+      "announceType": "replace-cross",
+      "published": "2026-12-14T00:00:00-05:00",
+      "updated": "2026-12-14T05:55:17.967509+00:00",
+      "absUrl": "https://arxiv.org/abs/2612.06863",
+      "pdfUrl": "https://arxiv.org/pdf/2612.06863"
+    }
+  ]
+}
